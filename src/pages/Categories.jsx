@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 import { INITIAL_CATEGORY_DATA } from '../data/categoryFallbackData';
 import AnimeDetailModal from '../components/AnimeDetailModal';
-import { getDualTitles, matchesAnimeSearch } from '../utils/animeUtils';
+import { getDualTitles, matchesAnimeSearch, getPrimaryStreamBadge } from '../utils/animeUtils';
 
 const CATEGORIES = [
   { id: 'action', name: 'Action', icon: Flame, color: 'from-orange-500 to-amber-600' },
@@ -252,6 +252,7 @@ const Categories = () => {
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4 md:gap-6">
             {filteredAnime.map((anime) => {
               const { primaryTitle, secondaryTitle } = getDualTitles(anime);
+              const streamBadge = getPrimaryStreamBadge(anime);
               return (
                 <div
                   key={anime.id}
@@ -276,13 +277,15 @@ const Categories = () => {
                         e.currentTarget.src = FALLBACK_POSTER;
                       }}
                     />
-                    {/* Crunchyroll stream indicator */}
-                    <div className="absolute top-2 left-2 z-10">
-                      <span className="bg-black/75 backdrop-blur-xs text-orange-400 border border-orange-500/40 text-[9px] font-extrabold px-1.5 py-0.5 rounded shadow flex items-center gap-1">
-                        <span className="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse" />
-                        CR
-                      </span>
-                    </div>
+                    {/* Verified streaming platform badge */}
+                    {streamBadge && (
+                      <div className="absolute top-2 left-2 z-10">
+                        <span className={`bg-black/75 backdrop-blur-xs border text-[9px] font-extrabold px-1.5 py-0.5 rounded shadow flex items-center gap-1 ${streamBadge.textClass}`}>
+                          <span className={`w-1.5 h-1.5 rounded-full ${streamBadge.dotClass}`} />
+                          {streamBadge.label}
+                        </span>
+                      </div>
+                    )}
 
                     <div className="absolute top-2 right-2 bg-black/70 backdrop-blur-sm text-white text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded border border-white/10 z-10">
                       #{anime.rank}

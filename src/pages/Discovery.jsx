@@ -5,7 +5,7 @@ import {
   Star, Calendar, ExternalLink, Activity, Flame, Sparkles, Trophy, 
   Search, Tv, Headphones, MessageSquare, X, Layers, Newspaper, ChevronRight, Zap, Info, Palette
 } from 'lucide-react';
-import { checkHasDub, getDualTitles, matchesAnimeSearch } from '../utils/animeUtils';
+import { checkHasDub, getDualTitles, matchesAnimeSearch, getPrimaryStreamBadge } from '../utils/animeUtils';
 import AnimeDetailModal from '../components/AnimeDetailModal';
 
 const FALLBACK_POSTER = 'https://media.kitsu.app/anime/poster_images/7442/large.jpg';
@@ -376,9 +376,11 @@ const Discovery = () => {
                           <span className="inline-block bg-gray-700 text-[10px] sm:text-xs px-2 py-0.5 rounded text-gray-300">
                             {anime.season} {anime.year}
                           </span>
-                          <span className="inline-flex items-center text-[10px] bg-orange-500/20 text-orange-300 border border-orange-500/30 px-1.5 py-0.2 rounded font-semibold">
-                            Crunchyroll
-                          </span>
+                          {anime.streamingLinks?.[0]?.site && (
+                            <span className="inline-flex items-center text-[10px] bg-orange-500/20 text-orange-300 border border-orange-500/30 px-1.5 py-0.2 rounded font-semibold">
+                              {anime.streamingLinks[0].site}
+                            </span>
+                          )}
                         </div>
                         <p className="text-xs text-gray-400 line-clamp-2">{anime.synopsis || "No synopsis available yet."}</p>
                       </div>
@@ -410,6 +412,7 @@ const AnimeCard = ({ anime, badgeColor, badgeText, onSelect }) => {
   const imageUrl = anime.images?.webp?.large_image_url || anime.images?.webp?.image_url || anime.poster || FALLBACK_POSTER;
   const hasDub = checkHasDub(anime);
   const { primaryTitle, secondaryTitle } = getDualTitles(anime);
+  const streamBadge = getPrimaryStreamBadge(anime);
 
   return (
     <div 
@@ -440,13 +443,15 @@ const AnimeCard = ({ anime, badgeColor, badgeText, onSelect }) => {
           </div>
         )}
 
-        {/* Stream on Crunchyroll badge */}
-        <div className="absolute top-2 left-2 z-10">
-          <span className="bg-black/75 backdrop-blur-xs text-orange-400 border border-orange-500/40 text-[9px] font-extrabold px-1.5 py-0.5 rounded shadow flex items-center gap-1">
-            <span className="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse" />
-            CR
-          </span>
-        </div>
+        {/* Verified streaming platform badge */}
+        {streamBadge && (
+          <div className="absolute top-2 left-2 z-10">
+            <span className={`bg-black/75 backdrop-blur-xs border text-[9px] font-extrabold px-1.5 py-0.5 rounded shadow flex items-center gap-1 ${streamBadge.textClass}`}>
+              <span className={`w-1.5 h-1.5 rounded-full ${streamBadge.dotClass}`} />
+              {streamBadge.label}
+            </span>
+          </div>
+        )}
 
         {/* SUB / DUB Audio Badges */}
         <div className="absolute bottom-2 left-2 flex items-center gap-1 z-10">

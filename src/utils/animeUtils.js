@@ -351,23 +351,30 @@ export const getDualTitles = (anime) => {
 };
 
 /**
- * Returns prioritized streaming platforms with Crunchyroll as #1.
+ * Returns prioritized streaming platforms with real direct URLs from AniList when available.
  */
 export const getStreamingPlatforms = (anime) => {
-  const { primaryTitle, romajiTitle, englishTitle } = getDualTitles(anime);
-  // Best search query for Crunchyroll / stream searches (prefer English, then canonical)
+  const { primaryTitle, englishTitle } = getDualTitles(anime);
   const searchName = englishTitle || primaryTitle || anime.title || '';
   const encodedQuery = encodeURIComponent(searchName.trim());
+  const links = Array.isArray(anime?.streamingLinks) ? anime.streamingLinks : [];
 
-  return [
+  const findLink = (siteName) => links.find(l => l.site === siteName)?.url || null;
+  const crUrl = findLink('Crunchyroll');
+  const nfUrl = findLink('Netflix');
+  const huluUrl = findLink('Hulu');
+  const hidiveUrl = findLink('HIDIVE');
+  const primeUrl = findLink('Amazon Prime Video');
+
+  const platforms = [
     {
       id: 'crunchyroll',
       name: 'Crunchyroll',
       isPrimary: true,
-      badge: 'Prioritized / #1 Source',
+      badge: crUrl ? 'Official Stream' : 'Search on Crunchyroll',
       tagline: 'Stream Full Episodes (SUB & DUB)',
-      actionText: 'Watch on Crunchyroll',
-      url: `https://www.crunchyroll.com/search?q=${encodedQuery}`,
+      actionText: crUrl ? 'Watch on Crunchyroll' : 'Search on Crunchyroll',
+      url: crUrl || `https://www.crunchyroll.com/search?q=${encodedQuery}`,
       gradient: 'from-orange-500 via-amber-500 to-orange-600',
       hoverGradient: 'hover:from-orange-600 hover:via-amber-600 hover:to-orange-700',
       badgeBg: 'bg-orange-500/20 text-orange-300 border-orange-500/40',
@@ -377,10 +384,10 @@ export const getStreamingPlatforms = (anime) => {
       id: 'netflix',
       name: 'Netflix',
       isPrimary: false,
-      badge: 'Available',
+      badge: nfUrl ? 'Official Stream' : 'Search',
       tagline: 'Streaming Catalog',
-      actionText: 'Find on Netflix',
-      url: `https://www.netflix.com/search?q=${encodedQuery}`,
+      actionText: nfUrl ? 'Watch on Netflix' : 'Find on Netflix',
+      url: nfUrl || `https://www.netflix.com/search?q=${encodedQuery}`,
       gradient: 'from-red-600 to-rose-700',
       hoverGradient: 'hover:from-red-700 hover:to-rose-800',
       badgeBg: 'bg-red-500/20 text-red-300 border-red-500/40',
@@ -390,16 +397,73 @@ export const getStreamingPlatforms = (anime) => {
       id: 'hulu',
       name: 'Hulu',
       isPrimary: false,
-      badge: 'Available',
+      badge: huluUrl ? 'Official Stream' : 'Search',
       tagline: 'Simulcasts & Dubs',
-      actionText: 'Find on Hulu',
-      url: `https://www.hulu.com/search?q=${encodedQuery}`,
+      actionText: huluUrl ? 'Watch on Hulu' : 'Find on Hulu',
+      url: huluUrl || `https://www.hulu.com/search?q=${encodedQuery}`,
       gradient: 'from-emerald-600 to-teal-700',
       hoverGradient: 'hover:from-emerald-700 hover:to-teal-800',
       badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
       accentColor: '#1ce783'
     }
   ];
+
+  if (hidiveUrl) {
+    platforms.push({
+      id: 'hidive',
+      name: 'HIDIVE',
+      isPrimary: false,
+      badge: 'Official Stream',
+      tagline: 'Simulcasts & Exclusives',
+      actionText: 'Watch on HIDIVE',
+      url: hidiveUrl,
+      gradient: 'from-sky-500 to-blue-600',
+      hoverGradient: 'hover:from-sky-600 hover:to-blue-700',
+      badgeBg: 'bg-sky-500/20 text-sky-300 border-sky-500/40',
+      accentColor: '#00aef0'
+    });
+  }
+
+  if (primeUrl) {
+    platforms.push({
+      id: 'prime',
+      name: 'Prime Video',
+      isPrimary: false,
+      badge: 'Official Stream',
+      tagline: 'Amazon Prime Video',
+      actionText: 'Watch on Prime',
+      url: primeUrl,
+      gradient: 'from-cyan-600 to-blue-700',
+      hoverGradient: 'hover:from-cyan-700 hover:to-blue-800',
+      badgeBg: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40',
+      accentColor: '#00a8e1'
+    });
+  }
+
+  return platforms;
+};
+
+/**
+ * Returns the primary verified streaming badge for a card (or null if none listed).
+ */
+export const getPrimaryStreamBadge = (anime) => {
+  const links = Array.isArray(anime?.streamingLinks) ? anime.streamingLinks : [];
+  if (links.some(l => l.site === 'Crunchyroll')) {
+    return { label: 'CR', dotClass: 'bg-orange-500', textClass: 'text-orange-400 border-orange-500/40' };
+  }
+  if (links.some(l => l.site === 'Netflix')) {
+    return { label: 'NF', dotClass: 'bg-red-500', textClass: 'text-red-400 border-red-500/40' };
+  }
+  if (links.some(l => l.site === 'HIDIVE')) {
+    return { label: 'HD', dotClass: 'bg-sky-400', textClass: 'text-sky-300 border-sky-500/40' };
+  }
+  if (links.some(l => l.site === 'Hulu')) {
+    return { label: 'Hulu', dotClass: 'bg-emerald-400', textClass: 'text-emerald-300 border-emerald-500/40' };
+  }
+  if (links.some(l => l.site === 'Amazon Prime Video')) {
+    return { label: 'Prime', dotClass: 'bg-cyan-400', textClass: 'text-cyan-300 border-cyan-500/40' };
+  }
+  return null;
 };
 
 /**
