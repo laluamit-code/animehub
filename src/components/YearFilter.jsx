@@ -44,7 +44,7 @@ const YearFilter = ({ value, onChange, years = [], accent = 'indigo' }) => {
         aria-label="Filter by year"
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className={`bg-gray-900/90 border border-gray-700 rounded-xl pl-8 pr-7 py-1.5 text-xs font-medium text-gray-200 ${focusBorder} focus:outline-none transition-colors cursor-pointer appearance-none`}
+        className={`bg-gray-900/90 border border-gray-700 rounded-xl pl-8 pr-3 py-1.5 text-xs font-medium text-gray-200 ${focusBorder} focus:outline-none transition-colors cursor-pointer`}
       >
         <option value="all">All Years</option>
         {years.map((yr) => (
@@ -53,7 +53,6 @@ const YearFilter = ({ value, onChange, years = [], accent = 'indigo' }) => {
           </option>
         ))}
       </select>
-      <span className="pointer-events-none absolute right-2.5 text-[10px] text-gray-400">▼</span>
     </div>
   );
 };
