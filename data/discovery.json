@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T17:26:40.500Z",
+  "lastUpdated": "2026-12-23T18:45:17.138Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
@@ -47,41 +47,6 @@
       "hasDub": true
     },
     {
-      "mal_id": "61967",
-      "id": "195604",
-      "title": "Black Clover Season 2",
-      "titles": {
-        "en": "Black Clover Season 2",
-        "en_jp": "Black Clover 2nd Season",
-        "ja_jp": "ブラッククローバー 第2期"
-      },
-      "url": "https://anilist.co/anime/195604",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg"
-        }
-      },
-      "synopsis": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.\n\n(Source: Crunchyroll)",
-      "score": "88%",
-      "episodes": 13,
-      "rank": 2,
-      "season": "Fall",
-      "startDate": "2026-10-03",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
       "mal_id": "63382",
       "id": "206949",
       "title": "Nia Liston: The Merciless Maiden",
@@ -102,7 +67,7 @@
       "synopsis": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!\n\n(Source: J-Novel Club)",
       "score": "73%",
       "episodes": 25,
-      "rank": 3,
+      "rank": 2,
       "season": "Fall",
       "startDate": "2026-10-06",
       "year": "2026",
@@ -117,39 +82,39 @@
       "hasDub": false
     },
     {
-      "mal_id": "52480",
-      "id": "152677",
-      "title": "The Detective Is Already Dead Season 2",
+      "mal_id": "61967",
+      "id": "195604",
+      "title": "Black Clover Season 2",
       "titles": {
-        "en": "The Detective Is Already Dead Season 2",
-        "en_jp": "Tantei wa Mou, Shindeiru. Season 2",
-        "ja_jp": "探偵はもう、死んでいる。Season2"
+        "en": "Black Clover Season 2",
+        "en_jp": "Black Clover 2nd Season",
+        "ja_jp": "ブラッククローバー 第2期"
       },
-      "url": "https://anilist.co/anime/152677",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-      "cover": null,
+      "url": "https://anilist.co/anime/195604",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg"
         }
       },
-      "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
-      "score": "69%",
+      "synopsis": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.\n\n(Source: Crunchyroll)",
+      "score": "88%",
       "episodes": 13,
-      "rank": 4,
+      "rank": 3,
       "season": "Fall",
-      "startDate": "2026-10-07",
+      "startDate": "2026-10-03",
       "year": "2026",
       "status": "current",
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
+          "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
         }
       ],
       "hasSub": true,
-      "hasDub": false
+      "hasDub": true
     },
     {
       "mal_id": "63293",
@@ -172,7 +137,7 @@
       "synopsis": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal—of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.\n\n(Source: VIZ Media)",
       "score": "77%",
       "episodes": 12,
-      "rank": 5,
+      "rank": 4,
       "season": "Fall",
       "startDate": "2026-10-09",
       "year": "2026",
@@ -187,70 +152,35 @@
       "hasDub": true
     },
     {
-      "mal_id": "61323",
-      "id": "189123",
-      "title": "Blue Box Season 2",
+      "mal_id": "52480",
+      "id": "152677",
+      "title": "The Detective Is Already Dead Season 2",
       "titles": {
-        "en": "Blue Box Season 2",
-        "en_jp": "Ao no Hako Season 2",
-        "ja_jp": "アオのハコ Season２"
+        "en": "The Detective Is Already Dead Season 2",
+        "en_jp": "Tantei wa Mou, Shindeiru. Season 2",
+        "ja_jp": "探偵はもう、死んでいる。Season2"
       },
-      "url": "https://anilist.co/anime/189123",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
-        }
-      },
-      "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
-      "score": "83%",
-      "episodes": 12,
-      "rank": 6,
-      "season": "Fall",
-      "startDate": "2026-10-04",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/81663323"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "60948",
-      "id": "186541",
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "titles": {
-        "en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-        "en_jp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-        "ja_jp": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
-      },
-      "url": "https://anilist.co/anime/186541",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://anilist.co/anime/152677",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
         }
       },
-      "synopsis": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
-      "score": "68%",
+      "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
+      "score": "69%",
       "episodes": 13,
-      "rank": 7,
+      "rank": 5,
       "season": "Fall",
-      "startDate": "2026-10-04",
+      "startDate": "2026-10-07",
       "year": "2026",
       "status": "current",
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+          "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
         }
       ],
       "hasSub": true,
@@ -277,7 +207,7 @@
       "synopsis": "This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.\n\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.\n\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!\n\n(Source: Even the Student Council Has Its Holes! Official Site)",
       "score": "75%",
       "episodes": 12,
-      "rank": 8,
+      "rank": 6,
       "season": "Fall",
       "startDate": "2026-10-04",
       "year": "2026",
@@ -285,6 +215,41 @@
       "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
+    },
+    {
+      "mal_id": "61323",
+      "id": "189123",
+      "title": "Blue Box Season 2",
+      "titles": {
+        "en": "Blue Box Season 2",
+        "en_jp": "Ao no Hako Season 2",
+        "ja_jp": "アオのハコ Season２"
+      },
+      "url": "https://anilist.co/anime/189123",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
+        }
+      },
+      "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
+      "score": "83%",
+      "episodes": 12,
+      "rank": 7,
+      "season": "Fall",
+      "startDate": "2026-10-04",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81663323"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
     },
     {
       "mal_id": "64534",
@@ -307,7 +272,7 @@
       "synopsis": "Koyuki, the isolated girl; Miki, the former school idol; Minato, the guy with no concept of personal space; and Youta, the gentle basketball player. Clumsy, frustrating, yet deeply endearing — this coming-of-age ensemble drama of crisscrossing hearts marches on.\n\nAs they grow closer, Koyuki and Minato begin to develop feelings for each other that go beyond mere friendship. Meanwhile, Youta finally confesses to Miki the feelings he's harbored for years. Some speak their hearts while others keep their emotions hidden, causing their paths — and their feelings for one another — to continuously cross and pass by… \n\n(Source: Netflix)",
       "score": "84%",
       "episodes": 13,
-      "rank": 9,
+      "rank": 8,
       "season": "Fall",
       "startDate": "2026-10-02",
       "year": "2026",
@@ -342,7 +307,7 @@
       "synopsis": "Born into a prestigious family of master swordsmen, Elymas Edvaughn’s future shatters when he awakens the so-called “defective” Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the “weakest” class.\n\n(Source: Crunchyroll)",
       "score": "68%",
       "episodes": 26,
-      "rank": 10,
+      "rank": 9,
       "season": "Summer",
       "startDate": "2026-07-03",
       "year": "2026",
@@ -355,6 +320,41 @@
       ],
       "hasSub": true,
       "hasDub": true
+    },
+    {
+      "mal_id": "63292",
+      "id": "205896",
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "titles": {
+        "en": "Full Clearing Another World under a Goddess with Zero Believers",
+        "en_jp": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+        "ja_jp": "信者ゼロの女神サマと始める異世界攻略"
+      },
+      "url": "https://anilist.co/anime/205896",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg"
+        }
+      },
+      "synopsis": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.\n\n(Source: J-Novel Club)",
+      "score": "65%",
+      "episodes": null,
+      "rank": 10,
+      "season": "Fall",
+      "startDate": "2026-10-11",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
     }
   ],
   "newThisWeek": [
