@@ -1,1171 +1,1440 @@
 {
-  "lastUpdated": "2026-12-23T17:12:39.811Z",
+  "lastUpdated": "2026-12-23T17:26:40.500Z",
+  "source": "AniList",
+  "currentSeason": "Fall 2026",
   "topWeekly": [
     {
-      "mal_id": "12",
-      "id": "12",
-      "title": "One Piece",
+      "mal_id": "21",
+      "id": "21",
+      "title": "ONE PIECE",
       "titles": {
-        "en": "One Piece",
-        "en_jp": "One Piece",
+        "en": "ONE PIECE",
+        "en_jp": "ONE PIECE",
         "ja_jp": "ONE PIECE"
       },
-      "url": "https://kitsu.io/anime/one-piece",
-      "poster": "https://media.kitsu.app/anime/poster_images/12/large.jpg",
-      "cover": "https://media.kitsu.app/anime/12/cover_image/large-3e72f400a87b5241780c5082f0582611.jpeg",
+      "url": "https://anilist.co/anime/21",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/12/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/12/small.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg"
         }
       },
-      "synopsis": "Gol D. Roger was known as the \"Pirate King,\" the strongest and most infamous being to have sailed the Grand Line. The capture and death of Roger by the World Government brought a change throughout the world. His last words before his death revealed the existence of the greatest treasure in the world, One Piece. It was this revelation that brought about the Grand Age of Pirates, men who dreamed of finding One Piece—which promises an unlimited amount of riches and fame—and quite possibly the pinnacle of glory and the title of the Pirate King.\nEnter Monkey D. Luffy, a 17-year-old boy who defies your standard definition of a pirate. Rather than the popular persona of a wicked, hardened, toothless pirate ransacking villages for fun, Luffy’s reason for being a pirate is one of pure wonder: the thought of an exciting adventure that leads him to intriguing people and ultimately, the promised treasure. Following in the footsteps of his childhood hero, Luffy and his crew travel across the Grand Line, experiencing crazy adventures, unveiling dark mysteries and battling strong enemies, all in order to reach the most coveted of all fortunes—One Piece.\n[Written by MAL Rewrite]",
-      "score": "84.01%",
+      "synopsis": "Gold Roger was known as the Pirate King, the strongest and most infamous being to have sailed the Grand Line. The capture and death of Roger by the World Government brought a change throughout the world. His last words before his death revealed the location of the greatest treasure in the world, One Piece. It was this revelation that brought about the Grand Age of Pirates, men who dreamed of finding One Piece (which promises an unlimited amount of riches and fame), and quite possibly the most coveted of titles for the person who found it, the title of the Pirate King.\n\nEnter Monkey D. Luffy, a 17-year-old boy that defies your standard definition of a pirate. Rather than the popular persona of a wicked, hardened, toothless pirate who ransacks villages for fun, Luffy’s reason for being a pirate is one of pure wonder; the thought of an exciting adventure and meeting new and intriguing people, along with finding One Piece, are his reasons of becoming a pirate. Following in the footsteps of his childhood hero, Luffy and his crew travel across the Grand Line, experiencing crazy adventures, unveiling dark mysteries and battling strong enemies, all in order to reach One Piece.\n\n*This includes the following special episodes:\n\n- Chopperman to the Rescue! Protect the TV Station by the Shore! (Episode 336)\n\n- The Strongest Tag-Team! Luffy and Toriko's Hard Struggle! (Episode 492)\n\n- Team Formation! Save Chopper (Episode 542)\n\n- History's Strongest Collaboration vs. Glutton of the Sea (Episode 590)\n\n- 20th Anniversary! Special Romance Dawn (Episode 907)",
+      "score": "87%",
       "episodes": null,
       "rank": 1,
-      "season": "TV",
+      "season": "Fall",
       "startDate": "1999-10-20",
       "year": "1999",
       "status": "current",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "210",
-      "id": "210",
-      "title": "Detective Conan",
-      "titles": {
-        "en": "Detective Conan",
-        "en_jp": "Meitantei Conan",
-        "ja_jp": "名探偵コナン"
-      },
-      "url": "https://kitsu.io/anime/detective-conan",
-      "poster": "https://media.kitsu.app/anime/poster_images/210/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/210/large.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/210/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/210/small.jpg"
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/one-piece"
+        },
+        {
+          "site": "Hulu",
+          "url": "http://www.hulu.com/one-piece"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/80107103"
         }
-      },
-      "synopsis": "Shinichi Kudou, a great mystery expert at only seventeen, is already well known for having solved several challenging cases. One day, when Shinichi sees two suspicious men and decides to follow them, he inadvertently becomes witness to a disturbing illegal activity. When the men catch Shinichi, they dose him with an experimental drug formulated by their criminal organization and abandon him to die. However, to his own astonishment, Shinichi is still alive and soon wakes up, but now, he has the body of a seven-year-old, perfectly preserving his original intelligence. He hides his real identity from everyone, including his childhood friend Ran Mouri and her father, private detective Kogorou Mouri, and takes on the alias of Conan Edogawa (inspired by the mystery writers Arthur Conan Doyle and Ranpo Edogawa). Animated by TMS and adapted from the manga by Gosho Aoyama, Detective Conan follows Shinichi who, as Conan, starts secretly solving the senior Mouri's cases from behind the scenes with his still exceptional sleuthing skills, while covertly investigating the organization responsible for his current state, hoping to reverse the drug's effects someday. (Source: MAL Rewrite)",
-      "score": "81.72%",
-      "episodes": null,
-      "rank": 2,
-      "season": "TV",
-      "startDate": "1996-01-08",
-      "year": "1996",
-      "status": "current",
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "856",
-      "id": "856",
-      "title": "Crayon Shin-chan",
-      "titles": {
-        "en": "Shin Chan",
-        "en_jp": "Crayon Shin-chan",
-        "ja_jp": "クレヨンしんちゃん"
-      },
-      "url": "https://kitsu.io/anime/crayon-shin-chan",
-      "poster": "https://media.kitsu.app/anime/poster_images/856/large.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/856/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/856/small.jpg"
-        }
-      },
-      "synopsis": "Just because an anime features a young protagonist does not necessarily mean that it is an appropriate series to show your children. Young Shinnosuke, or Shin-chan for short, is a very creative young boy that lives with his eccentric parents, Misae and Hiroshi, as well as his Prima Donna younger sister, Himawari, and has loads of unique friends to boot. \nEveryday life for little Shin-chan is full of funny (and shocking) moments, most of which stem from his unnatural and sometimes profane use of language, as well as his constant acts of inappropriate behavior. Shin-chan's famous \"elephant\" gag is one of the most defining moments in Crayon Shin-chan, simply because it is the epitome of crude comedy, one of the core themes of the series.Crayon Shin-chan is a hilarious show about the day in the life of a young, curious boy, that captures the awkwardness of growing up as well as the beauty of being true to one's self, no matter what others say.",
-      "score": "78.12%",
-      "episodes": null,
-      "rank": 3,
-      "season": "TV",
-      "startDate": "1992-04-13",
-      "year": "1992",
-      "status": "current",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "43740",
-      "id": "43740",
-      "title": "Holo no Graffiti",
-      "titles": {
-        "en": "Holo Graffiti",
-        "en_jp": "Holo no Graffiti",
-        "ja_jp": "ホロのぐらふぃてぃ"
-      },
-      "url": "https://kitsu.io/anime/holo-no-graffiti",
-      "poster": "https://media.kitsu.app/anime/poster_images/43740/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/43740/large.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/43740/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/43740/small.jpg"
-        }
-      },
-      "synopsis": "Comedy shorts featuring various VTuber characters from Hololive agency.(Source: AniList)",
-      "score": "78.07%",
-      "episodes": null,
-      "rank": 4,
-      "season": "ONA",
-      "startDate": "2019-05-05",
-      "year": "2019",
-      "status": "current",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "5443",
-      "id": "5443",
-      "title": "Doraemon (2005)",
-      "titles": {
-        "en": null,
-        "en_jp": "Doraemon (2005)",
-        "ja_jp": "ドラえもん (2005)"
-      },
-      "url": "https://kitsu.io/anime/doraemon-2005",
-      "poster": "https://media.kitsu.app/anime/poster_images/5443/large.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/5443/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/5443/small.jpg"
-        }
-      },
-      "synopsis": "Doraemon (2005) is the most recent anime series based on Fujiko Fujio's manga of the same name. \nIt is the 2005 version of 1979 series, with certain changes in the animation and other things.\nDoraemon is a cat-like robot who appears in the present to steer Nobita/Noby, who is a dumb, naive and clumsy boy on the right path in order to secure his future. Nobita's love interest is Shizuka Minamoto/Sue, his frenemies are Takeshi Goda/Big G and Suneo/Sneech.\n(Source: Wikipedia)",
-      "score": "77.2%",
-      "episodes": null,
-      "rank": 5,
-      "season": "TV",
-      "startDate": "2005-04-15",
-      "year": "2005",
-      "status": "current",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "13874",
-      "id": "13874",
-      "title": "Fate/Grand Order CMs",
-      "titles": {
-        "en": "Fate/Grand Order CMs",
-        "en_jp": "Fate/Grand Order CMs",
-        "ja_jp": "Fate/Grand Order CMs"
-      },
-      "url": "https://kitsu.io/anime/fate-grand-order-cms",
-      "poster": "https://media.kitsu.app/anime/13874/poster_image/large-7e2cf19707d3a00f84b42489e77ae89f.jpeg",
-      "cover": "https://media.kitsu.app/anime/13874/cover_image/large-1c64a6c38a064ef931382f057d118e78.jpeg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/13874/poster_image/large-7e2cf19707d3a00f84b42489e77ae89f.jpeg",
-          "image_url": "https://media.kitsu.app/anime/13874/poster_image/small-9b4bfdd00fa5458574f6b9e97139165b.jpeg"
-        }
-      },
-      "synopsis": "Assorted commercials for the Fate/Grand Order mobile RPG. These short animations are aired on TV and posted to Type-Moon's official YouTube channel, and advertise the game itself or promote a new in-game event. The animation is unique to these commercials and is not present in the game nor in the Fate/Grand Order series. The list of the commercials is as follows (note that CMs without animation are not present and, for the ones with long and short versions, the longer version is taken into consideration)\n\nYear 2026\n84) 「春の終わりに君を待つ」告知CM Web ver. (1 July 2026)\n83) 「？？？編 郷愁永巡刻盤 パスト･カルデア」告知TVCM 30秒ver. (3 June 2026)\n82) Fate/strange Fake × Fate/Grand Orderコラボレーションイベント「偽典共鳴幻想 スノーフィールド」CM Web ver. (1 May 2026)\n81) Fate/Grand Order TVCM 「CBC2026 マイ･カインド･オブ･アブダクション 〜ふたりのモレーと果てなき遺産〜」告知 (7 Mar 2026)\n80) Fate/Grand Order TVCM 「アフタータイム･バレンタイン2026 〜お⺟さんチョコの謎〜」告知 (8 Feb 2026)\n79)「カルデアン･フロラリア あなたの花が咲く頃に」告知TVCM (17 Jan 2026)\n\nYear 2025\n78) Fate/Grand Order 2026年お正月CM (31 Dec 2025)\n77) Fate/Grand Order「第2部 終章」告知TVCM 30秒ver. (18 Dec 2025)\n76) Fate/Grand Order「第2部 終章_序」告知TVCM (2 Dec 2025)\n75) 「ファイナル･ハロウィン2025 ～パンプキンプラネットに輝く歌姫～」告知TVCM (22 Oct 2025)\n74) 「幕末チャンバラ神話 ぐだぐだ新選組･ジ��エンド REVENGE OF MAKOTO」告知TVCM フル30秒ver. (24 Sept 2025)\n73) 「失われた創世(ヴァニッシュド･ビギニング) 未来からの方舟」告知TVCM (5 Sept 2025)\n72) 「カルデア･Ｕ－サマーアイランド ～大統領は夏の夢を見るか？～」告知TVCM (13 Aug 2025)\n71) Fate/Grand Order アニメCM 10周年告知 (3 Aug 2025)\n70) インドラの大試練 ～巡るブロークン・スカイ～ (2 July 2025)\n69) 「落涙の翼」告知TVCM (4 Jun 2025)\n68) Fate/Grand Order「冠位戴冠戦：Saber」告知アニメCM (21 May 2025)\n67) 「奏章Ⅳ 人類裁決法廷 トリニティ･メタトロニオス」告知TVCM フル30秒ver. (30 Apr 2025)\n66) Fate/Grand Order「春の新米マスター応援キャンペーン2025！」告知アニメCM (28 Mar 2025)\n65) 「育て！ マイ・リトル・ドラゴン ～鱗ある者たちの見る幻想～���告知TVCM (11 Jan 2025)\n\nYear 2024\n64) 「ポホヨラのクリスマス・イブ 夢見るサンタとくるみ割り人形」告知TVCM (8 Dec 2024)\n63) 「ぶち壊せ！ ミステリーハウス・クラフターズ ～星の鉱員と日の出の翼～」告知TVCM (13 Nov 2024)\n62) 奏章Ⅲ 新霊長後継戦 アーキタイプ･インセプション (28 Aug 2024)\n61)ＢＢプレゼンツ☆セレブサマー･エクスペリエンス！ ～逆襲のドバイ～ (14 Aug 2024)\n60) Fate/Grand Order アニメCM 「踊るドラゴン･キャッスル！ ～深海の姫君とふたつの宝玉～」告知 (28 Jun 2024)\n59) 「奏章Ⅱ 不可逆廃棄孔 イド」 告知TVCM (20 Mar 2024)\n58) Fate/Samurai Remnant×Fate/Grand Orderコラボレーションイベント「盈月剣風帖」TVCM (13 Jan 2024)\n\nYear 2023\n57) 「激走！川中島24時 ぐだぐだ超五稜郭 殺しのサインはM51」告知TVCM (29 Nov 2023)\n56) 「聖杯戦線 ～白天の城、黒夜の城～」告知TVCM (25 Oct 2023)\n55) ｢サーヴァント･サマー･フェスティバル2023！｣告知TVCM (10 Aug 2023)\n54) 「奏章Ⅰ 虚数羅針内界 ペーパームーン」 告知TVCM (18 June 2023)\n53) Fate/Grand Order Arcade × Fate/Grand Order コラボレーションイベント「螺旋証明世界 リリムハーロット」TVCM (26 Apr 2023)\n\nYear 2022\n52) Lostbelt No.7 黄金樹海紀行 ナウイ･ミクトラン 15秒TVCM (24 Dec 2022)\n51) Fate/Grand Order「ぶっちぎり茶の湯バトル ぐだぐだ新邪馬台国 地獄から帰ってきた男」告知TVCM (14 Sep 2022)\n50)「アークティック･サマーワールド！ ～カルデア真夏の魔園観光～」告知TVCM (10 Aug 2022)\n49) マンガで分かる！Fate/Grand Order×Fate/Grand Orderコラボレーションイベント「連続活劇神話 ミシシッピ･ミササイザーズ」TVCM (27 Apr 2022)\n\nYear 2021\n48) 期間限定イベント「非霊長生存圏 ツングースカ･サンクチュアリ」(18 Dec 2021)\n47) 昭和キ神計画 ぐだぐだ龍馬危機一髪！ 消えたノッブヘッドの謎 (17 Nov 2021)\n46) ハロウィン･ライジング！ ～砂塵の女王と暗黒の使徒～ (20 Oct 2021)\n45)「カルデア･サマーアドベンチャー！ ～夢追う少年と夢見る少女～」告知TVCM (8 Sept 2021)\n44) Lostbelt No.6 妖精円卓領域 アヴァロン･ル･フェ(後編) TVCM (14 July 2021)\n43) Lostbelt No.6 妖精円卓領域 アヴァロン･ル･フェ TVCM (11 June 2021)\n42) Fate/Grand Order Waltz in the MOONLIGHT/LOSTROOM×FGOコラボレーションイベント「輝け！ グレイルライブ！！ ～鶴のアイドル恩返し～」告知TVCM (26 Apr 2021)\n\nYear 2020\n41) 期間限定イベント「栄光のサンタクロース･ロード ～封じられたクリスマスプレゼント～」 TVCM (15 Dec 2020)\n40) 第2部 第5.5章「地獄界曼荼羅 平安京 轟雷一閃」 30秒CM (2 Dec 2020)\n39)「虚数大海戦イマジナリ･スクランブル ～ノーチラス浮上せよ～」告知CM 30秒ver. (9 Nov 2020)\n38)「超古代新選組列伝 ぐだぐだ邪馬台国 2020」告知CM フルver. (9 Oct 2020)\n37)「サーヴァント･サマーキャンプ！ ～カルデア･スリラーナイト～」告知CM (14 Aug 2020)\n36) Fate/Requiem×Fate/Grand Orderコラボレーションイベント「『Fate/Requiem』盤上遊戯黙示録」TVCM (25 May 2020)\n35) Lostbelt No.5 星間都市山脈 オリュンポス 30秒CM (9 Apr 2020)\n34) Fate/Grand Order TVCM (13 Feb 2020)\n\nYear 2019\n33) Lostbelt No.5 神代巨神海洋 アトランティス 30秒CM (18 Dec 2019)\n32) クリスマス2019 ナイチンゲールのクリスマス･キャロル TVCM (4 Dec 2019)\n31) セイバーウォーズ２ ～始まりの宇宙へ～ TVCM (26 Oct 2019)\n30) Fate/Grand Order TVCM (21 Sept 2019)\n29) 見参！ラスベガス御前試合 水着剣豪七色勝負！告知CM (14 Aug 2019)\n28) オール信長総進撃 ぐだぐだファイナル本能寺2019 30秒告知CM (3 July 2019)\n27) Lostbelt No.4 創世滅亡輪廻 ユガ･クシェートラ 30秒CM (15 June 2019)\n26) Fate/Grand Order TVCM (17 Apr 2019)\n25) 期間限定イベント 徳川廻天迷宮 大奥 TVCM (27 Mar 2019)\n\nYear 2018\n24) Lostbelt No.3 人智統合真国 シン 30秒CM (30 Nov 2018)\n23) Fate/Grand Order TVCM (5 Sept 2018)\n22) サーヴァント･サマー･フェスティバル！ 告知CM (7 Aug 2018)\n21) Lostbelt No.2 無間氷焔世紀 ゲッテルデメルング 消えぬ炎の快男児 30秒TVCM (18 July 2018)\n20) ぐだぐだ帝都聖杯奇譚 告知CM (6 June 2018)\n19) Fate/Apocrypha × Fate/Grand Order スペシャルイベント「Apocrypha/Inheritance of Glory」告知CM (18 May 2018)\n18) Fate/Grand Order -Cosmos in the Lostbelt-」永久凍土帝国 アナスタシア 30秒CM (3 Apr 2018)\n\nYear 2017\n17) 亜種特異点Ⅳ 禁忌降臨庭園 セイレム TVCM (28 Nov 2017)\n16) 「Fate Grand Order」TVCM 第10弾 (16 Oct 2017)\n15) デッドヒート･サマーレース！TVCM (5 Aug 2017)\n14) TVCM 第9弾 (28 June 2017)\n13) Fate/EXTRA CCC×Fate/Grand Order GW･EXスペシャルイベント「BBちゃんの逆襲/電子の海で会いましょう！」告知CM (26 Apr 2017)\n12) TVCM 第8弾 (22 Feb 2017)\n\nYear 2016\n11) TVCM 第7弾 (6 Dec 2016)\n10) 『魔法少女紀行 ～プリズマ・コーズ～』告知CM\n9) 夏だ！ 海だ！ FGO 2016 Summer TVCM (8 Aug 2016)\n8) Fate/Grand Order TV-CM 第6弾 (6 July 2016)\n7) 「Fate/Accel Zero Order」告知CM (20 Apr 2016)\n6) Fate/Grand Order TV-CM 第5弾 (25 Mar 2016)\n5)『Fate/Grand Order』×『空の境界』コラボCM (19 Feb 2016)\n\nYear 2015\n4) Fate/Grand Order TV-CM 第4弾 (30 Dec 2015)\n3) Fate/Grand Order TV-CM 第3弾 (6 Nov 2015)\n2) Fate/Grand Order TV-CM 第2弾 (27 June 2015)\n\nYear 2014\n1) Fate/Grand Order TV-CM 第1弾 (27 Dec 2014)",
-      "score": "74.83%",
-      "episodes": null,
-      "rank": 6,
-      "season": "special",
-      "startDate": "2014-12-27",
-      "year": "2014",
-      "status": "current",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "43801",
-      "id": "43801",
-      "title": "Suponjibobu Anime",
-      "titles": {
-        "en": "The SpongeBob SquarePants Anime",
-        "en_jp": "Suponjibobu Anime",
-        "ja_jp": null
-      },
-      "url": "https://kitsu.io/anime/suponjibobu-anime",
-      "poster": "https://media.kitsu.app/anime/poster_images/43801/large.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/43801/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/43801/small.jpg"
-        }
-      },
-      "synopsis": "Relentlessly hardworking SpongeBob SquarePants, lives in the undersea township of Bikini Bottom. Among him is his friends, Patrick, Squidward, and Sandy. SpongeBob is employed as a fry cook at the local burger place, the Krusty Krab, which is operated by a crustacean named Mr. Krabs. But recently new groups of evil have emerged, all trying to steal the secret formula. From Goo Lagoon to Jelly Fish Fields, watch SpongeBob, Squidward, and Sandy, battle it out in a bid for peace at the Krusty Krab, and in Bikini Bottom. (Source: IMDB)",
-      "score": "79.39%",
-      "episodes": null,
-      "rank": 7,
-      "season": "ONA",
-      "startDate": "2020-07-23",
-      "year": "2020",
-      "status": "current",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "49054",
-      "id": "49054",
-      "title": "Rock wa Lady no Tashinami Deshite",
-      "titles": {
-        "en": "Rock is a Lady’s Modesty",
-        "en_jp": "Rock wa Lady no Tashinami Deshite",
-        "ja_jp": "ロックは淑女の嗜みでして"
-      },
-      "url": "https://kitsu.io/anime/rock-wa-lady-no-tashina-mideshite",
-      "poster": "https://media.kitsu.app/anime/49054/poster_image/large-413c7dfa0e205e46e9bba4ed1181a203.jpeg",
-      "cover": "https://media.kitsu.app/anime/49054/cover_image/large-27d41ab90ec79f93ef476394b6d47ab9.jpeg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/49054/poster_image/large-413c7dfa0e205e46e9bba4ed1181a203.jpeg",
-          "image_url": "https://media.kitsu.app/anime/49054/poster_image/small-c3345ce65ebaec84dbf608c3490c9510.jpeg"
-        }
-      },
-      "synopsis": "At an elite all-girls' academy where refined young ladies gather, Lilisa Suzunomiya, now the daughter of a real estate tycoon after her mother remarried, is forced to abandon her guitar and rock music to fit in. However, her passion is reignited by sounds from the old school building, where she meets a skilled drummer who shares her love for rock. Together, they embrace their inner rockstars, elegantly clashing and shouting their way through the academy in this captivating tale of grace and rebellion.\n\n(Source: HIDIVE)",
-      "score": "76.8%",
-      "episodes": 13,
-      "rank": 8,
-      "season": "TV",
-      "startDate": "2025-04-03",
-      "year": "2025",
-      "status": "current",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "50024",
-      "id": "50024",
-      "title": "Black Clover 2nd Season",
+      "mal_id": "61967",
+      "id": "195604",
+      "title": "Black Clover Season 2",
       "titles": {
         "en": "Black Clover Season 2",
         "en_jp": "Black Clover 2nd Season",
         "ja_jp": "ブラッククローバー 第2期"
       },
-      "url": "https://kitsu.io/anime/Black-Clover-Season-2",
-      "poster": "https://media.kitsu.app/anime/50024/poster_image/large-66ce134ccedc70124be0e6bf3a6eca2e.jpeg",
-      "cover": "https://media.kitsu.app/anime/50024/cover_image/large-62990aafd712a8c60e5f39444d5724ce.jpeg",
+      "url": "https://anilist.co/anime/195604",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50024/poster_image/large-66ce134ccedc70124be0e6bf3a6eca2e.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50024/poster_image/small-359b7ebb23908c350a7ac2eb3638a881.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg"
         }
       },
       "synopsis": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.\n\n(Source: Crunchyroll)",
-      "score": "84.36%",
-      "episodes": 26,
-      "rank": 9,
-      "season": "TV",
+      "score": "88%",
+      "episodes": 13,
+      "rank": 2,
+      "season": "Fall",
       "startDate": "2026-10-03",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "49183",
-      "id": "49183",
-      "title": "Tsuihou Sareta Tensei Juukishi wa Game Sashiki de Musou Suru",
+      "mal_id": "63382",
+      "id": "206949",
+      "title": "Nia Liston: The Merciless Maiden",
       "titles": {
-        "en": null,
-        "en_jp": "Tsuihou Sareta Tensei Juukishi wa Game Sashiki de Musou Suru",
-        "ja_jp": "追放された転生重騎士はゲーム知識で無双する"
+        "en": "Nia Liston: The Merciless Maiden",
+        "en_jp": "Kyouran Reijou Nia Liston",
+        "ja_jp": "凶乱令嬢ニア・リストン"
       },
-      "url": "https://kitsu.io/anime/tsuihou-sareta-tensei-juukishi-wa-game-sashiki-de-musou-suru",
-      "poster": "https://media.kitsu.app/anime/49183/poster_image/large-a887475817aaf512873b3818518510f3.jpeg",
+      "url": "https://anilist.co/anime/206949",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206949-c5hfhixdgvy5.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png"
+        }
+      },
+      "synopsis": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!\n\n(Source: J-Novel Club)",
+      "score": "73%",
+      "episodes": 25,
+      "rank": 3,
+      "season": "Fall",
+      "startDate": "2026-10-06",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "HIDIVE",
+          "url": "https://www.hidive.com/season/39540"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "52480",
+      "id": "152677",
+      "title": "The Detective Is Already Dead Season 2",
+      "titles": {
+        "en": "The Detective Is Already Dead Season 2",
+        "en_jp": "Tantei wa Mou, Shindeiru. Season 2",
+        "ja_jp": "探偵はもう、死んでいる。Season2"
+      },
+      "url": "https://anilist.co/anime/152677",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/49183/poster_image/large-a887475817aaf512873b3818518510f3.jpeg",
-          "image_url": "https://media.kitsu.app/anime/49183/poster_image/small-e86df0d15aa9928ba984cc8f72d5e4b2.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
         }
       },
-      "synopsis": "The day a child turns fifteen, they undergo the Ritual of Divine Blessing. Already descended from a line of master swordsman, Elymas was supposed to succeed his father. However, he pulls the defective class, the Heavy Knight, and not only loses his status as future head of the household, but he's also exiled. With their unbalanced stats and seemingly useless skills, Heavy Knights are spoked of as a class for cowards and the lazy. However, Elymas knows the truth. The world he lives in is the same as the one of the game he used to play... It is the Heavy Knight that is the most powerful class of them all. Using memories from his past life, Elymas has set out to effectively conquer this entire world.\n\n(Source: K Manga)",
-      "score": "69.64%",
+      "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
+      "score": "69%",
+      "episodes": 13,
+      "rank": 4,
+      "season": "Fall",
+      "startDate": "2026-10-07",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63293",
+      "id": "205909",
+      "title": "Firefly Wedding",
+      "titles": {
+        "en": "Firefly Wedding",
+        "en_jp": "Hotaru no Yomeiri",
+        "ja_jp": "ホタルの嫁入り"
+      },
+      "url": "https://anilist.co/anime/205909",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
+        }
+      },
+      "synopsis": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal—of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.\n\n(Source: VIZ Media)",
+      "score": "77%",
+      "episodes": 12,
+      "rank": 5,
+      "season": "Fall",
+      "startDate": "2026-10-09",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00383999"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "mal_id": "61323",
+      "id": "189123",
+      "title": "Blue Box Season 2",
+      "titles": {
+        "en": "Blue Box Season 2",
+        "en_jp": "Ao no Hako Season 2",
+        "ja_jp": "アオのハコ Season２"
+      },
+      "url": "https://anilist.co/anime/189123",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
+        }
+      },
+      "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
+      "score": "83%",
+      "episodes": 12,
+      "rank": 6,
+      "season": "Fall",
+      "startDate": "2026-10-04",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81663323"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "mal_id": "60948",
+      "id": "186541",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "titles": {
+        "en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+        "en_jp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+        "ja_jp": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
+      },
+      "url": "https://anilist.co/anime/186541",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg"
+        }
+      },
+      "synopsis": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
+      "score": "68%",
+      "episodes": 13,
+      "rank": 7,
+      "season": "Fall",
+      "startDate": "2026-10-04",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "61578",
+      "id": "191656",
+      "title": "Even the Student Council Has Its Holes!",
+      "titles": {
+        "en": "Even the Student Council Has Its Holes!",
+        "en_jp": "Seitokai ni mo Ana wa Aru!",
+        "ja_jp": "生徒会にも穴はある！"
+      },
+      "url": "https://anilist.co/anime/191656",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191656-JQILdzh3FQxN.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png"
+        }
+      },
+      "synopsis": "This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.\n\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.\n\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!\n\n(Source: Even the Student Council Has Its Holes! Official Site)",
+      "score": "75%",
+      "episodes": 12,
+      "rank": 8,
+      "season": "Fall",
+      "startDate": "2026-10-04",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "64534",
+      "id": "213805",
+      "title": "The Ramparts of Ice Season 2",
+      "titles": {
+        "en": "The Ramparts of Ice Season 2",
+        "en_jp": "Koori no Jouheki 2nd Season",
+        "ja_jp": "氷の城壁 第2期"
+      },
+      "url": "https://anilist.co/anime/213805",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213805-DKKoBepaY2bj.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png"
+        }
+      },
+      "synopsis": "Koyuki, the isolated girl; Miki, the former school idol; Minato, the guy with no concept of personal space; and Youta, the gentle basketball player. Clumsy, frustrating, yet deeply endearing — this coming-of-age ensemble drama of crisscrossing hearts marches on.\n\nAs they grow closer, Koyuki and Minato begin to develop feelings for each other that go beyond mere friendship. Meanwhile, Youta finally confesses to Miki the feelings he's harbored for years. Some speak their hearts while others keep their emotions hidden, causing their paths — and their feelings for one another — to continuously cross and pass by… \n\n(Source: Netflix)",
+      "score": "84%",
+      "episodes": 13,
+      "rank": 9,
+      "season": "Fall",
+      "startDate": "2026-10-02",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/82031882"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "59741",
+      "id": "180136",
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "titles": {
+        "en": "The Exiled Heavy Knight Knows How to Game the System",
+        "en_jp": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+        "ja_jp": "追放された転生重騎士はゲーム知識で無双する"
+      },
+      "url": "https://anilist.co/anime/180136",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg"
+        }
+      },
+      "synopsis": "Born into a prestigious family of master swordsmen, Elymas Edvaughn’s future shatters when he awakens the so-called “defective” Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the “weakest” class.\n\n(Source: Crunchyroll)",
+      "score": "68%",
       "episodes": 26,
       "rank": 10,
-      "season": "TV",
+      "season": "Summer",
       "startDate": "2026-07-03",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     }
   ],
   "newThisWeek": [
     {
-      "mal_id": "50851",
-      "id": "50851",
-      "title": "Demon's Crest",
+      "mal_id": "61967",
+      "id": "195604",
+      "title": "Black Clover Season 2",
       "titles": {
-        "en": "Devil's Crest",
-        "en_jp": "Demon's Crest",
-        "ja_jp": "デモンズ・クレスト"
+        "en": "Black Clover Season 2",
+        "en_jp": "Black Clover 2nd Season",
+        "ja_jp": "ブラッククローバー 第2期"
       },
-      "url": "https://kitsu.io/anime/demons-crest",
-      "poster": "https://media.kitsu.app/anime/50851/poster_image/large-50302553f05a93d3ae7a21c18f331dee.jpeg",
-      "cover": null,
+      "url": "https://anilist.co/anime/195604",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50851/poster_image/large-50302553f05a93d3ae7a21c18f331dee.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50851/poster_image/small-3c0ae49555eeedb37a6171d65e752ba9.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg"
         }
       },
-      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic , a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
-      "score": "N/A",
-      "episodes": null,
+      "synopsis": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.\n\n(Source: Crunchyroll)",
+      "score": "88%",
+      "episodes": 13,
       "rank": 1,
-      "season": "TV",
-      "startDate": "2026-11-06",
+      "season": "Fall",
+      "startDate": "2026-10-03",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "51022",
-      "id": "51022",
-      "title": "Yuruyuru Zukan",
+      "mal_id": "63293",
+      "id": "205909",
+      "title": "Firefly Wedding",
       "titles": {
-        "en": null,
-        "en_jp": "Yuruyuru Zukan",
-        "ja_jp": "ゆるゆる図鑑"
+        "en": "Firefly Wedding",
+        "en_jp": "Hotaru no Yomeiri",
+        "ja_jp": "ホタルの嫁入り"
       },
-      "url": "https://kitsu.io/anime/yuruyuru-zukan",
-      "poster": "https://media.kitsu.app/anime/51022/poster_image/large-f055fd0a9690689edbb46f49fe67fea3.jpeg",
-      "cover": null,
+      "url": "https://anilist.co/anime/205909",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/51022/poster_image/large-f055fd0a9690689edbb46f49fe67fea3.jpeg",
-          "image_url": "https://media.kitsu.app/anime/51022/poster_image/small-8b39435b351403f9bd889c6060e2c8e8.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
         }
       },
-      "synopsis": "Gakken's hugely popular illustrated encyclopedia series, which everyone can enjoy with its laid-back four-panel comics, is finally being adapted into a TV anime!\n\nDiscover surprising aspects and fun facts about living creatures—full of secrets that will make you say, \"Wow!\"\n\nEnjoy this new kind of anime that makes even scary things fun and easy to watch, with its cute art style.\n\n(Source: Official Site, translated)",
-      "score": "N/A",
-      "episodes": null,
+      "synopsis": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal—of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.\n\n(Source: VIZ Media)",
+      "score": "77%",
+      "episodes": 12,
       "rank": 2,
-      "season": "TV",
-      "startDate": "2026-10-31",
+      "season": "Fall",
+      "startDate": "2026-10-09",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00383999"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "50587",
-      "id": "50587",
-      "title": "Junket Bank",
+      "mal_id": "61578",
+      "id": "191656",
+      "title": "Even the Student Council Has Its Holes!",
       "titles": {
-        "en": null,
-        "en_jp": "Junket Bank",
-        "ja_jp": "ジャンケットバンク"
+        "en": "Even the Student Council Has Its Holes!",
+        "en_jp": "Seitokai ni mo Ana wa Aru!",
+        "ja_jp": "生徒会にも穴はある！"
       },
-      "url": "https://kitsu.io/anime/junket-bank",
-      "poster": "https://media.kitsu.app/anime/50587/poster_image/large-134b7bc74fda2bcb73f77f979966fa72.jpeg",
-      "cover": null,
+      "url": "https://anilist.co/anime/191656",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191656-JQILdzh3FQxN.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50587/poster_image/large-134b7bc74fda2bcb73f77f979966fa72.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50587/poster_image/small-83173bf5bc9f0ad40028f9903118d415.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png"
         }
       },
-      "synopsis": "Mitarai, a bank clerk bored with his everyday life and work, soon finds himself transferred to the \"Appraisal Unit.\" Guided by his new boss Usami, Mitarai's led through a secret underground passage within the bank where a new, exciting world of gambling awaits.",
-      "score": "N/A",
-      "episodes": null,
+      "synopsis": "This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.\n\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.\n\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!\n\n(Source: Even the Student Council Has Its Holes! Official Site)",
+      "score": "75%",
+      "episodes": 12,
       "rank": 3,
-      "season": "TV",
-      "startDate": "2026-10-31",
+      "season": "Fall",
+      "startDate": "2026-10-04",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [],
       "hasSub": true,
-      "hasDub": true
+      "hasDub": false
     },
     {
-      "mal_id": "50336",
-      "id": "50336",
-      "title": "Shuiro no Kamen",
+      "mal_id": "61323",
+      "id": "189123",
+      "title": "Blue Box Season 2",
       "titles": {
-        "en": "The Vermilion Mask",
-        "en_jp": "Shuiro no Kamen",
-        "ja_jp": "朱色の仮面"
+        "en": "Blue Box Season 2",
+        "en_jp": "Ao no Hako Season 2",
+        "ja_jp": "アオのハコ Season２"
       },
-      "url": "https://kitsu.io/anime/shuiro-no-kamen",
-      "poster": "https://media.kitsu.app/anime/50336/poster_image/large-7645f18eefc0f256781cc07b922dbd92.jpeg",
-      "cover": null,
+      "url": "https://anilist.co/anime/189123",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50336/poster_image/large-7645f18eefc0f256781cc07b922dbd92.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50336/poster_image/small-d0bd9038230c87b3721067284cb15672.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
         }
       },
-      "synopsis": "The mask causes disaster. The mask prefers slaughter. The mask has a will. A traveling mask merchant Pell who can create a mysterious mask that grants abilities. In a city with a gloomy atmosphere, I meet a mysterious girl, Sona ...!? The boy begins to walk at the end of publicity and self-discipline! Masked battle fantasy!",
-      "score": "N/A",
-      "episodes": null,
+      "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
+      "score": "83%",
+      "episodes": 12,
       "rank": 4,
-      "season": "TV",
-      "startDate": "2026-10-31",
+      "season": "Fall",
+      "startDate": "2026-10-04",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81663323"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "51164",
-      "id": "51164",
-      "title": "Luo De Dao Xueyuan",
+      "mal_id": "64534",
+      "id": "213805",
+      "title": "The Ramparts of Ice Season 2",
       "titles": {
-        "en": "Arknights: Rhodes Academy",
-        "en_jp": "Luo De Dao Xueyuan",
-        "ja_jp": "罗德岛学院"
+        "en": "The Ramparts of Ice Season 2",
+        "en_jp": "Koori no Jouheki 2nd Season",
+        "ja_jp": "氷の城壁 第2期"
       },
-      "url": "https://kitsu.io/anime/luo-de-dao-xueyuan",
-      "poster": "https://media.kitsu.app/anime/51164/poster_image/large-3b230142c68f6707813e01a59bb4e820.jpeg",
-      "cover": null,
+      "url": "https://anilist.co/anime/213805",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213805-DKKoBepaY2bj.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/51164/poster_image/large-3b230142c68f6707813e01a59bb4e820.jpeg",
-          "image_url": "https://media.kitsu.app/anime/51164/poster_image/small-8a92a63070ff1f6eec3cf5b025821f4b.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png"
         }
       },
-      "synopsis": "No synopsis available.",
-      "score": "N/A",
-      "episodes": null,
+      "synopsis": "Koyuki, the isolated girl; Miki, the former school idol; Minato, the guy with no concept of personal space; and Youta, the gentle basketball player. Clumsy, frustrating, yet deeply endearing — this coming-of-age ensemble drama of crisscrossing hearts marches on.\n\nAs they grow closer, Koyuki and Minato begin to develop feelings for each other that go beyond mere friendship. Meanwhile, Youta finally confesses to Miki the feelings he's harbored for years. Some speak their hearts while others keep their emotions hidden, causing their paths — and their feelings for one another — to continuously cross and pass by… \n\n(Source: Netflix)",
+      "score": "84%",
+      "episodes": 13,
       "rank": 5,
-      "season": "ONA",
-      "startDate": "2026-10-25",
+      "season": "Fall",
+      "startDate": "2026-10-02",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/82031882"
+        }
+      ],
       "hasSub": true,
-      "hasDub": true
+      "hasDub": false
     },
     {
-      "mal_id": "51133",
-      "id": "51133",
-      "title": "Dreamland",
+      "mal_id": "59088",
+      "id": "178083",
+      "title": "Tokyo Revengers: War of the Three Titans Arc",
       "titles": {
-        "en": "Dreamland",
-        "en_jp": null,
-        "ja_jp": null
+        "en": "Tokyo Revengers: War of the Three Titans Arc",
+        "en_jp": "Tokyo Revengers: Santen Sensou-hen",
+        "ja_jp": "東京リベンジャーズ 三天戦争編"
       },
-      "url": "https://kitsu.io/anime/dreamland-ona",
-      "poster": "https://media.kitsu.app/anime/51133/poster_image/large-07227863bc34e8f4404422dc76f3f974.jpeg",
-      "cover": "https://media.kitsu.app/anime/51133/cover_image/large-fb02e605da4083c1e48849ed6b8df783.jpeg",
+      "url": "https://anilist.co/anime/178083",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+      "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/51133/poster_image/large-07227863bc34e8f4404422dc76f3f974.jpeg",
-          "image_url": "https://media.kitsu.app/anime/51133/poster_image/small-295b1177301db243e15bf5ac03a372f2.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg"
         }
       },
-      "synopsis": "Ever since his mother died in a fire, Terrence has drifted through life in a fog of apathy, terrified by any flame. The same nightmare haunts him every night until he finally confronts his phobia. By overcoming his fear, Terrence becomes a Voyager, able to command fire and cross into Dreamland, the mysterious dimension where humanity’s dreams and nightmares come to life.\n\n(Source: Crunchyroll)",
-      "score": "N/A",
-      "episodes": 10,
+      "synopsis": "Sequel to Tokyo Revengers: Tenjiku-hen.",
+      "score": "78%",
+      "episodes": 13,
       "rank": 6,
-      "season": "ONA",
-      "startDate": "2026-10-18",
+      "season": "Fall",
+      "startDate": "2026-10-03",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "51158",
-      "id": "51158",
-      "title": "Da Li Si Rizhi 3rd Season",
+      "mal_id": "63382",
+      "id": "206949",
+      "title": "Nia Liston: The Merciless Maiden",
       "titles": {
-        "en": "White Cat Legend 3",
-        "en_jp": null,
-        "ja_jp": null
+        "en": "Nia Liston: The Merciless Maiden",
+        "en_jp": "Kyouran Reijou Nia Liston",
+        "ja_jp": "凶乱令嬢ニア・リストン"
       },
-      "url": "https://kitsu.io/anime/da-li-si-rizhi-3rd-season",
-      "poster": "https://media.kitsu.app/anime/51158/poster_image/large-113dbe7d70d524a5e42f1c6daac77bfb.jpeg",
-      "cover": null,
+      "url": "https://anilist.co/anime/206949",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206949-c5hfhixdgvy5.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/51158/poster_image/large-113dbe7d70d524a5e42f1c6daac77bfb.jpeg",
-          "image_url": "https://media.kitsu.app/anime/51158/poster_image/small-eb35d7bed4fbfecb6dbca012d6c34b44.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png"
         }
       },
-      "synopsis": "Third season of Da Li Si Rizhi.",
-      "score": "N/A",
-      "episodes": 16,
+      "synopsis": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!\n\n(Source: J-Novel Club)",
+      "score": "73%",
+      "episodes": 25,
       "rank": 7,
-      "season": "ONA",
-      "startDate": "2026-10-15",
+      "season": "Fall",
+      "startDate": "2026-10-06",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "HIDIVE",
+          "url": "https://www.hidive.com/season/39540"
+        }
+      ],
       "hasSub": true,
-      "hasDub": true
+      "hasDub": false
     },
     {
-      "mal_id": "51176",
-      "id": "51176",
-      "title": "Hotaru no Yomeiri: Choitashi",
+      "mal_id": "60948",
+      "id": "186541",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "titles": {
-        "en": null,
-        "en_jp": "Hotaru no Yomeiri: Choitashi",
-        "ja_jp": "ホタルの嫁入り ちょいたし"
+        "en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+        "en_jp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+        "ja_jp": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
       },
-      "url": "https://kitsu.io/anime/hotaru-no-yomeiri-choitashi",
-      "poster": "https://media.kitsu.app/anime/51176/poster_image/large-94148ef83ce1b6e64bcb1bbe3a3fc831.jpeg",
+      "url": "https://anilist.co/anime/186541",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/51176/poster_image/large-94148ef83ce1b6e64bcb1bbe3a3fc831.jpeg",
-          "image_url": "https://media.kitsu.app/anime/51176/poster_image/small-887eb0a84b64c3dad8b7efd38eda5518.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg"
         }
       },
-      "synopsis": "Mini anime for Hotari no Yomeiri released on YouTube.",
-      "score": "N/A",
-      "episodes": null,
+      "synopsis": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
+      "score": "68%",
+      "episodes": 13,
       "rank": 8,
-      "season": "ONA",
-      "startDate": "2026-10-12",
+      "season": "Fall",
+      "startDate": "2026-10-04",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63367",
+      "id": "206814",
+      "title": "Dragon Ball Super: Beerus",
+      "titles": {
+        "en": "Dragon Ball Super: Beerus",
+        "en_jp": "Dragon Ball Super: Beerus",
+        "ja_jp": "ドラゴンボール超 ビルス"
+      },
+      "url": "https://anilist.co/anime/206814",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg"
+        }
+      },
+      "synopsis": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.\n\nEven Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear… Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza—and suddenly appears before Goku.\n\nTargeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his alliesa—a conflict that will shake the entire universe.\n\n(Source: Official Site)\n\nNote: “Enhanced” edition of Dragon Ball Super, featuring a large volume of newly added and redrawn cuts, a reconstructed narrative, and updated visuals for a more immersive and faithful representation of Akira Toriyama’s original manga.",
+      "score": "80%",
+      "episodes": null,
+      "rank": 9,
+      "season": "Fall",
+      "startDate": "2026-10-11",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/83189604"
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "51011",
-      "id": "51011",
-      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "mal_id": "63292",
+      "id": "205896",
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "titles": {
-        "en": null,
+        "en": "Full Clearing Another World under a Goddess with Zero Believers",
         "en_jp": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
         "ja_jp": "信者ゼロの女神サマと始める異世界攻略"
       },
-      "url": "https://kitsu.io/anime/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
-      "poster": "https://media.kitsu.app/anime/51011/poster_image/large-2f336f18f870e0ff6ac13f3d7545bc91.jpeg",
+      "url": "https://anilist.co/anime/205896",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/51011/poster_image/large-2f336f18f870e0ff6ac13f3d7545bc91.jpeg",
-          "image_url": "https://media.kitsu.app/anime/51011/poster_image/small-d302c60f2c48ba8a12f6332060ec3e13.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg"
         }
       },
       "synopsis": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.\n\n(Source: J-Novel Club)",
-      "score": "N/A",
-      "episodes": 12,
-      "rank": 9,
-      "season": "TV",
-      "startDate": "2026-10-11",
-      "year": "2026",
-      "status": "current",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "50822",
-      "id": "50822",
-      "title": "Diamond no Ace act II: Second Season Part 2",
-      "titles": {
-        "en": "Ace of Diamond Act II Season 2 Part 2",
-        "en_jp": "Diamond no Ace act II: Second Season Part 2",
-        "ja_jp": "ダイヤのA actⅡ -Second Season- 第2クール"
-      },
-      "url": "https://kitsu.io/anime/diamond-no-ace-act-ii-second-season-part-2",
-      "poster": "https://media.kitsu.app/anime/50822/poster_image/large-2059f27c52786e97231557931bec2f8b.jpeg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50822/poster_image/large-2059f27c52786e97231557931bec2f8b.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50822/poster_image/small-802ef377243ca478cbf68a178251fd0e.jpeg"
-        }
-      },
-      "synopsis": "The second cour of the second season of Diamond no Ace act II.",
-      "score": "N/A",
-      "episodes": 12,
+      "score": "65%",
+      "episodes": null,
       "rank": 10,
-      "season": "TV",
+      "season": "Fall",
       "startDate": "2026-10-11",
       "year": "2026",
       "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers"
+        }
+      ],
       "hasSub": true,
-      "hasDub": true
+      "hasDub": false
     }
   ],
   "top": [
     {
-      "mal_id": "7442",
-      "id": "7442",
-      "title": "Attack on Titan",
+      "mal_id": "52991",
+      "id": "154587",
+      "title": "Frieren: Beyond Journey’s End",
       "titles": {
-        "en": "Attack on Titan",
-        "en_jp": "Shingeki no Kyojin",
-        "ja_jp": "進撃の巨人"
+        "en": "Frieren: Beyond Journey’s End",
+        "en_jp": "Sousou no Frieren",
+        "ja_jp": "葬送のフリーレン"
       },
-      "url": "https://kitsu.io/anime/attack-on-titan",
-      "poster": "https://media.kitsu.app/anime/poster_images/7442/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/7442/large.jpg",
+      "url": "https://anilist.co/anime/154587",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154587-ivXNJ23SM1xB.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/7442/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/7442/small.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154587-qQTzQnEJJ3oB.jpg"
         }
       },
-      "synopsis": "Centuries ago, mankind was slaughtered to near extinction by monstrous humanoid creatures called titans, forcing humans to hide in fear behind enormous concentric walls. What makes these giants truly terrifying is that their taste for human flesh is not born out of hunger but what appears to be out of pleasure. To ensure their survival, the remnants of humanity began living within defensive barriers, resulting in one hundred years without a single titan encounter. However, that fragile calm is soon shattered when a colossal titan manages to breach the supposedly impregnable outer wall, reigniting the fight for survival against the man-eating abominations.\n\nAfter witnessing a horrific personal loss at the hands of the invading creatures, Eren Yeager dedicates his life to their eradication by enlisting into the Survey Corps, an elite military unit that combats the merciless humanoids outside the protection of the walls. Based on Hajime Isayama's award-winning manga, Shingeki no Kyojin follows Eren, along with his adopted sister Mikasa Ackerman and his childhood friend Armin Arlert, as they join the brutal war against the titans and race to discover a way of defeating them before the last walls are breached.\n\n(Source: MAL Rewrite)",
-      "score": "84.38%",
-      "episodes": 25,
+      "synopsis": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her? Decades after their victory, the funeral of one her friends confronts Frieren with her own near immortality. Frieren sets out to fulfill the last wishes of her comrades and finds herself beginning a new adventure…\n\n(Source: Crunchyroll)",
+      "score": "90%",
+      "episodes": 28,
       "rank": 1,
-      "season": "TV",
-      "startDate": "2013-04-07",
-      "year": "2013",
+      "season": "Fall",
+      "startDate": "2023-09-29",
+      "year": "2023",
       "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GG5H5XQX4/frieren-beyond-journeys-end"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81726714"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/frieren-beyond-journeys-end-1d4725f8-06d1-43fb-a077-72143ac5502f"
+        },
+        {
+          "site": "Amazon Prime Video",
+          "url": "https://www.primevideo.com/detail/0FCJEHY4FXTDVCLZ5NR9A0N42N"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "11469",
-      "id": "11469",
-      "title": "Boku no Hero Academia",
+      "mal_id": "39486",
+      "id": "114129",
+      "title": "Gintama: THE VERY FINAL",
       "titles": {
-        "en": "My Hero Academia",
-        "en_jp": "Boku no Hero Academia",
-        "ja_jp": "僕のヒーローアカデミア"
+        "en": "Gintama: THE VERY FINAL",
+        "en_jp": "Gintama: THE FINAL",
+        "ja_jp": "銀魂 THE FINAL"
       },
-      "url": "https://kitsu.io/anime/boku-no-hero-academia",
-      "poster": "https://media.kitsu.app/anime/poster_images/11469/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/11469/large.jpg",
+      "url": "https://anilist.co/anime/114129",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx114129-RLgSuh6YbeYx.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/114129-ZsLDkdwaYeJY.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/11469/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/11469/small.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx114129-RLgSuh6YbeYx.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx114129-RLgSuh6YbeYx.jpg"
         }
       },
-      "synopsis": "What would the world be like if 80 percent of the population manifested extraordinary superpowers called “Quirks” at age four? Heroes and villains would be battling it out everywhere! Becoming a hero would mean learning to use your power, but where would you go to study? U.A. High's Hero Program of course! But what would you do if you were one of the 20 percent who were born Quirkless?\n\nMiddle school student Izuku Midoriya wants to be a hero more than anything, but he hasn't got an ounce of power in him. With no chance of ever getting into the prestigious U.A. High School for budding heroes, his life is looking more and more like a dead end. Then an encounter with All Might, the greatest hero of them all gives him a chance to change his destiny…\n\n(Source: Viz Media)",
-      "score": "82.98%",
-      "episodes": 13,
+      "synopsis": "Two years have passed following the Tendoshuu's invasion of the O-Edo Central Terminal. Since then, the Yorozuya have gone their separate ways. Foreseeing Utsuro's return, Gintoki Sakata begins surveying Earth's ley lines for traces of the other man's Altana. After an encounter with the remnants of the Tendoshuu—who continue to press on in search of immortality—Gintoki returns to Edo.\n\nLater, the regrouped Shinsengumi and Yorozuya begin an attack on the occupied Central Terminal. With the Altana harvested by the wreckage of the Tendoshuu's ship in danger of detonating, the Yorozuya and their allies fight their enemies while the safety of Edo—and the rest of the world—hangs in the balance. Fulfilling the wishes of their teacher, Shouyou Yoshida's former students unite and relive their pasts one final time in an attempt to save their futures.",
+      "score": "90%",
+      "episodes": 1,
       "rank": 2,
-      "season": "TV",
-      "startDate": "2016-04-03",
-      "year": "2016",
+      "season": "Winter",
+      "startDate": "2021-01-08",
+      "year": "2021",
       "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/gintama-the-very-final"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "12268",
-      "id": "12268",
-      "title": "Boku no Hero Academia 2",
+      "mal_id": "28977",
+      "id": "20996",
+      "title": "Gintama Season 3",
       "titles": {
-        "en": "My Hero Academia Season 2",
-        "en_jp": "Boku no Hero Academia 2",
-        "ja_jp": "僕のヒーローアカデミア２"
+        "en": "Gintama Season 3",
+        "en_jp": "Gintama°",
+        "ja_jp": "銀魂゜"
       },
-      "url": "https://kitsu.io/anime/boku-no-hero-academia-2nd-season",
-      "poster": "https://media.kitsu.app/anime/poster_images/12268/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/12268/large.jpg",
+      "url": "https://anilist.co/anime/20996",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20996-kBEGEGdeK1r7.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20996-gaNJKtjmy3Pf.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/12268/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/12268/small.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20996-kBEGEGdeK1r7.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20996-kBEGEGdeK1r7.jpg"
         }
       },
-      "synopsis": "Taking off right after the last episode of the first season. The school is temporarily closed due to security. When U.A. restarts, it is announced that the highly anticipated School Sports Festival will soon be taking place. All classes: Hero, Support, General and Business will be participating. Tournaments all around will decide who is the top Hero in training.\n\n(Source: Anime News Network)",
-      "score": "83.07%",
-      "episodes": 25,
+      "synopsis": "Gintoki, Shinpachi, and Kagura return as the fun-loving but broke members of the Yorozuya team! Living in an alternate-reality Edo, where swords are prohibited and alien overlords have conquered Japan, they try to thrive on doing whatever work they can get their hands on. However, Shinpachi and Kagura still haven't been paid... Does Gin-chan really spend all that cash playing pachinko?\n\nMeanwhile, when Gintoki drunkenly staggers home one night, an alien spaceship crashes nearby. A fatally injured crew member emerges from the ship and gives Gintoki a strange, clock-shaped device, warning him that it is incredibly powerful and must be safeguarded. Mistaking it for his alarm clock, Gintoki proceeds to smash the device the next morning and suddenly discovers that the world outside his apartment has come to a standstill. With Kagura and Shinpachi at his side, he sets off to get the device fixed; though, as usual, nothing is ever that simple for the Yorozuya team.\n\nFilled with tongue-in-cheek humor and moments of heartfelt emotion, Gintama's fourth season finds Gintoki and his friends facing both their most hilarious misadventures and most dangerous crises yet.\n\n(Source: MAL Rewrite)",
+      "score": "90%",
+      "episodes": 51,
       "rank": 3,
-      "season": "TV",
-      "startDate": "2017-04-01",
-      "year": "2017",
-      "status": "finished",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "10740",
-      "id": "10740",
-      "title": "One Punch Man",
-      "titles": {
-        "en": null,
-        "en_jp": "One Punch Man",
-        "ja_jp": "ワンパンマン"
-      },
-      "url": "https://kitsu.io/anime/one-punch-man",
-      "poster": "https://media.kitsu.app/anime/poster_images/10740/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/10740/large.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/10740/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/10740/small.jpg"
-        }
-      },
-      "synopsis": "The seemingly ordinary and unimpressive Saitama has a rather unique hobby: being a hero. In order to pursue his childhood dream, he trained relentlessly for three years—and lost all of his hair in the process. Now, Saitama is incredibly powerful, so much so that no enemy is able to defeat him in battle. In fact, all it takes to defeat evildoers with just one punch has led to an unexpected problem—he is no longer able to enjoy the thrill of battling and has become quite bored.\n\nThis all changes with the arrival of Genos, a 19-year-old cyborg, who wishes to be Saitama's disciple after seeing what he is capable of. Genos proposes that the two join the Hero Association in order to become certified heroes that will be recognized for their positive contributions to society, and Saitama, shocked that no one knows who he is, quickly agrees. And thus begins the story of One Punch Man, an action-comedy that follows an eccentric individual who longs to fight strong enemies that can hopefully give him the excitement he once felt and just maybe, he'll become popular in the process.\n\n(Source: MAL Rewrite)",
-      "score": "83.4%",
-      "episodes": 12,
-      "rank": 4,
-      "season": "TV",
-      "startDate": "2015-10-05",
+      "season": "Spring",
+      "startDate": "2015-04-08",
       "year": "2015",
       "status": "finished",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "13881",
-      "id": "13881",
-      "title": "Boku no Hero Academia 3",
-      "titles": {
-        "en": "My Hero Academia Season 3",
-        "en_jp": "Boku no Hero Academia 3",
-        "ja_jp": "僕のヒーローアカデミア３"
-      },
-      "url": "https://kitsu.io/anime/boku-no-hero-academia-3rd-season",
-      "poster": "https://media.kitsu.app/anime/poster_images/13881/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/13881/large.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/13881/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/13881/small.jpg"
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/gintama"
         }
-      },
-      "synopsis": "Summer is here, and the heroes of Class 1-A and 1-B are in for the toughest training camp of their lives! A group of seasoned pros pushes everyone's Quirks to new heights as the students face one overwhelming challenge after another. Braving the elements in this secret location becomes the least of their worries when routine training turns into a critical struggle for survival.\n\n(Source: Crunchyroll)",
-      "score": "83.35%",
-      "episodes": 25,
-      "rank": 5,
-      "season": "TV",
-      "startDate": "2018-04-07",
-      "year": "2018",
-      "status": "finished",
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "1376",
-      "id": "1376",
-      "title": "Death Note",
-      "titles": {
-        "en": "Death Note",
-        "en_jp": "Death Note",
-        "ja_jp": "デスノート"
-      },
-      "url": "https://kitsu.io/anime/death-note",
-      "poster": "https://media.kitsu.app/anime/poster_images/1376/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/1376/large.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/1376/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/1376/small.jpg"
-        }
-      },
-      "synopsis": "A shinigami, as a god of death, can kill any person—provided they see their victim's face and write their victim's name in a notebook called a Death Note. One day, Ryuk, bored by the shinigami lifestyle and interested in seeing how a human would use a Death Note, drops one into the human realm.\n\nHigh school student and prodigy Light Yagami stumbles upon the Death Note and—since he deplores the state of the world—tests the deadly notebook by writing a criminal's name in it. When the criminal dies immediately following his experiment with the Death Note, Light is greatly surprised and quickly recognizes how devastating the power that has fallen into his hands could be.\n\nWith this divine capability, Light decides to extinguish all criminals in order to build a new world where crime does not exist and people worship him as a god. Police, however, quickly discover that a serial killer is targeting criminals and, consequently, try to apprehend the culprit. To do this, the Japanese investigators count on the assistance of the best detective in the world: a young and eccentric man known only by the name of L.\n\n(Source: MAL Rewrite)",
-      "score": "83.03%",
-      "episodes": 37,
-      "rank": 6,
-      "season": "TV",
-      "startDate": "2006-10-04",
-      "year": "2006",
-      "status": "finished",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "3936",
-      "id": "3936",
+      "mal_id": "5114",
+      "id": "5114",
       "title": "Fullmetal Alchemist: Brotherhood",
       "titles": {
         "en": "Fullmetal Alchemist: Brotherhood",
-        "en_jp": "Hagane no Renkinjutsushi: Fullmetal Alchemist",
+        "en_jp": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST",
         "ja_jp": "鋼の錬金術師 FULLMETAL ALCHEMIST"
       },
-      "url": "https://kitsu.io/anime/fullmetal-alchemist-brotherhood",
-      "poster": "https://media.kitsu.app/anime/poster_images/3936/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/3936/large.jpg",
+      "url": "https://anilist.co/anime/5114",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5114-nSWCgQlmOMtj.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/5114-q0V5URebphSG.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/3936/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/3936/small.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5114-nSWCgQlmOMtj.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx5114-nSWCgQlmOMtj.jpg"
         }
       },
       "synopsis": "\"In order for something to be obtained, something of equal value must be lost.\"\n\nAlchemy is bound by this Law of Equivalent Exchange—something the young brothers Edward and Alphonse Elric only realize after attempting human transmutation: the one forbidden act of alchemy. They pay a terrible price for their transgression—Edward loses his left leg, Alphonse his physical body. It is only by the desperate sacrifice of Edward's right arm that he is able to affix Alphonse's soul to a suit of armor. Devastated and alone, it is the hope that they would both eventually return to their original bodies that gives Edward the inspiration to obtain metal limbs called \"automail\" and become a state alchemist, the Fullmetal Alchemist.\n\nThree years of searching later, the brothers seek the Philosopher's Stone, a mythical relic that allows an alchemist to overcome the Law of Equivalent Exchange. Even with military allies Colonel Roy Mustang, Lieutenant Riza Hawkeye, and Lieutenant Colonel Maes Hughes on their side, the brothers find themselves caught up in a nationwide conspiracy that leads them not only to the true nature of the elusive Philosopher's Stone, but their country's murky history as well. In between finding a serial killer and racing against time, Edward and Alphonse must ask themselves if what they are doing will make them human again... or take away their humanity.\n\n(Source: MAL Rewrite)",
-      "score": "83.06%",
+      "score": "90%",
       "episodes": 64,
-      "rank": 7,
-      "season": "TV",
+      "rank": 4,
+      "season": "Spring",
       "startDate": "2009-04-05",
       "year": "2009",
       "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Hulu",
+          "url": "http://www.hulu.com/fullmetal-alchemist-brotherhood"
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/fullmetal-alchemist-brotherhood"
+        },
+        {
+          "site": "Amazon Prime Video",
+          "url": "https://www.amazon.com/One-All/dp/B002T8C202/ref=sr_1_52/146-1307517-0174061?s=instant-video&rps=1&ie=UTF8&qid=1528858933&sr=1-52&refinements=p_n_theme_browse-bin%3A2650364011%2Cp_85%3A2470955011%2Cp_n_entity_type%3A14069184011%7C14069185011"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/70204981"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "11614",
-      "id": "11614",
-      "title": "Kimi no Na wa.",
+      "mal_id": "57555",
+      "id": "171627",
+      "title": "Chainsaw Man – The Movie: Reze Arc",
       "titles": {
-        "en": "Your Name.",
-        "en_jp": "Kimi no Na wa.",
-        "ja_jp": "君の名は。"
+        "en": "Chainsaw Man – The Movie: Reze Arc",
+        "en_jp": "Chainsaw Man: Reze-hen",
+        "ja_jp": "チェンソーマン レゼ篇"
       },
-      "url": "https://kitsu.io/anime/kimi-no-na-wa",
-      "poster": "https://media.kitsu.app/anime/poster_images/11614/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/11614/large.jpg",
+      "url": "https://anilist.co/anime/171627",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171627-ZN9D7P46yHnw.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171627-7esVHhgw69rn.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/11614/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/11614/small.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171627-ZN9D7P46yHnw.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171627-ZN9D7P46yHnw.png"
         }
       },
-      "synopsis": "From director Makoto Shinkai, the innovative mind behind Voices of a Distant Star and 5 Centimeters Per Second, comes a beautiful masterpiece about time, the thread of fate, and the hearts of two young souls.\n\nThe day the stars fell, two lives changed forever. High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other. Yet, somehow, it works. They build a connection and communicate by leaving notes, messages, and more importantly, an imprint.\n\nWhen a dazzling comet lights up the night’s sky, it dawns on them. They want something more from this connection—a chance to meet, an opportunity to truly know each other. Tugging at the string of fate, they try to find a way to each other. But distance isn’t the only thing keeping them apart. Is their bond strong enough to face the cruel irony of time? Or is their meeting nothing more than a wish upon the stars?\n\n(Source: FUNimation Films)",
-      "score": "83.32%",
+      "synopsis": "Denji became “Chainsaw Man”, a boy with a devil’s heart, and is now part of Special Division 4’s devil hunters. After a date with Makima, the woman of his dreams, Denji takes shelter from the rain. There he meets Reze, a girl who works in a café.\n\n(Source: MAPPA CHANNEL)",
+      "score": "90%",
       "episodes": 1,
-      "rank": 8,
-      "season": "movie",
-      "startDate": "2016-08-26",
-      "year": "2016",
+      "rank": 5,
+      "season": "Summer",
+      "startDate": "2025-09-19",
+      "year": "2025",
       "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GNVHKN92K/chainsaw-man--the-movie-reze-arc"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "6448",
-      "id": "6448",
-      "title": "Hunter x Hunter (2011)",
+      "mal_id": "61316",
+      "id": "189046",
+      "title": "Re:ZERO -Starting Life in Another World- Season 4",
       "titles": {
-        "en": "Hunter x Hunter (2011)",
-        "en_jp": "Hunter x Hunter (2011)",
-        "ja_jp": "HUNTER×HUNTER ハンターハンター"
+        "en": "Re:ZERO -Starting Life in Another World- Season 4",
+        "en_jp": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+        "ja_jp": "Re:ゼロから始める異世界生活 4th season"
       },
-      "url": "https://kitsu.io/anime/hunter-x-hunter-2011",
-      "poster": "https://media.kitsu.app/anime/poster_images/6448/large.jpg",
-      "cover": "https://media.kitsu.app/anime/cover_images/6448/large.jpg",
+      "url": "https://anilist.co/anime/189046",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189046-yaHWtS5FII46.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189046-MDk2CaVuRWpb.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/6448/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/6448/small.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189046-yaHWtS5FII46.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189046-yaHWtS5FII46.jpg"
         }
       },
-      "synopsis": "Hunter x Hunter is set in a world where Hunters exist to perform all manner of dangerous tasks like capturing criminals and bravely searching for lost treasures in uncharted territories. Twelve-year-old Gon Freecss is determined to become the best Hunter possible in hopes of finding his father, who was a Hunter himself and had long ago abandoned his young son. However, Gon soon realizes the path to achieving his goals is far more challenging than he could have ever imagined.\n\nAlong the way to becoming an official Hunter, Gon befriends the lively doctor-in-training Leorio, vengeful Kurapika, and rebellious ex-assassin Killua. To attain their own goals and desires, together the four of them take the Hunter Exam, notorious for its low success rate and high probability of death. Throughout their journey, Gon and his friends embark on an adventure that puts them through many hardships and struggles. They will meet a plethora of monsters, creatures, and characters—all while learning what being a Hunter truly means.\n\n(Source: MAL Rewrite)",
-      "score": "84.16%",
-      "episodes": 148,
-      "rank": 9,
-      "season": "TV",
-      "startDate": "2011-10-02",
-      "year": "2011",
+      "synopsis": "In the deadly battle at Priestella, Subaru and his allies emerged victorious, but at great cost. As Subaru searches for a way to save Rem, Crusch, and Julius, he learns of a \"wise woman,\" Shaula, an all-seeing being said to possess every form of knowledge, who resides at the Pleiades Watchtower. Subaru and his crew must brave the uncharted Auguria Dunes to reclaim what was lost.\n\n(Source: Crunchyroll)\n\nNote: Lucca Comics & Games pre-screened episode 1 early on November 1, 2025, prior to the Japanese television broadcast on July 8th, 2026.",
+      "score": "90%",
+      "episodes": 19,
+      "rank": 6,
+      "season": "Spring",
+      "startDate": "2026-04-08",
+      "year": "2026",
       "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GRGG9798R"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "41370",
-      "id": "41370",
-      "title": "Kimetsu no Yaiba",
+      "mal_id": "38524",
+      "id": "104578",
+      "title": "Attack on Titan Season 3 Part 2",
       "titles": {
-        "en": "Demon Slayer: Kimetsu no Yaiba",
-        "en_jp": "Kimetsu no Yaiba",
-        "ja_jp": "鬼滅の刃"
+        "en": "Attack on Titan Season 3 Part 2",
+        "en_jp": "Shingeki no Kyojin Season 3 Part 2",
+        "ja_jp": "進撃の巨人 Season３ Part.2"
       },
-      "url": "https://kitsu.io/anime/kimetsu-no-yaiba",
-      "poster": "https://media.kitsu.app/anime/poster_images/41370/large.jpg",
-      "cover": "https://media.kitsu.app/anime/41370/cover_image/large-3de3cc6d2b33162c928de10aa201e4ba.jpeg",
+      "url": "https://anilist.co/anime/104578",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104578-k61nx3LPjvgd.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104578-z7SadpYEuAsy.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/poster_images/41370/large.jpg",
-          "image_url": "https://media.kitsu.app/anime/poster_images/41370/small.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104578-k61nx3LPjvgd.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg"
         }
       },
-      "synopsis": "It is the Taisho Period in Japan. Tanjiro, a kindhearted boy who sells charcoal for a living, finds his family slaughtered by a demon. To make matters worse, his younger sister Nezuko, the sole survivor, has been transformed into a demon herself. Though devastated by this grim reality, Tanjiro resolves to become a “demon slayer” so that he can turn his sister back into a human, and kill the demon that massacred his family.\n\n(Source: Crunchyroll)",
-      "score": "86.24%",
-      "episodes": 26,
-      "rank": 10,
-      "season": "TV",
-      "startDate": "2019-04-06",
+      "synopsis": "The battle to retake Wall Maria begins now! With Eren’s new hardening ability, the Scouts are confident they can seal the wall and take back Shiganshina District. If they succeed, Eren can finally unlock the secrets of the basement—and the world. But danger lies in wait as Reiner, Bertholdt, and the Beast Titan have plans of their own. Could this be humanity’s final battle for survival?\n\n(Source: Funimation)",
+      "score": "90%",
+      "episodes": 10,
+      "rank": 7,
+      "season": "Spring",
+      "startDate": "2019-04-29",
       "year": "2019",
       "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/attack-on-titan"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/attack-on-titan-9c91ffa3-dc20-48bf-8bc5-692e37c76d88"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/70299043"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "mal_id": "9253",
+      "id": "9253",
+      "title": "Steins;Gate",
+      "titles": {
+        "en": "Steins;Gate",
+        "en_jp": "Steins;Gate",
+        "ja_jp": "シュタインズ・ゲート"
+      },
+      "url": "https://anilist.co/anime/9253",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9253-tIUXF2gfU8Sg.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n9253-JIhmKgBKsWUN.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9253-tIUXF2gfU8Sg.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx9253-tIUXF2gfU8Sg.jpg"
+        }
+      },
+      "synopsis": "Self-proclaimed mad scientist Okabe Rintarou lives in a small room in Akihabara, where he invents \"future gadgets\" with fellow lab members Shiina Mayuri, his air-headed childhood friend, and Hashida Itaru, an otaku hacker. The three pass the time by tinkering with their latest creation, a \"Phone Microwave\" that can be controlled through text messages. \n\nThe lab members soon face a string of mysterious incidents that lead to a game-changing discovery: the Phone Microwave can send emails to the past and thus alter history. Adapted from the critically acclaimed visual novel by 5pb. and Nitroplus, Steins;Gate takes Okabe to the depths of scientific theory and human despair as he faces the dire consequences of changing the past.",
+      "score": "89%",
+      "episodes": 24,
+      "rank": 8,
+      "season": "Spring",
+      "startDate": "2011-04-06",
+      "year": "2011",
+      "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/steinsgate"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "mal_id": "35247",
+      "id": "21745",
+      "title": "Owarimonogatari Second Season",
+      "titles": {
+        "en": "Owarimonogatari Second Season",
+        "en_jp": "Owarimonogatari (Ge)",
+        "ja_jp": "終物語（下）"
+      },
+      "url": "https://anilist.co/anime/21745",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21745-VrhhJjZNdBXV.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21745-5psGR43Ck4RZ.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21745-VrhhJjZNdBXV.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21745-VrhhJjZNdBXV.png"
+        }
+      },
+      "synopsis": "Third and “Final Season” of the Monogatari Series, part 4/5. Contains the arcs Mayoi Hell, Hitagi Rendezvous, and Ougi Dark from the Owarimonogatari light novels.\n\nKoyomi wakes up to see Mayoi Hachikuji before him, the girl who supposedly had gone to the afterlife. She tells Koyomi that they are currently in Avichi, the lowest levels of hell. Koyomi is dubious of how Mayoi knew about the exact timing of his death and which hell he would drop into, when Mayoi tells him that she was there to pick him up by the request of a certain individual.\n\n(Source: Aniplex)",
+      "score": "89%",
+      "episodes": 7,
+      "rank": 9,
+      "season": "Summer",
+      "startDate": "2017-08-12",
+      "year": "2017",
+      "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/owarimonogatari"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "mal_id": "42938",
+      "id": "124194",
+      "title": "Fruits Basket The Final Season",
+      "titles": {
+        "en": "Fruits Basket The Final Season",
+        "en_jp": "Fruits Basket: The Final",
+        "ja_jp": "フルーツバスケットThe Final"
+      },
+      "url": "https://anilist.co/anime/124194",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx124194-TJlqMMR7BGn9.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/124194-IB2X2IdALUYB.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx124194-TJlqMMR7BGn9.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx124194-TJlqMMR7BGn9.jpg"
+        }
+      },
+      "synopsis": "After last season’s revelations, the Soma family moves forward, but the emotional chains that bind them are not easily broken. Unable to admit why she wants the cure, Tohru wrestles with the truth, aware that time is running out for someone close.\n\nAnd a secret still lurks that could break another’s heart. But hope is not lost—a clue to the curse is found. Could their imprisonment’s end be near?\n\n(Source: Funimation)\n\nNote: This season premiered on Funimation and AnimeLab on March 20, 2021. The Japanese broadcast started two weeks later on April 6, 2021.",
+      "score": "89%",
+      "episodes": 13,
+      "rank": 10,
+      "season": "Spring",
+      "startDate": "2021-04-06",
+      "year": "2021",
+      "status": "finished",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/fruits-basket"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/fruits-basket-2019-93f78f8b-e56e-43b4-bae4-fc4367b55492"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/80987063"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     }
   ],
   "upcoming": [
     {
-      "mal_id": "49217",
-      "id": "49217",
-      "title": "Tokidoki Bosotto Russiago de Dereru Tonari no Alya-san Season 2",
+      "mal_id": "62516",
+      "id": "198966",
+      "title": "DAN DA DAN Season 3",
       "titles": {
-        "en": "Alya Sometimes Hides Her Feelings in Russian Season 2",
-        "en_jp": "Tokidoki Bosotto Russiago de Dereru Tonari no Alya-san Season 2",
-        "ja_jp": "時々ボソッとロシア語でデレる隣のアーリャさん Season 2"
+        "en": "DAN DA DAN Season 3",
+        "en_jp": "Dandadan 3rd Season",
+        "ja_jp": "ダンダダン 第3期"
       },
-      "url": "https://kitsu.io/anime/Tokidoki-Bosotto-Russiago-de-Dereru-Tonari-no-Alyasan-Season-2",
-      "poster": "https://media.kitsu.app/anime/49217/poster_image/large-c1b9f54bb68f6e8e45e4c045f06ac023.jpeg",
-      "cover": "https://media.kitsu.app/anime/49217/cover_image/large-26e497ec29de3305eada7c21cf1b5cfc.jpeg",
+      "url": "https://anilist.co/anime/198966",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198966-dcwU6MBGgbwH.png",
+      "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/49217/poster_image/large-c1b9f54bb68f6e8e45e4c045f06ac023.jpeg",
-          "image_url": "https://media.kitsu.app/anime/49217/poster_image/small-82f184d3279f6c1a83b89f10c7eed53c.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198966-dcwU6MBGgbwH.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198966-dcwU6MBGgbwH.png"
         }
       },
-      "synopsis": "The second season of Tokidoki Bosotto Russiago de Dereru Tonari no Alya-san.",
+      "synopsis": "The third season of Dandadan.",
       "score": "N/A",
       "episodes": null,
       "rank": 1,
-      "season": "TV",
-      "startDate": "2026-12-31",
-      "year": "2026",
-      "status": "upcoming",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "48903",
-      "id": "48903",
-      "title": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
-      "titles": {
-        "en": "Mashle: Magic and Muscles Season 3",
-        "en_jp": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
-        "ja_jp": "マッシュル-MASHLE- 三魔対争神覚者最終試験編"
-      },
-      "url": "https://kitsu.io/anime/mashle-season-3",
-      "poster": "https://media.kitsu.app/anime/48903/poster_image/large-9fca4fcdbac9df8ebe2f2003c2551997.jpeg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/48903/poster_image/large-9fca4fcdbac9df8ebe2f2003c2551997.jpeg",
-          "image_url": "https://media.kitsu.app/anime/48903/poster_image/small-11aeea66166036c76042cf10dfdbc146.jpeg"
-        }
-      },
-      "synopsis": "The third season of MASHLE.\n\nThis is a world of magic.\nA world where everyone wields magic, and where magic determines a person's worth.\nIn this world lives Mash Burnedead, a boy who cannot use magic.To reclaim the peaceful life he shares with his family, he sets his sights on becoming a Divine Visionary—the highest honor in the magical world!\n\nAfter overcoming the Divine Visionary Candidate Exam despite an attack by Innocent Zero, Mash and his friends finally face the ultimate challenge: the Tri-Magicathlon Divine Visionary Final Exam. But as the finest students from the elite magic schools gather for the exam, new assassins begin to move in the shadows.\n\nThis unusual magical fantasy where overwhelming muscle power crushes every spell enters its third chapter!\n\n(Source: MASHLE: MAGIC AND MUSCLES Official USA Website)",
-      "score": "N/A",
-      "episodes": null,
-      "rank": 2,
-      "season": "TV",
-      "startDate": "2027-01-09",
+      "season": "Summer",
+      "startDate": "2027-07-01",
       "year": "2027",
       "status": "upcoming",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81736884"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "47986",
-      "id": "47986",
-      "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+      "mal_id": "57584",
+      "id": "171952",
+      "title": "The Eminence in Shadow: Lost Echoes",
       "titles": {
-        "en": null,
-        "en_jp": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
-        "ja_jp": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン"
+        "en": "The Eminence in Shadow: Lost Echoes",
+        "en_jp": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+        "ja_jp": "劇場版 陰の実力者になりたくて！ 残響編"
       },
-      "url": "https://kitsu.io/anime/sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-2nd-season",
-      "poster": "https://media.kitsu.app/anime/47986/poster_image/large-7a1fb8617d6cf5d11cd6b09e6fc81e5e.jpeg",
+      "url": "https://anilist.co/anime/171952",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171952-BJFSnfUfmlc0.png",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/47986/poster_image/large-7a1fb8617d6cf5d11cd6b09e6fc81e5e.jpeg",
-          "image_url": "https://media.kitsu.app/anime/47986/poster_image/small-6260c31254e0a07220c50ef2f4833344.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171952-BJFSnfUfmlc0.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171952-BJFSnfUfmlc0.png"
         }
       },
-      "synopsis": "The second season of Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru.",
+      "synopsis": "Theatrical follow-up to Kage no Jitsuryokusha ni Naritakute! 2nd season. \n\nA boy who longed to become the \"Eminence in Shadow\" lost his life before achieving his dream and was reborn in another world as Cid Kagenou. In this new world, he lurks in the darkness and hunts down shadows, leading Shadow Garden as he secretly works to bring down the Cult of Diablos as part of his little game. But the Cult of Diablos truly exists, and without his knowledge, Shadow Garden has been waging a real war against them. After defeating Mordred, one of the Cult's highest executives, Shadow is suddenly pulled into a gate that opens to another world. With Beta diving in after him, Shadow finds himself somewhere impossible: Japan, the world where he once lived as Minoru Kageno. His once-familiar homeland has been transformed into a ruined world overrun by magical  beasts. While searching for a way back, he decides to make the most of the situation and enjoy playing the role of \"the Eminence in Shadow\" in this dying world. Meanwhile, Akane Nishino, a classmate from his previous life, is fighting as part of a resistance movement to protect the people. Amidst this, she encounters a mysterious, handsome boy with amnesia named Minoru. A certain tragedy from a year ago. The disappearance of humanity's hope, the \"First Knight.\" In a Japan swirling with mystery, suspicion, and conspiracy, Shadow begins to pull the strings from the shadows... Don't look away from the truth—\n\n(Source: HIDIVE)",
+      "score": "N/A",
+      "episodes": 1,
+      "rank": 2,
+      "season": "Spring",
+      "startDate": "2027-05-01",
+      "year": "2027",
+      "status": "upcoming",
+      "streamingLinks": [
+        {
+          "site": "HIDIVE",
+          "url": "https://www.hidive.com/"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "59873",
+      "id": "181641",
+      "title": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
+      "titles": {
+        "en": null,
+        "en_jp": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
+        "ja_jp": "時々ボソッとロシア語でデレる隣のアーリャさん Season 2"
+      },
+      "url": "https://anilist.co/anime/181641",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181641-4BnzXGnA7CJL.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181641-4BnzXGnA7CJL.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181641-4BnzXGnA7CJL.jpg"
+        }
+      },
+      "synopsis": "The second season of  Tokidoki Bosotto Russiago de Dereru Tonari no Alya-san.",
       "score": "N/A",
       "episodes": null,
       "rank": 3,
       "season": "TV",
-      "startDate": "2027-01-31",
+      "startDate": "2027-01-01",
       "year": "2027",
       "status": "upcoming",
+      "streamingLinks": [],
       "hasSub": true,
-      "hasDub": true
+      "hasDub": false
     },
     {
-      "mal_id": "48138",
-      "id": "48138",
-      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+      "mal_id": "63816",
+      "id": "209939",
+      "title": "Sousou no Frieren 3rd Season",
       "titles": {
-        "en": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
-        "en_jp": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
-        "ja_jp": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 第2期"
+        "en": null,
+        "en_jp": "Sousou no Frieren 3rd Season",
+        "ja_jp": "葬送のフリーレン 第3期"
       },
-      "url": "https://kitsu.io/anime/isekai-de-cheat-skill-wo-te-ni-shita-ore-wa-genjitsu-sekai-wo-mo-musou-suru-level-up-wa-jinsei-wo-kaeta-shin-anime",
-      "poster": "https://media.kitsu.app/anime/48138/poster_image/large-745eec23e634c2926a6d81a5ea75c9af.jpeg",
+      "url": "https://anilist.co/anime/209939",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209939-g2Njkml1rheG.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/48138/poster_image/large-745eec23e634c2926a6d81a5ea75c9af.jpeg",
-          "image_url": "https://media.kitsu.app/anime/48138/poster_image/small-b6cf73fde2f55cd82d8711349cc5492b.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209939-g2Njkml1rheG.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209939-g2Njkml1rheG.jpg"
         }
       },
-      "synopsis": "The second season of Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta.",
-      "score": "73.16%",
+      "synopsis": "The third season of Sousou no Frieren.",
+      "score": "N/A",
       "episodes": null,
       "rank": 4,
-      "season": "TV",
-      "startDate": "2027-01-31",
+      "season": "Fall",
+      "startDate": "2027-10-01",
       "year": "2027",
       "status": "upcoming",
+      "streamingLinks": [],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "49778",
-      "id": "49778",
-      "title": "Shangri-La Frontier 3rd Season",
+      "mal_id": "58934",
+      "id": "177704",
+      "title": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "titles": {
+        "en": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+        "en_jp": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+        "ja_jp": "マッシュル-MASHLE- 三魔対争神覚者最終試験編"
+      },
+      "url": "https://anilist.co/anime/177704",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png"
+        }
+      },
+      "synopsis": "The third season of MASHLE.\n\nThis is a world of magic.\n\nA world where everyone wields magic, and where magic determines a person's worth.\n\nIn this world lives Mash Burnedead, a boy who cannot use magic.To reclaim the peaceful life he shares with his family, he sets his sights on becoming a Divine Visionary—the highest honor in the magical world!\n\nAfter overcoming the Divine Visionary Candidate Exam despite an attack by Innocent Zero, Mash and his friends finally face the ultimate challenge: the Tri-Magicathlon Divine Visionary Final Exam. But as the finest students from the elite magic schools gather for the exam, new assassins begin to move in the shadows.\n\nThis unusual magical fantasy where overwhelming muscle power crushes every spell enters its third chapter! \n\n(Source: MASHLE: MAGIC AND MUSCLES Official USA Website)",
+      "score": "N/A",
+      "episodes": null,
+      "rank": 5,
+      "season": "Winter",
+      "startDate": "2027-01-10",
+      "year": "2027",
+      "status": "upcoming",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GDKHZEP8W/mashle-magic-and-muscles"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "mal_id": "59068",
+      "id": "178031",
+      "title": "Delicious in Dungeon Season 2",
+      "titles": {
+        "en": "Delicious in Dungeon Season 2",
+        "en_jp": "Dungeon Meshi 2nd Season",
+        "ja_jp": "ダンジョン飯 第２期"
+      },
+      "url": "https://anilist.co/anime/178031",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178031-XNWYP6Qf18bB.png",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178031-XNWYP6Qf18bB.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178031-XNWYP6Qf18bB.png"
+        }
+      },
+      "synopsis": "The second season of Dungeon Meshi.",
+      "score": "N/A",
+      "episodes": null,
+      "rank": 6,
+      "season": "Fall",
+      "startDate": "2027-10-01",
+      "year": "2027",
+      "status": "upcoming",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81564899"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "mal_id": "61035",
+      "id": "186822",
+      "title": "The Guy She Was Interested In Wasn't a Guy At All",
+      "titles": {
+        "en": "The Guy She Was Interested In Wasn't a Guy At All",
+        "en_jp": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+        "ja_jp": "気になってる人が男じゃなかった"
+      },
+      "url": "https://anilist.co/anime/186822",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-B2zr3LYps5Zh.png",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-B2zr3LYps5Zh.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png"
+        }
+      },
+      "synopsis": "Fashionable and upbeat high schooler Aya loves listening to rock, but no one else seems to share her interest…until she meets a cool, stylish employee at a CD shop. Dressed in black from head to toe, he has this air of mystery about him, and his taste in music is impeccable. Aya falls hard for him—not knowing her crush is actually her female classmate Mitsuki! For her part, Mitsuki generally keeps to herself and avoids standing out at school. But given that she sits right next to Aya, Mitsuki’s all too aware of the other girl’s feelings, and she’s afraid to reveal the truth. So why does she find herself talking with Aya more and more…?\n\n(Source: Crunchyroll)",
+      "score": "N/A",
+      "episodes": 12,
+      "rank": 7,
+      "season": "Winter",
+      "startDate": "2027-01-08",
+      "year": "2027",
+      "status": "upcoming",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "61338",
+      "id": "189323",
+      "title": "Shangri-La Frontier Season 3",
       "titles": {
         "en": "Shangri-La Frontier Season 3",
         "en_jp": "Shangri-La Frontier 3rd Season",
         "ja_jp": "シャングリラ・フロンティア 3rd season"
       },
-      "url": "https://kitsu.io/anime/shangri-la-frontier-3rd-season",
-      "poster": "https://media.kitsu.app/anime/49778/poster_image/large-a2ee8cd7cefb57a427f0ae2c75d9a1e9.jpeg",
+      "url": "https://anilist.co/anime/189323",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/49778/poster_image/large-a2ee8cd7cefb57a427f0ae2c75d9a1e9.jpeg",
-          "image_url": "https://media.kitsu.app/anime/49778/poster_image/small-1bad5ead15036631bbf0f62f1074590c.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189323-gHXhqIOBUY8F.jpg"
         }
       },
       "synopsis": "The third season of Shangri-La Frontier.",
       "score": "N/A",
       "episodes": null,
-      "rank": 5,
-      "season": "TV",
+      "rank": 8,
+      "season": "Winter",
       "startDate": "2027-01-10",
       "year": "2027",
       "status": "upcoming",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G79H23Z8P/shangri-la-frontier"
+        }
+      ],
       "hasSub": true,
       "hasDub": true
     },
     {
-      "mal_id": "49221",
-      "id": "49221",
-      "title": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+      "mal_id": "61006",
+      "id": "186712",
+      "title": "Bocchi the Rock! 2nd Season",
       "titles": {
-        "en": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
-        "en_jp": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
-        "ja_jp": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期"
+        "en": null,
+        "en_jp": "Bocchi the Rock! 2nd Season",
+        "ja_jp": "ぼっち・ざ・ろっく！ 2期"
       },
-      "url": "https://kitsu.io/anime/spice-and-wolf-merchant-meets-the-wise-wolf-season-2",
-      "poster": "https://media.kitsu.app/anime/49221/poster_image/large-d6066fab3288e55e702eeb0863ddace9.jpeg",
+      "url": "https://anilist.co/anime/186712",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186712-d5I2TjUQcHuI.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/49221/poster_image/large-d6066fab3288e55e702eeb0863ddace9.jpeg",
-          "image_url": "https://media.kitsu.app/anime/49221/poster_image/small-8ad431c3c2a48f5b1d84d0a0087feb74.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186712-d5I2TjUQcHuI.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186712-d5I2TjUQcHuI.jpg"
         }
       },
-      "synopsis": "The second season of Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF.",
+      "synopsis": "We will Be back！\n\nThe second season of Bocchi the Rock!\n\n(Source: Official BTR Twitter)",
       "score": "N/A",
       "episodes": null,
-      "rank": 6,
-      "season": "TV",
-      "startDate": "2027-01-13",
-      "year": "2027",
-      "status": "upcoming",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "50340",
-      "id": "50340",
-      "title": "Kininatteru Hito ga Otoko ja Nakatta",
-      "titles": {
-        "en": "The Guy She Was Interested in Wasn't a Guy at All",
-        "en_jp": "Kininatteru Hito ga Otoko ja Nakatta",
-        "ja_jp": "気になってる人が男じゃなかった"
-      },
-      "url": "https://kitsu.io/anime/kininatteru-hito-ga-otoko-ja-nakatta",
-      "poster": "https://media.kitsu.app/anime/50340/poster_image/large-3af8ca18ac67e2259a6895b4dd44e30c.jpeg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50340/poster_image/large-3af8ca18ac67e2259a6895b4dd44e30c.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50340/poster_image/small-b7997cf74a58e239e5a59586ff2b2928.jpeg"
-        }
-      },
-      "synopsis": "Fashionable and upbeat high schooler Aya loves listening to rock, but no one else seems to share her interest…until she meets a cool, stylish employee at a CD shop. Dressed in black from head to toe, he has this air of mystery about him, and his taste in music is impeccable. Aya falls hard for him—not knowing her crush is actually her female classmate Mitsuki! For her part, Mitsuki generally keeps to herself and avoids standing out at school. But given that she sits right next to Aya, Mitsuki’s all too aware of the other girl’s feelings, and she’s afraid to reveal the truth. So why does she find herself talking with Aya more and more…?\n\n(Source: Crunchyroll)",
-      "score": "N/A",
-      "episodes": null,
-      "rank": 7,
-      "season": "TV",
-      "startDate": "2027-01-08",
-      "year": "2027",
-      "status": "upcoming",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "50401",
-      "id": "50401",
-      "title": "SAKAMOTO DAYS 2nd Season",
-      "titles": {
-        "en": "Sakamoto Days Season 2",
-        "en_jp": "SAKAMOTO DAYS 2nd Season",
-        "ja_jp": "SAKAMOTO DAYS 第2期"
-      },
-      "url": "https://kitsu.io/anime/sakamoto-days-season-2",
-      "poster": "https://media.kitsu.app/anime/50401/poster_image/large-0e1f96d3241ec6c79db0fbedebd23f39.jpeg",
-      "cover": "https://media.kitsu.app/anime/50401/cover_image/large-57c05b4820609fa6336379c707434b80.jpeg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50401/poster_image/large-0e1f96d3241ec6c79db0fbedebd23f39.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50401/poster_image/small-24b381e7321da48601541750ff18c377.jpeg"
-        }
-      },
-      "synopsis": "The second season of SAKAMOTO DAYS.",
-      "score": "N/A",
-      "episodes": null,
-      "rank": 8,
-      "season": "ONA",
-      "startDate": "2027-01-18",
-      "year": "2027",
-      "status": "upcoming",
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "50104",
-      "id": "50104",
-      "title": "Sekiro: No Defeat",
-      "titles": {
-        "en": "Sekiro: No Defeat",
-        "en_jp": "Sekiro: No Defeat",
-        "ja_jp": "Sekiro: No Defeat"
-      },
-      "url": "https://kitsu.io/anime/sekiro-no-defeat",
-      "poster": "https://media.kitsu.app/anime/50104/poster_image/large-221df267e0197e119c37d2fcfd18a7b7.jpeg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50104/poster_image/large-221df267e0197e119c37d2fcfd18a7b7.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50104/poster_image/small-71698fc7d9bec0db1eddbc752d2ba4c9.jpeg"
-        }
-      },
-      "synopsis": "The time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro.\n\nThis is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.\n\n(Source: Crunchyroll)",
-      "score": "N/A",
-      "episodes": 8,
       "rank": 9,
       "season": "TV",
-      "startDate": "2027-01-08",
-      "year": "2027",
+      "startDate": null,
+      "year": "TBA",
       "status": "upcoming",
+      "streamingLinks": [],
       "hasSub": true,
-      "hasDub": true
+      "hasDub": false
     },
     {
-      "mal_id": "50419",
-      "id": "50419",
-      "title": "One Punch Man 3 Part 2",
+      "mal_id": "64516",
+      "id": "213702",
+      "title": "Witch Hat Atelier Season 2",
       "titles": {
-        "en": "One-Punch Man 3 Part 2",
-        "en_jp": "One Punch Man 3 Part 2",
-        "ja_jp": "ワンパンマン 第3期第2クール"
+        "en": "Witch Hat Atelier Season 2",
+        "en_jp": "Tongari Boushi no Atelier 2nd Season",
+        "ja_jp": "とんがり帽子のアトリエ 第2期"
       },
-      "url": "https://kitsu.io/anime/one-punch-man-3-part-2",
-      "poster": "https://media.kitsu.app/anime/50419/poster_image/large-cf67ebaff5c9f5070f3d40144cb313ac.jpeg",
+      "url": "https://anilist.co/anime/213702",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213702-vCWQFcAfDF8c.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://media.kitsu.app/anime/50419/poster_image/large-cf67ebaff5c9f5070f3d40144cb313ac.jpeg",
-          "image_url": "https://media.kitsu.app/anime/50419/poster_image/small-95ef092ddacc23bf8e0f7bd1097d286c.jpeg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213702-vCWQFcAfDF8c.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213702-vCWQFcAfDF8c.jpg"
         }
       },
-      "synopsis": "The second cour of the third season of One Punch Man.",
+      "synopsis": "The second season of Tongari Boushi no Atelier.",
       "score": "N/A",
-      "episodes": 13,
+      "episodes": null,
       "rank": 10,
       "season": "TV",
-      "startDate": "2027-01-31",
-      "year": "2027",
+      "startDate": null,
+      "year": "TBA",
       "status": "upcoming",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00258001/"
+        }
+      ],
       "hasSub": true,
-      "hasDub": true
+      "hasDub": false
     }
   ]
 }
