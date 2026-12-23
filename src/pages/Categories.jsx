@@ -287,20 +287,21 @@ const Categories = () => {
                     <div className="absolute top-2 right-2 bg-black/70 backdrop-blur-sm text-white text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded border border-white/10 z-10">
                       #{anime.rank}
                     </div>
-                    <div className="absolute bottom-2 left-2 bg-indigo-600/90 text-white text-[10px] sm:text-[11px] font-semibold px-2 py-0.5 rounded z-10">
-                      {anime.season} • {anime.year}
-                    </div>
-
-                    {/* SUB / DUB Audio Badges */}
-                    <div className="absolute bottom-2 right-2 flex items-center gap-1 z-10">
-                      <span className="bg-indigo-600/95 text-white text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded shadow">
-                        SUB
+                    {/* Bottom Metadata & Audio Badges */}
+                    <div className="absolute bottom-2 inset-x-2 flex items-center justify-between gap-1 z-10">
+                      <span className="bg-indigo-600/90 text-white text-[9px] sm:text-[10px] font-semibold px-1.5 py-0.5 rounded truncate">
+                        {anime.season} • {anime.year}
                       </span>
-                      {anime.hasDub && (
-                        <span className="bg-amber-600/95 text-white text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded shadow">
-                          DUB
+                      <div className="flex items-center gap-1 shrink-0">
+                        <span className="bg-indigo-600/95 text-white text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded shadow">
+                          SUB
                         </span>
-                      )}
+                        {anime.hasDub && (
+                          <span className="bg-amber-600/95 text-white text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded shadow">
+                            DUB
+                          </span>
+                        )}
+                      </div>
                     </div>
                   </div>
 

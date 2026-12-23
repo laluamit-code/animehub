@@ -38,7 +38,7 @@ const Utility = () => {
 
     fetchTraceMoe('https://api.trace.moe/search', {
       method: 'POST',
-      body: formData,
+      data: formData,
     });
   };
 
