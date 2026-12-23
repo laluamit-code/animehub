@@ -5,8 +5,9 @@ import {
   ChevronRight, Star, ExternalLink, Filter, X, PlayCircle, Heart, Flame
 } from 'lucide-react';
 import { CREATORS_DATA } from '../data/creatorsData';
-import { getDualTitles, checkHasDub } from '../utils/animeUtils';
+import { getDualTitles, checkHasDub, getPrimaryStreamBadge } from '../utils/animeUtils';
 import AnimeDetailModal from '../components/AnimeDetailModal';
+import YearFilter, { extractAvailableYears } from '../components/YearFilter';
 
 const FALLBACK_POSTER = 'https://media.kitsu.app/anime/poster_images/7442/large.jpg';
 
@@ -63,6 +64,7 @@ const Creators = () => {
 
   const [selectedCreatorId, setSelectedCreatorId] = useState(initialCreatorId);
   const [activeTab, setActiveTab] = useState('all');
+  const [yearFilter, setYearFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [catalogAnime, setCatalogAnime] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -114,12 +116,31 @@ const Creators = () => {
     });
   }, []);
 
-  // Filter creators by tab & search query
+  const availableYears = useMemo(() => extractAvailableYears(catalogAnime), [catalogAnime]);
+
+  const creatorMatchesAnime = (creator, anime) => {
+    const title = (anime.title || '').toLowerCase();
+    const { englishTitle, romajiTitle } = getDualTitles(anime);
+    const en = (englishTitle || '').toLowerCase();
+    const rom = (romajiTitle || '').toLowerCase();
+    const combined = `${title} ${en} ${rom}`;
+    return creator.associatedTitles.some(key => combined.includes(key));
+  };
+
+  // Filter creators by tab, year & search query
   const filteredCreators = useMemo(() => {
     return CREATORS_DATA.filter(creator => {
       // Category filter
       if (activeTab !== 'all' && creator.category !== activeTab) {
         return false;
+      }
+
+      // Year filter (creator has at least one catalog title from selected year)
+      if (yearFilter !== 'all') {
+        const hasWorkInYear = catalogAnime.some(
+          anime => String(anime.year || 'TBA') === yearFilter && creatorMatchesAnime(creator, anime)
+        );
+        if (!hasWorkInYear) return false;
       }
 
       // Search query filter
@@ -134,7 +155,7 @@ const Creators = () => {
 
       return nameMatch || jpMatch || worksMatch || titlesMatch || bioMatch;
     });
-  }, [activeTab, searchQuery]);
+  }, [activeTab, yearFilter, searchQuery, catalogAnime]);
 
   // Selected creator object
   const selectedCreator = useMemo(() => {
@@ -142,19 +163,16 @@ const Creators = () => {
     return CREATORS_DATA.find(c => c.id === selectedCreatorId) || null;
   }, [selectedCreatorId]);
 
-  // Find all anime matching the selected creator
+  // Find all anime matching the selected creator (and active year filter)
   const creatorAnimeWorks = useMemo(() => {
     if (!selectedCreator) return [];
     return catalogAnime.filter(anime => {
-      const title = (anime.title || '').toLowerCase();
-      const { englishTitle, romajiTitle } = getDualTitles(anime);
-      const en = (englishTitle || '').toLowerCase();
-      const rom = (romajiTitle || '').toLowerCase();
-      const combined = `${title} ${en} ${rom}`;
-
-      return selectedCreator.associatedTitles.some(key => combined.includes(key));
+      if (yearFilter !== 'all' && String(anime.year || 'TBA') !== yearFilter) {
+        return false;
+      }
+      return creatorMatchesAnime(selectedCreator, anime);
     });
-  }, [selectedCreator, catalogAnime]);
+  }, [selectedCreator, catalogAnime, yearFilter]);
 
   const handleSelectCreator = (creatorId) => {
     if (selectedCreatorId === creatorId) {
@@ -230,24 +248,33 @@ const Creators = () => {
           })}
         </div>
 
-        {/* Search Input */}
-        <div className="relative min-w-[240px] sm:w-72">
-          <Search size={15} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search creator, anime, or style..."
-            className="w-full bg-gray-900/90 text-xs sm:text-sm text-gray-200 pl-9 pr-8 py-2 rounded-xl border border-gray-700 focus:border-purple-500 focus:outline-none placeholder-gray-500"
+        {/* Year Filter & Search Input */}
+        <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5">
+          <YearFilter
+            value={yearFilter}
+            onChange={setYearFilter}
+            years={availableYears}
+            accent="purple"
           />
-          {searchQuery && (
-            <button
-              onClick={() => setSearchQuery('')}
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
-            >
-              <X size={14} />
-            </button>
-          )}
+
+          <div className="relative flex-1 min-w-[200px] sm:w-64">
+            <Search size={15} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search creator, anime, or style..."
+              className="w-full bg-gray-900/90 text-xs sm:text-sm text-gray-200 pl-9 pr-8 py-2 rounded-xl border border-gray-700 focus:border-purple-500 focus:outline-none placeholder-gray-500"
+            />
+            {searchQuery && (
+              <button
+                onClick={() => setSearchQuery('')}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
+              >
+                <X size={14} />
+              </button>
+            )}
+          </div>
         </div>
       </div>
 
@@ -331,6 +358,7 @@ const Creators = () => {
                 {creatorAnimeWorks.map((anime, idx) => {
                   const { primaryTitle, secondaryTitle } = getDualTitles(anime);
                   const hasDub = checkHasDub(anime);
+                  const streamBadge = getPrimaryStreamBadge(anime);
                   const poster = anime.poster || anime.images?.webp?.large_image_url || anime.images?.webp?.image_url || FALLBACK_POSTER;
 
                   return (
@@ -358,13 +386,15 @@ const Creators = () => {
                           }}
                         />
 
-                        {/* Crunchyroll stream indicator */}
-                        <div className="absolute top-2 left-2 z-10">
-                          <span className="bg-black/75 backdrop-blur-xs text-orange-400 border border-orange-500/40 text-[9px] font-extrabold px-1.5 py-0.5 rounded shadow flex items-center gap-1">
-                            <span className="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse" />
-                            CR
-                          </span>
-                        </div>
+                        {/* Verified streaming platform badge */}
+                        {streamBadge && (
+                          <div className="absolute top-2 left-2 z-10">
+                            <span className={`bg-black/75 backdrop-blur-xs border text-[9px] font-extrabold px-1.5 py-0.5 rounded shadow flex items-center gap-1 ${streamBadge.textClass}`}>
+                              <span className={`w-1.5 h-1.5 rounded-full ${streamBadge.dotClass}`} />
+                              {streamBadge.label}
+                            </span>
+                          </div>
+                        )}
 
                         {/* SUB / DUB Audio Badges */}
                         <div className="absolute bottom-2 left-2 flex items-center gap-1 z-10">
@@ -426,12 +456,12 @@ const Creators = () => {
 
         {filteredCreators.length === 0 ? (
           <div className="p-8 text-center bg-gray-800/40 rounded-2xl border border-gray-800 space-y-3">
-            <p className="text-gray-400 text-sm">No creators matched your search query "{searchQuery}".</p>
+            <p className="text-gray-400 text-sm">No creators matched your current filters.</p>
             <button
-              onClick={() => { setSearchQuery(''); setActiveTab('all'); }}
+              onClick={() => { setSearchQuery(''); setActiveTab('all'); setYearFilter('all'); }}
               className="px-4 py-2 bg-purple-600 hover:bg-purple-500 text-white rounded-xl text-xs font-semibold transition-colors cursor-pointer"
             >
-              Reset Search
+              Reset Filters
             </button>
           </div>
         ) : (

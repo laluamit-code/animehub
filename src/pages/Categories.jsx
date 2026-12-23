@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import { INITIAL_CATEGORY_DATA } from '../data/categoryFallbackData';
 import AnimeDetailModal from '../components/AnimeDetailModal';
+import YearFilter, { extractAvailableYears } from '../components/YearFilter';
 import { getDualTitles, matchesAnimeSearch, getPrimaryStreamBadge } from '../utils/animeUtils';
 
 const CATEGORIES = [
@@ -42,6 +43,7 @@ const Categories = () => {
   const [selectedCategory, setSelectedCategory] = useState('action');
   const [sortBy, setSortBy] = useState('-userCount');
   const [audioFilter, setAudioFilter] = useState('all'); // 'all', 'dub', 'sub'
+  const [yearFilter, setYearFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [categoryDataMap, setCategoryDataMap] = useState(INITIAL_CATEGORY_DATA);
   const [selectedAnime, setSelectedAnime] = useState(null);
@@ -63,6 +65,11 @@ const Categories = () => {
         console.warn('Using initial categories data:', err.message);
       });
   }, []);
+
+  const availableYears = useMemo(() => {
+    const rawList = categoryDataMap[selectedCategory] || INITIAL_CATEGORY_DATA[selectedCategory] || [];
+    return extractAvailableYears(rawList);
+  }, [categoryDataMap, selectedCategory]);
 
   const filteredAnime = useMemo(() => {
     const rawList = categoryDataMap[selectedCategory] || INITIAL_CATEGORY_DATA[selectedCategory] || [];
@@ -92,13 +99,18 @@ const Categories = () => {
       list = list.filter(anime => anime.hasSub);
     }
 
+    // Year filter
+    if (yearFilter !== 'all') {
+      list = list.filter(anime => String(anime.year || 'TBA') === yearFilter);
+    }
+
     // Search query filter (matches both English and Japanese names)
     if (searchQuery.trim()) {
       list = list.filter(anime => matchesAnimeSearch(anime, searchQuery));
     }
 
     return list;
-  }, [categoryDataMap, selectedCategory, sortBy, audioFilter, searchQuery]);
+  }, [categoryDataMap, selectedCategory, sortBy, audioFilter, yearFilter, searchQuery]);
 
   return (
     <div className="space-y-6 sm:space-y-8">
@@ -126,6 +138,7 @@ const Categories = () => {
               onClick={() => {
                 setSelectedCategory(category.id);
                 setSearchQuery('');
+                setYearFilter('all');
               }}
               className={`flex items-center justify-center sm:justify-start space-x-1.5 sm:space-x-2 p-2 sm:p-2.5 rounded-xl transition-all cursor-pointer text-left border ${
                 isSelected 
@@ -200,6 +213,14 @@ const Categories = () => {
               <span>DUB</span>
             </button>
           </div>
+
+          {/* Year Filter */}
+          <YearFilter
+            value={yearFilter}
+            onChange={setYearFilter}
+            years={availableYears}
+            accent="indigo"
+          />
         </div>
 
         {/* Search */}
@@ -242,7 +263,7 @@ const Categories = () => {
             <p className="text-gray-300 font-medium mb-1.5 text-sm sm:text-base">No anime matched your current filter.</p>
             <p className="text-gray-500 text-xs sm:text-sm mb-4">Try clearing the search query or setting audio to "All".</p>
             <button
-              onClick={() => { setSearchQuery(''); setAudioFilter('all'); }}
+              onClick={() => { setSearchQuery(''); setAudioFilter('all'); setYearFilter('all'); }}
               className="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer"
             >
               Reset Filters

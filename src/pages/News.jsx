@@ -5,6 +5,7 @@ import {
   Sparkles, Radio, X, Tag, ArrowUpRight, CheckCircle2
 } from 'lucide-react';
 import { INITIAL_NEWS_DATA } from '../data/newsFallbackData';
+import YearFilter, { extractAvailableYears } from '../components/YearFilter';
 
 const NewsThumbnail = ({ image, title, source, category, isFeatured = false }) => {
   const [imgError, setImgError] = useState(false);
@@ -57,6 +58,7 @@ const NewsThumbnail = ({ image, title, source, category, isFeatured = false }) =
 const News = () => {
   const [newsData, setNewsData] = useState(INITIAL_NEWS_DATA);
   const [selectedSource, setSelectedSource] = useState('all'); // 'all', 'Crunchyroll News', 'Anime News Network', 'MyAnimeList'
+  const [yearFilter, setYearFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [refreshing, setRefreshing] = useState(false);
   const [refreshMessage, setRefreshMessage] = useState(null);
@@ -145,11 +147,27 @@ const News = () => {
     return counts;
   }, [newsData]);
 
+  const availableYears = useMemo(() => {
+    return extractAvailableYears(newsData.items || [], (item) => {
+      if (!item?.pubDate) return null;
+      const d = new Date(item.pubDate);
+      return Number.isNaN(d.getTime()) ? null : String(d.getFullYear());
+    });
+  }, [newsData]);
+
   const filteredItems = useMemo(() => {
     let items = newsData.items || [];
 
     if (selectedSource !== 'all') {
       items = items.filter(item => item.source === selectedSource);
+    }
+
+    if (yearFilter !== 'all') {
+      items = items.filter(item => {
+        if (!item?.pubDate) return false;
+        const d = new Date(item.pubDate);
+        return !Number.isNaN(d.getTime()) && String(d.getFullYear()) === yearFilter;
+      });
     }
 
     if (searchQuery.trim()) {
@@ -161,7 +179,7 @@ const News = () => {
     }
 
     return items;
-  }, [newsData, selectedSource, searchQuery]);
+  }, [newsData, selectedSource, yearFilter, searchQuery]);
 
   // Featured story is the first matching item
   const featuredItem = filteredItems.length > 0 ? filteredItems[0] : null;
@@ -286,24 +304,33 @@ const News = () => {
           )}
         </div>
 
-        {/* Search */}
-        <div className="relative w-full sm:w-auto sm:min-w-[240px]">
-          <Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search news headlines..."
-            className="w-full bg-gray-900/90 text-xs sm:text-sm text-gray-200 pl-9 pr-8 py-2 rounded-xl border border-gray-700 focus:border-rose-500 focus:outline-none placeholder-gray-500"
+        {/* Year Filter & Search */}
+        <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 w-full sm:w-auto">
+          <YearFilter
+            value={yearFilter}
+            onChange={setYearFilter}
+            years={availableYears}
+            accent="rose"
           />
-          {searchQuery && (
-            <button
-              onClick={() => setSearchQuery('')}
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
-            >
-              <X size={14} />
-            </button>
-          )}
+
+          <div className="relative flex-1 sm:w-auto sm:min-w-[220px]">
+            <Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search news headlines..."
+              className="w-full bg-gray-900/90 text-xs sm:text-sm text-gray-200 pl-9 pr-8 py-2 rounded-xl border border-gray-700 focus:border-rose-500 focus:outline-none placeholder-gray-500"
+            />
+            {searchQuery && (
+              <button
+                onClick={() => setSearchQuery('')}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
+              >
+                <X size={14} />
+              </button>
+            )}
+          </div>
         </div>
       </div>
 
@@ -312,7 +339,7 @@ const News = () => {
         <div className="p-8 text-center bg-gray-800/40 rounded-2xl border border-gray-800 space-y-3">
           <p className="text-gray-400 text-sm">No news articles found for "{searchQuery}".</p>
           <button
-            onClick={() => { setSearchQuery(''); setSelectedSource('all'); }}
+            onClick={() => { setSearchQuery(''); setSelectedSource('all'); setYearFilter('all'); }}
             className="px-4 py-2 bg-rose-600 hover:bg-rose-500 text-white rounded-xl text-xs font-semibold transition-colors cursor-pointer"
           >
             Clear Filters

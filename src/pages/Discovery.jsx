@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import { checkHasDub, getDualTitles, matchesAnimeSearch, getPrimaryStreamBadge } from '../utils/animeUtils';
 import AnimeDetailModal from '../components/AnimeDetailModal';
+import YearFilter, { extractAvailableYears } from '../components/YearFilter';
 
 const FALLBACK_POSTER = 'https://media.kitsu.app/anime/poster_images/7442/large.jpg';
 
@@ -21,6 +22,7 @@ const Discovery = () => {
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState('all'); // 'all', 'topWeekly', 'newThisWeek', 'top', 'upcoming'
   const [audioFilter, setAudioFilter] = useState('all'); // 'all', 'dub', 'sub'
+  const [yearFilter, setYearFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedAnime, setSelectedAnime] = useState(null);
 
@@ -43,6 +45,16 @@ const Discovery = () => {
       });
   }, []);
 
+  const availableYears = useMemo(() => {
+    const allItems = [
+      ...data.topWeekly,
+      ...data.newThisWeek,
+      ...data.top,
+      ...data.upcoming
+    ];
+    return extractAvailableYears(allItems);
+  }, [data]);
+
   const filterByAudioAndQuery = (list) => {
     let result = list;
     if (audioFilter === 'dub') {
@@ -50,14 +62,17 @@ const Discovery = () => {
     } else if (audioFilter === 'sub') {
       result = result.filter(item => item.hasSub);
     }
+    if (yearFilter !== 'all') {
+      result = result.filter(item => String(item.year || 'TBA') === yearFilter);
+    }
     if (!searchQuery.trim()) return result;
     return result.filter(item => matchesAnimeSearch(item, searchQuery));
   };
 
-  const filteredTopWeekly = useMemo(() => filterByAudioAndQuery(data.topWeekly), [data.topWeekly, searchQuery, audioFilter]);
-  const filteredNewThisWeek = useMemo(() => filterByAudioAndQuery(data.newThisWeek), [data.newThisWeek, searchQuery, audioFilter]);
-  const filteredTop = useMemo(() => filterByAudioAndQuery(data.top), [data.top, searchQuery, audioFilter]);
-  const filteredUpcoming = useMemo(() => filterByAudioAndQuery(data.upcoming), [data.upcoming, searchQuery, audioFilter]);
+  const filteredTopWeekly = useMemo(() => filterByAudioAndQuery(data.topWeekly), [data.topWeekly, searchQuery, audioFilter, yearFilter]);
+  const filteredNewThisWeek = useMemo(() => filterByAudioAndQuery(data.newThisWeek), [data.newThisWeek, searchQuery, audioFilter, yearFilter]);
+  const filteredTop = useMemo(() => filterByAudioAndQuery(data.top), [data.top, searchQuery, audioFilter, yearFilter]);
+  const filteredUpcoming = useMemo(() => filterByAudioAndQuery(data.upcoming), [data.upcoming, searchQuery, audioFilter, yearFilter]);
 
   if (loading) {
     return (
@@ -168,42 +183,52 @@ const Discovery = () => {
           })}
         </div>
 
-        {/* Audio Filter and Search */}
+        {/* Audio Filter, Year Filter, and Search */}
         <div className="flex flex-col sm:flex-row justify-between items-stretch sm:items-center gap-3 bg-gray-800/60 p-3 sm:p-4 rounded-2xl border border-gray-700/60">
-          {/* Audio Filter (SUB / DUB) */}
-          <div className="flex bg-gray-900/80 p-1 rounded-xl border border-gray-700/80 self-start sm:self-auto">
-            <button
-              onClick={() => setAudioFilter('all')}
-              className={`px-3 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
-                audioFilter === 'all'
-                  ? 'bg-indigo-600 text-white shadow'
-                  : 'text-gray-400 hover:text-white'
-              }`}
-            >
-              All Audio
-            </button>
-            <button
-              onClick={() => setAudioFilter('sub')}
-              className={`flex items-center gap-1 px-3 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
-                audioFilter === 'sub'
-                  ? 'bg-indigo-600 text-white shadow'
-                  : 'text-gray-400 hover:text-white'
-              }`}
-            >
-              <MessageSquare size={13} />
-              <span>SUB</span>
-            </button>
-            <button
-              onClick={() => setAudioFilter('dub')}
-              className={`flex items-center gap-1 px-3 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
-                audioFilter === 'dub'
-                  ? 'bg-amber-600 text-white shadow'
-                  : 'text-gray-400 hover:text-white'
-              }`}
-            >
-              <Headphones size={13} />
-              <span>DUB</span>
-            </button>
+          <div className="flex flex-wrap items-center gap-2.5">
+            {/* Audio Filter (SUB / DUB) */}
+            <div className="flex bg-gray-900/80 p-1 rounded-xl border border-gray-700/80 self-start sm:self-auto">
+              <button
+                onClick={() => setAudioFilter('all')}
+                className={`px-3 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
+                  audioFilter === 'all'
+                    ? 'bg-indigo-600 text-white shadow'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                All Audio
+              </button>
+              <button
+                onClick={() => setAudioFilter('sub')}
+                className={`flex items-center gap-1 px-3 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
+                  audioFilter === 'sub'
+                    ? 'bg-indigo-600 text-white shadow'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                <MessageSquare size={13} />
+                <span>SUB</span>
+              </button>
+              <button
+                onClick={() => setAudioFilter('dub')}
+                className={`flex items-center gap-1 px-3 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
+                  audioFilter === 'dub'
+                    ? 'bg-amber-600 text-white shadow'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                <Headphones size={13} />
+                <span>DUB</span>
+              </button>
+            </div>
+
+            {/* Year Filter */}
+            <YearFilter
+              value={yearFilter}
+              onChange={setYearFilter}
+              years={availableYears}
+              accent="indigo"
+            />
           </div>
 
           <div className="relative w-full sm:w-auto sm:min-w-[240px]">
