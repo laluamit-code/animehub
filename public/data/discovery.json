@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T18:41:09.035Z",
+  "lastUpdated": "2026-12-25T00:51:32.066Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
@@ -82,74 +82,39 @@
       "hasDub": true
     },
     {
-      "mal_id": "61323",
-      "id": "189123",
-      "title": "Blue Box Season 2",
+      "mal_id": "63293",
+      "id": "205909",
+      "title": "Firefly Wedding",
       "titles": {
-        "en": "Blue Box Season 2",
-        "en_jp": "Ao no Hako Season 2",
-        "ja_jp": "アオのハコ Season２"
+        "en": "Firefly Wedding",
+        "en_jp": "Hotaru no Yomeiri",
+        "ja_jp": "ホタルの嫁入り"
       },
-      "url": "https://anilist.co/anime/189123",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
+      "url": "https://anilist.co/anime/205909",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
         }
       },
-      "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
-      "score": "83%",
+      "synopsis": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal—of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.\n\n(Source: VIZ Media)",
+      "score": "77%",
       "episodes": 12,
       "rank": 3,
       "season": "Fall",
-      "startDate": "2026-10-04",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/81663323"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "60948",
-      "id": "186541",
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "titles": {
-        "en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-        "en_jp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-        "ja_jp": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
-      },
-      "url": "https://anilist.co/anime/186541",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg"
-        }
-      },
-      "synopsis": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
-      "score": "68%",
-      "episodes": 13,
-      "rank": 4,
-      "season": "Fall",
-      "startDate": "2026-10-04",
+      "startDate": "2026-10-09",
       "year": "2026",
       "status": "current",
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+          "url": "https://www.crunchyroll.com/series/GT00383999"
         }
       ],
       "hasSub": true,
-      "hasDub": false
+      "hasDub": true
     },
     {
       "mal_id": "61578",
@@ -172,7 +137,7 @@
       "synopsis": "This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.\n\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.\n\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!\n\n(Source: Even the Student Council Has Its Holes! Official Site)",
       "score": "75%",
       "episodes": 12,
-      "rank": 5,
+      "rank": 4,
       "season": "Fall",
       "startDate": "2026-10-04",
       "year": "2026",
@@ -180,6 +145,41 @@
       "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
+    },
+    {
+      "mal_id": "61323",
+      "id": "189123",
+      "title": "Blue Box Season 2",
+      "titles": {
+        "en": "Blue Box Season 2",
+        "en_jp": "Ao no Hako Season 2",
+        "ja_jp": "アオのハコ Season２"
+      },
+      "url": "https://anilist.co/anime/189123",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
+        }
+      },
+      "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
+      "score": "83%",
+      "episodes": 12,
+      "rank": 5,
+      "season": "Fall",
+      "startDate": "2026-10-04",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81663323"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
     },
     {
       "mal_id": "63382",
@@ -217,70 +217,35 @@
       "hasDub": false
     },
     {
-      "mal_id": "63293",
-      "id": "205909",
-      "title": "Firefly Wedding",
+      "mal_id": "60948",
+      "id": "186541",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "titles": {
-        "en": "Firefly Wedding",
-        "en_jp": "Hotaru no Yomeiri",
-        "ja_jp": "ホタルの嫁入り"
+        "en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+        "en_jp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+        "ja_jp": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
       },
-      "url": "https://anilist.co/anime/205909",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg"
-        }
-      },
-      "synopsis": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal—of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.\n\n(Source: VIZ Media)",
-      "score": "77%",
-      "episodes": 12,
-      "rank": 7,
-      "season": "Fall",
-      "startDate": "2026-10-09",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383999"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
-      "mal_id": "64254",
-      "id": "212503",
-      "title": "The Iceblade Sorcerer Shall Rule the World II",
-      "titles": {
-        "en": "The Iceblade Sorcerer Shall Rule the World II",
-        "en_jp": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-        "ja_jp": "冰剣の魔術師が世界を統べるⅡ"
-      },
-      "url": "https://anilist.co/anime/212503",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+      "url": "https://anilist.co/anime/186541",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg"
         }
       },
-      "synopsis": "Once dismissed as the sole ordinary student at the elite Arnold Academy of Sorcery, Ray White—secretly, the Iceblade Sorcerer—has finally earned his place. With a new school year comes a new challenge: The Magicks War, a grand competition pitting teams from rival schools against each other. But an ominous shadow looms over Ray and his friends as the other grand sorcerers plot their next moves.\n\n(Source: Crunchyroll)",
-      "score": "65%",
-      "episodes": 12,
-      "rank": 8,
+      "synopsis": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
+      "score": "68%",
+      "episodes": 13,
+      "rank": 7,
       "season": "Fall",
-      "startDate": "2026-10-09",
+      "startDate": "2026-10-04",
       "year": "2026",
       "status": "current",
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world"
+          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
         }
       ],
       "hasSub": true,
@@ -307,7 +272,7 @@
       "synopsis": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.\n\nEven Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear… Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza—and suddenly appears before Goku.\n\nTargeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his alliesa—a conflict that will shake the entire universe.\n\n(Source: Official Site)\n\nNote: “Enhanced” edition of Dragon Ball Super, featuring a large volume of newly added and redrawn cuts, a reconstructed narrative, and updated visuals for a more immersive and faithful representation of Akira Toriyama’s original manga.",
       "score": "80%",
       "episodes": null,
-      "rank": 9,
+      "rank": 8,
       "season": "Fall",
       "startDate": "2026-10-11",
       "year": "2026",
@@ -346,7 +311,7 @@
       "synopsis": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.\n\n(Source: J-Novel Club)",
       "score": "65%",
       "episodes": null,
-      "rank": 10,
+      "rank": 9,
       "season": "Fall",
       "startDate": "2026-10-11",
       "year": "2026",
@@ -359,6 +324,41 @@
       ],
       "hasSub": true,
       "hasDub": false
+    },
+    {
+      "mal_id": "59088",
+      "id": "178083",
+      "title": "Tokyo Revengers: War of the Three Titans Arc",
+      "titles": {
+        "en": "Tokyo Revengers: War of the Three Titans Arc",
+        "en_jp": "Tokyo Revengers: Santen Sensou-hen",
+        "ja_jp": "東京リベンジャーズ 三天戦争編"
+      },
+      "url": "https://anilist.co/anime/178083",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg"
+        }
+      },
+      "synopsis": "Sequel to Tokyo Revengers: Tenjiku-hen.",
+      "score": "78%",
+      "episodes": 13,
+      "rank": 10,
+      "season": "Fall",
+      "startDate": "2026-10-03",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
     }
   ],
   "newThisWeek": [
