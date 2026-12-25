@@ -1,7 +1,127 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-25T12:45:36.729Z",
+  "lastUpdated": "2026-12-25T18:41:53.978Z",
   "items": [
+    {
+      "id": "ann-di8uMjQ1MjI3",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part IV",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227",
+      "description": "Featuring Re:ZERO, Dr. Stone, RuriDragon, Hatsune Miku, Rascal Does Not Dream of Bunny Girl Senpai, Kizuna Ai, Chibi Maruko-chan, Saiki K., Kagami Yoshimizu, Is the order a rabbit?, The Angel Next Door Spoils Me Rotten, & more!",
+      "pubDate": "2026-12-25T18:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHB/cms/interest.3/245227/project-sekai-christmas-2026.jpg"
+    },
+    {
+      "id": "cr-bGUtdmlkZW8",
+      "title": "A Certain Scientific Railgun Gun Season 4 Anime Reveals Official Title in Special Video",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/a-certain-scientific-railgun-gun-f-season-4-anime-special-title-video",
+      "description": "The manga series also reached 40 million copies in circulation",
+      "pubDate": "2026-12-25T17:32:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x539/1b97963ef1/a_certain_scientific_railgun_f_title_logo.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQyMTg",
+      "title": "Shiranui Anime Movie Review",
+      "link": "https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218",
+      "description": "Shiranui absolutely doesn’t shrink from the ugly, painful emotions around abusive families, and this makes it a particularly difficult watch at times.",
+      "pubDate": "2026-12-25T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNO/cms/review.2/244218/shiranui-promo.jpg"
+    },
+    {
+      "id": "ann-ZS8uMjQ1MjMw",
+      "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
+      "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
+      "description": "The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...",
+      "pubDate": "2026-12-25T16:22:03.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJG/herald/204210/railf.png.jpg"
+    },
+    {
+      "id": "ann-Zy8uMjQ1MjI5",
+      "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
+      "description": "Anime premieres on January 7",
+      "pubDate": "2026-12-25T16:03:48.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/youtube/5xzdGQ6bbxU.jpg"
+    },
+    {
+      "id": "cr-LWZvci0yMDI3",
+      "title": "Firefly Wedding Season 2 Anime Announced for 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
+      "description": "First season based on Oreco Tachibana's manga concludes today with Episode 12",
+      "pubDate": "2026-12-25T15:53:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/ed1d04b784/firefly_wedding_episode12_header.jpg"
+    },
+    {
+      "id": "cr-Yy12aWRlbw",
+      "title": "The Vermilion Mask Anime Shares Collaboration Music Video",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video",
+      "description": "Second cour of seinen manga adaptation broadcasts in April 2027",
+      "pubDate": "2026-12-25T15:40:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/8fd0f3f16d/the-_vermillion_mask_firestarter_collab_music_video_header.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
+      "link": "https://myanimelist.net/news/75094328?_location=rss",
+      "description": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main cast, staff, a teaser visual (pictured), and an announcement promotional video. The second season is scheduled to premiere on Fuji TV network in 2027. Voice actors Lynn (Bukiyou na Senpai.) and Kouki Uchiyama (Horimiya) are starring as Satoko Kirigaya and Shinpei Gotou, respectively. Staff Director: T...",
+      "pubDate": "2026-12-25T15:30:34.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798212462-f2469a90028635e33f48aaaf7a542187.jpeg"
+    },
+    {
+      "id": "cr-ci12aXN1YWw",
+      "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
+      "description": "Adaptation based on manga by Niichi will broadcast in Japan in 2027",
+      "pubDate": "2026-12-25T15:06:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/7916eec534/sometimes_even_reality_is_a_lie_header2.jpg"
+    },
+    {
+      "id": "ann-Ny8uMjQ1MjA0",
+      "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
+      "description": "Takahiro Kamei returns to direct 2nd season",
+      "pubDate": "2026-12-25T15:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/youtube/9VWwlGPIj2U.jpg"
+    },
+    {
+      "id": "ann-LjI0NDEyNg",
+      "title": "The Most Anticipated Anime of Winter 2027",
+      "link": "https://www.animenewsnetwork.com/seasonal/2027/winter/.244126",
+      "description": "Director Sōta Ueno (SHIBOYUGI) is tackling the classic shojo series Dengeki Daisy, and programming block Noitamina is adding the gorgeously animated Bless to its line-up. Read on below to find out which series to keep an eye out for come January.",
+      "pubDate": "2026-12-25T14:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG4/cms/seasonal/244126/hirayasumi.jpg"
+    },
+    {
+      "id": "cr-cy1yb3VuZHVw",
+      "title": "ROUNDUP: Anime Celebrate 2026 Holiday Season with Festive Visuals and Illustrations",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/2026-anime-holiday-christmas-visuals-illustrations-roundup",
+      "description": "All the way from Alya Sometimes Hides Her Feelings in Russian to Witch on the Holy Night!",
+      "pubDate": "2026-12-25T13:56:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1064x599/dddad9ceba/even-the-student-council-has-its-holes-holiday-art-2026.jpg"
+    },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
@@ -71,16 +191,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "MyAnimeList",
       "category": "News",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDUyMDc",
-      "title": "Merry Christmas 2026 From Around the Anime World, Part I",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207",
-      "description": "Featuring Medalist, Bleach, Mashle, Isshiki-san Wants to Know Love,  Solo Leveling, Persona, Street Fighter, Heidi, Sega, & more!",
-      "pubDate": "2026-12-25T05:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK7/cms/interest.3/245207/medalist-christmas-2026.jpg"
     },
     {
       "id": "cr-cy10aXRsZXM",
@@ -390,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T01:00:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPI/cms/news.10/245156/platinum.jpg"
+      "image": null
     },
     {
       "id": "cr-cmNoLTIwMjc",
@@ -410,7 +520,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T00:18:25.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG8/cms/news.9/241701/dandivine-kv.jfif.jpeg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE0NQ",
@@ -420,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T00:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI9/cms/news.7/208685/nokotan_engvol1.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUxNTc",
@@ -430,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T23:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLD/cms/news.5/181582/darwin.jpeg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE4Mg",
@@ -440,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T22:30:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBI/cms/news.9/236298/img-logo.png.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -460,7 +570,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T22:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDC/cms/news.10/245104/kaguya-sama-stairway-to-adulthood-bd.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE1OQ",
@@ -470,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T21:30:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.10/245159/cellsatworkoriental.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUxODE",
@@ -480,7 +590,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T21:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI7/encyc/A24061-3493993008.1613685756.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUxNDc",
@@ -490,116 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T20:00:00.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTE3OA",
-      "title": "HIDIVE to Stream Historie Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-      "description": "Anime debuts on January 8",
-      "pubDate": "2026-12-23T19:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxNzA",
-      "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-      "description": "Series casts Makoto Yasumura for January 7 anime",
-      "pubDate": "2026-12-23T18:29:51.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
-      "link": "https://myanimelist.net/news/75086311?_location=rss",
-      "description": "The 12th and final episode of Kikansha no Mahou wa Tokubetsu desu (A Returner's Magic Should Be Special) ended with an announcement on Thursday that the third season is in production. The website also revealed a commemorative illustration (pictured above) and an announcement video. Produced by Arvo Animation, the first season aired in 12 episodes in Fall 2023. The second season premiered on October 8. Crunchyroll simulcast the anime series with subtitles outside of Asia and subsequently be...",
-      "pubDate": "2026-12-23T18:03:03.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798048866-b73a4312afb3944c70c6aba1302b7128.jpeg"
-    },
-    {
-      "id": "ann-bi8uMjQ1MTc1",
-      "title": "Reincarnated as a Sword Anime Gets 3rd Season",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "description": "Announcement commercial, visual unveiled",
-      "pubDate": "2026-12-23T17:51:19.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxNzQ",
-      "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "description": "Announcement trailer streamed",
-      "pubDate": "2026-12-23T17:18:36.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-LXZpc3VhbA",
-      "title": "So What's Wrong with Getting Reborn as a Goblin? Anime Shares Collab Image with I've Been Killing Slimes for 300 Years",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/so-whats-wrong-with-getting-reborn-as-a-goblin-ive-been-killing-slimes-for-300-years-anime-collab-visual",
-      "description": "Crunchyroll streams both isekai fantasy adaptations",
-      "pubDate": "2026-12-23T17:08:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/6d61adf45f/so-what-s-wrong-with-getting-reborn-as-a-goblin.png"
-    },
-    {
-      "id": "cr-bnRlcnZpZXc",
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Staff on the Anime's \"No Smoothing\" Policy",
-      "link": "https://crunchyroll.com/news/interviews/2026/12/23/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-staff-newtype-interview",
-      "description": "Check out the new The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life interview in collaboration with Newtype Magazine and Crunchyroll News!",
-      "pubDate": "2026-12-23T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Interviews",
-      "image": "https://a.storyblok.com/f/178900/960x540/5e27258e83/the-laid-off-cheat-granting-mage.png"
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "A Returner's Magic Should Be Special Season 3 Anime Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/a-returners-magic-should-be-special-season-3-anime-announced",
-      "description": "Season 2 concluded today with the broadcast of Episode 24",
-      "pubDate": "2026-12-23T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1200x675/5bfd8423a9/a_returners_magic_should_be_special_season3_announcement_header.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQzMzk",
-      "title": "Father, I Don't Want This Marriage Volumes 5-8 K-Comic Review",
-      "link": "https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-5-8/.244339",
-      "description": "While I hesitate to roll out the superlatives for Father, I Don’t Want This Marriage’s major twist, which arrives in these final volumes, I do think it’s a particularly good one.",
-      "pubDate": "2026-12-23T16:59:25.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": null
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "Reincarnated as a Sword Season 3 Anime Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/reincarnated-as-a-sword-season-3-anime-announced",
-      "description": "New video and visual revealed following the Season 2 finale",
-      "pubDate": "2026-12-23T16:37:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/df27ba8be9/reincarnated_as_a_sword_season3_announcement_art.jpg"
-    },
-    {
-      "id": "ann-LjI0NTE2Mw",
-      "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "description": "Video highlights starry sky, flower elements created by CG visual programmer Kezzardrix",
-      "pubDate": "2026-12-23T16:30:10.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
       "image": null
     }
   ]
