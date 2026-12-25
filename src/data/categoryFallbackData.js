@@ -612,49 +612,6 @@ export const INITIAL_CATEGORY_DATA = {
       "hasDub": true
     },
     {
-      "id": "110277",
-      "mal_id": "40028",
-      "title": "Attack on Titan Final Season",
-      "titles": {
-        "en": "Attack on Titan Final Season",
-        "en_jp": "Shingeki no Kyojin: The Final Season",
-        "ja_jp": "進撃の巨人 The Final Season"
-      },
-      "synopsis": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?\n\n(Source: Crunchyroll)",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/110277-iuGn6F5bK1U1.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx110277-sKUNXAsWMNFw.jpg"
-        }
-      },
-      "score": "87%",
-      "episodes": 16,
-      "rank": 15,
-      "season": "TV",
-      "year": "2021",
-      "startDate": "2020-12-07",
-      "status": "finished",
-      "url": "https://anilist.co/anime/110277",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/attack-on-titan"
-        },
-        {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/series/attack-on-titan-9c91ffa3-dc20-48bf-8bc5-692e37c76d88"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/70299043"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
       "id": "127230",
       "mal_id": "44511",
       "title": "Chainsaw Man",
@@ -674,7 +631,7 @@ export const INITIAL_CATEGORY_DATA = {
       },
       "score": "83%",
       "episodes": 12,
-      "rank": 16,
+      "rank": 15,
       "season": "TV",
       "year": "2022",
       "startDate": "2022-10-12",
@@ -696,6 +653,49 @@ export const INITIAL_CATEGORY_DATA = {
         {
           "site": "Netflix",
           "url": "https://www.netflix.com/title/81215627"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "id": "110277",
+      "mal_id": "40028",
+      "title": "Attack on Titan Final Season",
+      "titles": {
+        "en": "Attack on Titan Final Season",
+        "en_jp": "Shingeki no Kyojin: The Final Season",
+        "ja_jp": "進撃の巨人 The Final Season"
+      },
+      "synopsis": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?\n\n(Source: Crunchyroll)",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/110277-iuGn6F5bK1U1.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx110277-sKUNXAsWMNFw.jpg"
+        }
+      },
+      "score": "87%",
+      "episodes": 16,
+      "rank": 16,
+      "season": "TV",
+      "year": "2021",
+      "startDate": "2020-12-07",
+      "status": "finished",
+      "url": "https://anilist.co/anime/110277",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/attack-on-titan"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/attack-on-titan-9c91ffa3-dc20-48bf-8bc5-692e37c76d88"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/70299043"
         }
       ],
       "hasSub": true,
@@ -3049,49 +3049,6 @@ export const INITIAL_CATEGORY_DATA = {
       "hasDub": true
     },
     {
-      "id": "110277",
-      "mal_id": "40028",
-      "title": "Attack on Titan Final Season",
-      "titles": {
-        "en": "Attack on Titan Final Season",
-        "en_jp": "Shingeki no Kyojin: The Final Season",
-        "ja_jp": "進撃の巨人 The Final Season"
-      },
-      "synopsis": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?\n\n(Source: Crunchyroll)",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/110277-iuGn6F5bK1U1.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx110277-sKUNXAsWMNFw.jpg"
-        }
-      },
-      "score": "87%",
-      "episodes": 16,
-      "rank": 12,
-      "season": "TV",
-      "year": "2021",
-      "startDate": "2020-12-07",
-      "status": "finished",
-      "url": "https://anilist.co/anime/110277",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/attack-on-titan"
-        },
-        {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/series/attack-on-titan-9c91ffa3-dc20-48bf-8bc5-692e37c76d88"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/70299043"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
       "id": "127230",
       "mal_id": "44511",
       "title": "Chainsaw Man",
@@ -3111,7 +3068,7 @@ export const INITIAL_CATEGORY_DATA = {
       },
       "score": "83%",
       "episodes": 12,
-      "rank": 13,
+      "rank": 12,
       "season": "TV",
       "year": "2022",
       "startDate": "2022-10-12",
@@ -3133,6 +3090,49 @@ export const INITIAL_CATEGORY_DATA = {
         {
           "site": "Netflix",
           "url": "https://www.netflix.com/title/81215627"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "id": "110277",
+      "mal_id": "40028",
+      "title": "Attack on Titan Final Season",
+      "titles": {
+        "en": "Attack on Titan Final Season",
+        "en_jp": "Shingeki no Kyojin: The Final Season",
+        "ja_jp": "進撃の巨人 The Final Season"
+      },
+      "synopsis": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?\n\n(Source: Crunchyroll)",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/110277-iuGn6F5bK1U1.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx110277-sKUNXAsWMNFw.jpg"
+        }
+      },
+      "score": "87%",
+      "episodes": 16,
+      "rank": 13,
+      "season": "TV",
+      "year": "2021",
+      "startDate": "2020-12-07",
+      "status": "finished",
+      "url": "https://anilist.co/anime/110277",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/attack-on-titan"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/attack-on-titan-9c91ffa3-dc20-48bf-8bc5-692e37c76d88"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/70299043"
         }
       ],
       "hasSub": true,
@@ -14618,49 +14618,6 @@ export const INITIAL_CATEGORY_DATA = {
       "hasDub": true
     },
     {
-      "id": "110277",
-      "mal_id": "40028",
-      "title": "Attack on Titan Final Season",
-      "titles": {
-        "en": "Attack on Titan Final Season",
-        "en_jp": "Shingeki no Kyojin: The Final Season",
-        "ja_jp": "進撃の巨人 The Final Season"
-      },
-      "synopsis": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?\n\n(Source: Crunchyroll)",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/110277-iuGn6F5bK1U1.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx110277-sKUNXAsWMNFw.jpg"
-        }
-      },
-      "score": "87%",
-      "episodes": 16,
-      "rank": 14,
-      "season": "TV",
-      "year": "2021",
-      "startDate": "2020-12-07",
-      "status": "finished",
-      "url": "https://anilist.co/anime/110277",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/attack-on-titan"
-        },
-        {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/series/attack-on-titan-9c91ffa3-dc20-48bf-8bc5-692e37c76d88"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/70299043"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
       "id": "127230",
       "mal_id": "44511",
       "title": "Chainsaw Man",
@@ -14680,7 +14637,7 @@ export const INITIAL_CATEGORY_DATA = {
       },
       "score": "83%",
       "episodes": 12,
-      "rank": 15,
+      "rank": 14,
       "season": "TV",
       "year": "2022",
       "startDate": "2022-10-12",
@@ -14702,6 +14659,49 @@ export const INITIAL_CATEGORY_DATA = {
         {
           "site": "Netflix",
           "url": "https://www.netflix.com/title/81215627"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "id": "110277",
+      "mal_id": "40028",
+      "title": "Attack on Titan Final Season",
+      "titles": {
+        "en": "Attack on Titan Final Season",
+        "en_jp": "Shingeki no Kyojin: The Final Season",
+        "ja_jp": "進撃の巨人 The Final Season"
+      },
+      "synopsis": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?\n\n(Source: Crunchyroll)",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/110277-iuGn6F5bK1U1.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx110277-sKUNXAsWMNFw.jpg"
+        }
+      },
+      "score": "87%",
+      "episodes": 16,
+      "rank": 15,
+      "season": "TV",
+      "year": "2021",
+      "startDate": "2020-12-07",
+      "status": "finished",
+      "url": "https://anilist.co/anime/110277",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/attack-on-titan"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/attack-on-titan-9c91ffa3-dc20-48bf-8bc5-692e37c76d88"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/70299043"
         }
       ],
       "hasSub": true,

@@ -1,7 +1,67 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-25T06:58:04.004Z",
+  "lastUpdated": "2026-12-25T12:45:36.729Z",
   "items": [
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
+      "link": "https://myanimelist.net/news/75093902?_location=rss",
+      "description": "Yuushi Ukai's Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...",
+      "pubDate": "2026-12-25T12:12:17.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too 2nd Season Anime Releases New Key Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season-anime-key-visual",
+      "description": "The new season will stream on Crunchyroll as it airs",
+      "pubDate": "2026-12-25T11:25:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/018401e2d1/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season.jpg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/promise-me-the-spotlight-anime-trailer",
+      "description": "Seiji Kishi directs the romance series at studio TEAM TillDawn",
+      "pubDate": "2026-12-25T10:50:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/43c5aff5bb/promise-me-the-spotlight.jpg"
+    },
+    {
+      "id": "cr-eS12aXN1YWw",
+      "title": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/the-cat-and-the-dragon-season-2-anime-key-visual",
+      "description": "Crunchyroll will stream the new series when it airs",
+      "pubDate": "2026-12-25T10:10:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/51582d9753/the-cat-and-the-dragon-season-2.jpg"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now Anime Previews Ending Theme Song in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now-anime-ending-theme-song-trailer",
+      "description": "Crunchyroll will stream the fantasy slice-of-life series as it airs",
+      "pubDate": "2026-12-25T09:40:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/760c5575a6/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyMTg",
+      "title": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
+      "description": "The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...",
+      "pubDate": "2026-12-25T06:50:11.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/plPW5GA1HOQ.jpg"
+    },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
@@ -430,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T20:00:00.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245147/corocoroichiban.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE3OA",
@@ -541,66 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxNjQ",
-      "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "description": "Anime gets new browser game in 2027",
-      "pubDate": "2026-12-23T16:04:59.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-aW4tYW5pbWU",
-      "title": "10 Hobbies I Never Thought I'd Be Interested In Until I Watched Anime",
-      "link": "https://crunchyroll.com/news/features/2026/12/23/10-hobbies-in-anime",
-      "description": "Your next favorite hobby is a binge away",
-      "pubDate": "2026-12-23T16:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Features",
-      "image": "https://a.storyblok.com/f/178900/960x540/6177285ac2/the-drops-of-god.png"
-    },
-    {
-      "id": "ann-Ly4yNDUxNjU",
-      "title": "Latair the Earth Anime Gets 2nd Season",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "description": "1st season cast members Yukari Tamura, Reo Tanie return as Latair, Kanade, respectively",
-      "pubDate": "2026-12-23T15:38:51.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Tensei shitara Ken deshita' Third Season in Production",
-      "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "description": "Production company Nikkatsu announced a third season for the Tensei shitara Ken deshita (Reincarnated as a Sword) anime series on Thursday, revealing an announcement commercial and a commemorative illustration (pictured above). Produced by animation studio C2C, the first season adapting Yuu Tanaka's action fantasy light novel aired in 12 episodes in Fall 2022. The second season premiered on October 8 and ended with 12 episodes on December 17. Sentai Filmworks licensed the anime in North Am...",
-      "pubDate": "2026-12-23T15:30:02.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798013544-a44a949244f49a00a88e9bdc3c8dfd00.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDQxMjU",
-      "title": "The Worst Anime of Fall 2026",
-      "link": "https://www.animenewsnetwork.com/seasonal/2026/fall/.244125",
-      "description": "Does director Yuki Inaba actually curse every production he touches?",
-      "pubDate": "2026-12-23T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-dHJhaWxlcg",
-      "title": "Isshiki-san Wants to Know Love Anime Previews Ending Theme Song in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/isshiki-san-wants-to-know-love-anime-ending-theme-song-trailer",
-      "description": "Crunchyroll will stream the police rom-com as it airs",
-      "pubDate": "2026-12-23T13:36:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/5739ab4973/isshiki-san-wants-to-know-love.jpg"
     }
   ]
 };
