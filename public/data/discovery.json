@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T06:47:51.624Z",
+  "lastUpdated": "2026-12-26T12:41:08.155Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
@@ -112,34 +112,82 @@
       "hasDub": false
     },
     {
-      "mal_id": "63045",
-      "id": "203275",
-      "title": "Devils' Crest",
+      "mal_id": "61323",
+      "id": "189123",
+      "title": "Blue Box Season 2",
       "titles": {
-        "en": "Devils' Crest",
-        "en_jp": "Demons' Crest",
-        "ja_jp": "デモンズ・クレスト"
+        "en": "Blue Box Season 2",
+        "en_jp": "Ao no Hako Season 2",
+        "ja_jp": "アオのハコ Season２"
       },
-      "url": "https://anilist.co/anime/203275",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+      "url": "https://anilist.co/anime/189123",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
         }
       },
-      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
-      "score": "52%",
-      "episodes": null,
+      "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
+      "score": "83%",
+      "episodes": 12,
       "rank": 4,
       "season": "Fall",
-      "startDate": "2026-11-06",
+      "startDate": "2026-10-04",
       "year": "2026",
       "status": "current",
-      "streamingLinks": [],
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81663323"
+        }
+      ],
       "hasSub": true,
-      "hasDub": false
+      "hasDub": true
+    },
+    {
+      "mal_id": "235",
+      "id": "235",
+      "title": "Detective Conan",
+      "titles": {
+        "en": "Detective Conan",
+        "en_jp": "Meitantei Conan",
+        "ja_jp": "名探偵コナン"
+      },
+      "url": "https://anilist.co/anime/235",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/235-MTmiz0uB0fMd.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg"
+        }
+      },
+      "synopsis": "Kudo Shinichi is a seventeen year-old high school detective whom people call the \"Modern Sherlock Holmes.\" However, one night after a date with his childhood sweetheart, Ran, Shinichi witnessed an illegal trade and, caught off his guard, was knocked unconscious and fed a drug that was supposed to kill him... but he woke up and found himself shrunken to a seven year-old. In order to track down the men who did this to him, Shinichi hid his identity and lived with Ran, whose father happened to be a hopeless detective, and with that came a series of murders and mysteries that he must solve. \n\n(Source: Anime News Network)\n\nNote:\n\n- Includes Keisatsu Gakkou-hen - Wild Police Story in episodes 1029, 1038, 1042, 1061\n\n- Episodes 11, 52, 76, 118, 162, 184, 208, 342, 356, 449, 452, 487, 488, 489, 490, 515, 516, 521, 522, 651, 734, 804, 805, 927, 928, 1187 aired with a runtime of ~50 minutes as opposed to the standard 25 minute long episode.\n\n- Episodes 96, 129, 174, 219, 263, 304, 383, 479 aired with a runtime of ~90 minutes as opposed to the standard 25 minute long episode.\n\n- Episode 345, 425 aired with a runtime of ~115 minutes as opposed to the standard 25 minute long episode.",
+      "score": "82%",
+      "episodes": null,
+      "rank": 5,
+      "season": "Winter",
+      "startDate": "1996-01-08",
+      "year": "1996",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/case-closed"
+        },
+        {
+          "site": "Netflix",
+          "url": "http://www.netflix.com/title/80090370"
+        },
+        {
+          "site": "Amazon Prime Video",
+          "url": "https://www.amazon.com/The-Bizarre-Manhunt-Murder/dp/B09Q2CH8RS/ref=sr_1_1?crid=3667GOL0MHJ0P"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
     },
     {
       "mal_id": "60948",
@@ -162,7 +210,7 @@
       "synopsis": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
       "score": "68%",
       "episodes": 13,
-      "rank": 5,
+      "rank": 6,
       "season": "Fall",
       "startDate": "2026-10-04",
       "year": "2026",
@@ -197,7 +245,7 @@
       "synopsis": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.\n\n(Source: J-Novel Club)",
       "score": "65%",
       "episodes": 12,
-      "rank": 6,
+      "rank": 7,
       "season": "Fall",
       "startDate": "2026-10-11",
       "year": "2026",
@@ -210,41 +258,6 @@
       ],
       "hasSub": true,
       "hasDub": false
-    },
-    {
-      "mal_id": "61323",
-      "id": "189123",
-      "title": "Blue Box Season 2",
-      "titles": {
-        "en": "Blue Box Season 2",
-        "en_jp": "Ao no Hako Season 2",
-        "ja_jp": "アオのハコ Season２"
-      },
-      "url": "https://anilist.co/anime/189123",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg"
-        }
-      },
-      "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
-      "score": "83%",
-      "episodes": 12,
-      "rank": 7,
-      "season": "Fall",
-      "startDate": "2026-10-04",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/81663323"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
     },
     {
       "mal_id": "63382",
@@ -321,37 +334,32 @@
       "hasDub": true
     },
     {
-      "mal_id": "52480",
-      "id": "152677",
-      "title": "The Detective Is Already Dead Season 2",
+      "mal_id": "63045",
+      "id": "203275",
+      "title": "Devils' Crest",
       "titles": {
-        "en": "The Detective Is Already Dead Season 2",
-        "en_jp": "Tantei wa Mou, Shindeiru. Season 2",
-        "ja_jp": "探偵はもう、死んでいる。Season2"
+        "en": "Devils' Crest",
+        "en_jp": "Demons' Crest",
+        "ja_jp": "デモンズ・クレスト"
       },
-      "url": "https://anilist.co/anime/152677",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-      "cover": null,
+      "url": "https://anilist.co/anime/203275",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
         }
       },
-      "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
-      "score": "69%",
-      "episodes": 13,
+      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
+      "score": "52%",
+      "episodes": null,
       "rank": 10,
       "season": "Fall",
-      "startDate": "2026-10-07",
+      "startDate": "2026-11-06",
       "year": "2026",
       "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
-        }
-      ],
+      "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
     }
@@ -672,37 +680,32 @@
       "hasDub": false
     },
     {
-      "mal_id": "61999",
-      "id": "195571",
-      "title": "The Vermilion Mask",
+      "mal_id": "63045",
+      "id": "203275",
+      "title": "Devils' Crest",
       "titles": {
-        "en": "The Vermilion Mask",
-        "en_jp": "Shuiro no Kamen",
-        "ja_jp": "朱色の仮面"
+        "en": "Devils' Crest",
+        "en_jp": "Demons' Crest",
+        "ja_jp": "デモンズ・クレスト"
       },
-      "url": "https://anilist.co/anime/195571",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195571-UkdB06UpyL8k.jpg",
+      "url": "https://anilist.co/anime/203275",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
         }
       },
-      "synopsis": "\"The Mask” gives power to anyone who wears it.\n\nAt times, that means endless possibility, or unimaginable tragedy…\n\nPeru, pupil of the legendary mask maker Gaston Roux, becomes controlled by the “Mask of the Warrior God,” and unintentionally kills his friends, and even his own master.\n\nIn order to prevent this type of tragedy from reoccurring, Peru swears to destroy all of Gaston’s masks that are spread around the world. Confronting the sins that he has committed, he embarks on his voyage. Meeting new friends, then confronting powerful foes. The boy continues on. Until the day he can atone for his sins against his master.\n\n(Source: The Vermillion Mask English Site)",
-      "score": "67%",
-      "episodes": 12,
+      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
+      "score": "52%",
+      "episodes": null,
       "rank": 10,
       "season": "Fall",
-      "startDate": "2026-10-10",
+      "startDate": "2026-11-06",
       "year": "2026",
       "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384015"
-        }
-      ],
+      "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
     }
