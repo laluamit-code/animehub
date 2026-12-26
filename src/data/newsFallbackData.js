@@ -1,7 +1,197 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-26T12:41:07.980Z",
+  "lastUpdated": "2026-12-26T18:35:26.265Z",
   "items": [
+    {
+      "id": "ann-Ly4yNDQ3OTk",
+      "title": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review",
+      "link": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
+      "description": "Nia Liston has achieved everything she can in the country of Altoire. She must leave her home to find greater challenges, so she decides to take on an entire country.",
+      "pubDate": "2026-12-26T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Novels",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD3/cms/review.2/244799/nia-liston-the-merciless-maiden-volume-11-cover-art.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyNDA",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part VIII",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
+      "description": "Featuring My Hero Academia, Fairy Tail, Beastars, Natsume's Book of Friends, Blue Exorcist, Votoms: Die Graue Hexe, Chibi Godzilla Raids Again, Bayonetta,Visual Arts/Key, NHK, & more!",
+      "pubDate": "2026-12-26T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/interest.3/245240/mashima-hiro-christmas-2026.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Horror Manga Creator Hideshi Hino Dies at 80",
+      "link": "https://myanimelist.net/news/75097842?_location=rss",
+      "description": "Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21. He was 80. Hino's daughter, Naoko Hoshino, announced his death on a statement, writing, \"He has departed to be with his beloved wife.\" She explained that the family held a private funeral in accordance with his wishes, which delayed the announcement. She also declined condolence gifts and visits, while expressing her gratitude to everyone who had shown her father kindness and support du...",
+      "pubDate": "2026-12-26T16:52:00.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798304562-9475ae29e763695c8e43f84fb3862267.jpeg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Black Clover' Final Season in Production",
+      "link": "https://myanimelist.net/news/75097560?_location=rss",
+      "description": "The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production. The official website also revealed additional cast and a teaser visual (pictured). Cast Lucius Zogratis: Toshiyuki Morikawa (Black Torch) Lilith, Nahamah: Satsuki Kokubu (Chainsaw Man) Megicula: Nozomi (Mizu Zokusei no Mahoutsukai) Lucifero: Takehito Koyasu (Yomi no Tsugai) Adrammelech: Souichirou Hoshi (Fate/strange Fake) Allen Fiarain: Gakuto Kajiwara (Kill Ao) Pro...",
+      "pubDate": "2026-12-26T15:41:27.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798299623-01c2e1c350cf95e256b541faf032c124.jpeg"
+    },
+    {
+      "id": "ann-bi8uMjQ1MjQx",
+      "title": "Black Clover Anime Gets 'Final Season'",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
+      "description": "Announced after season 2's finale",
+      "pubDate": "2026-12-26T15:14:27.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBB/cms/news.10/245241/bclover-final-teaser.jpg"
+    },
+    {
+      "id": "cr-YW5ub3VuY2Vk",
+      "title": "Black Clover Final Season Anime Production Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/26/black-clover-final-season-production-announced",
+      "description": "The announcement followed the broadcast of Black Clover Season 2 Episode 13",
+      "pubDate": "2026-12-26T15:02:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1000x563/94a1846dab/black-clover-season-2.jpeg"
+    },
+    {
+      "id": "cr-LWZpbmFsZXM",
+      "title": "You and I Are Polar Opposites and The Ramparts of Ice Anime Collab Visual Celebrates Series Finales",
+      "link": "https://crunchyroll.com/news/latest/2026/12/26/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-release-collab-visual-celebrating-series-finales",
+      "description": "Crunchyroll streams You and I Are Polar Opposites",
+      "pubDate": "2026-12-26T14:54:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1280x905/2a76a6cc71/you-and-i-are-polar-opposites-collab.png"
+    },
+    {
+      "id": "cr-YW5kLW1vcmU",
+      "title": "Cosmic Princess Kaguya! Anime Film Announces Spinoff Anime Adaptation, Live Concert and More",
+      "link": "https://crunchyroll.com/news/latest/2026/12/26/cosmic-princess-kaguya-spinoff-anime-adaptation-live-concert-and-more",
+      "description": "Five major announcements landed at today's live online event",
+      "pubDate": "2026-12-26T14:46:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/c88f80074c/chou-kaguya-meshi-anime.png"
+    },
+    {
+      "id": "ann-bi8uMjQ1MjM4",
+      "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
+      "description": "Event also announced for July 11",
+      "pubDate": "2026-12-26T14:13:19.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/245238/00000121.jpg"
+    },
+    {
+      "id": "ann-LjI0NTIzNw",
+      "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
+      "description": "Staff reunites for gourmet comedy set 10 years after film",
+      "pubDate": "2026-12-26T14:04:52.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPD/youtube/eWtO67-0leE.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
+      "link": "https://myanimelist.net/news/75097229?_location=rss",
+      "description": "The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production. Produced by Felix Film, the first anime season began airing on October 3. Crunchyroll streamed the anime with subtitles in multiple languages. Touya began penning the adventure fantasy series on the Shousetsuka ni Narou website in January 2019. Earth Star Entertainment began publishing the novel in June...",
+      "pubDate": "2026-12-26T14:01:32.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798293665-10a0fd1ea1f92a9b596cd88a1edf0b68.jpeg"
+    },
+    {
+      "id": "cr-bm5vdW5jZWQ",
+      "title": "A Tale of the Secret Saint Season 2 Anime Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/26/a-tale-of-the-secret-saint-season-2-anime-announced",
+      "description": "Crunchyroll streams first season of adaptation based on fantasy light novel series",
+      "pubDate": "2026-12-26T13:56:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/5100a76fb8/a_tale_of_the_secret_saint_header2.jpg"
+    },
+    {
+      "id": "cr-bi12aXN1YWw",
+      "title": "From Far Away and Red River Anime Collab for New Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/26/from-far-away-and-red-river-anime-collaboration-visual",
+      "description": "Crunchyroll streams both classic shoujo adaptations",
+      "pubDate": "2026-12-26T13:51:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/1415f14e63/from-far-away-ending-hero.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
+      "link": "https://myanimelist.net/news/75097208?_location=rss",
+      "description": "The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an anime adaptation of Teruya's Chou Kaguya Meshi! spin-off manga on Saturday, revealing a commemorative illustration (pictured right) by creator and promotional video. Introduction Set a decade after the events of the movie, the story revolves around Kaguya and her friends enjoying their everyday lives through delicious food. The staff behind Chou Kaguya-hime! (Cosmic Princess Kaguya!) movie will reunite for the...",
+      "pubDate": "2026-12-26T13:43:03.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798292548-bc0536d6e9b990b534c8d2ead33640ea.jpeg"
+    },
+    {
+      "id": "cr-dC1kZXRhaWxz",
+      "title": "Mobile Suit Gundam RG XARX-ZERO Anime Shares New Trailer, Cast and Mobile Suit Details",
+      "link": "https://crunchyroll.com/news/latest/2026/12/26/mobile-suit-gundam-rg-xarx-zero-anime-trailer-cast-mobile-suit-details",
+      "description": "The series directed by Kenji Kamiyama premieres in April 2027",
+      "pubDate": "2026-12-26T13:43:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/43043b9a8c/gundam-rg-hero.png"
+    },
+    {
+      "id": "ann-Ly4yNDUyMTM",
+      "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
+      "description": "Yūichi Nakamura, Ayane Sakura, Yui Ishikawa join cast; January's Gundam-Con to stream 3 events in English",
+      "pubDate": "2026-12-26T13:35:59.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/youtube/kG4Yq2kWhpY.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
+      "link": "https://myanimelist.net/news/75097102?_location=rss",
+      "description": "The Gunchan Year-End Special 2026 livestream event revealed additional cast and second promotional video for the Kidou Senshi Gundam RG: XARX-ZERO (Mobile Suit Gundam RG: XARX-ZERO) television anime on Saturday. The anime is scheduled to premiere on Fuji TV network in April 2027. Cast Axel Chakil: Yuuichi Nakamura (Koukaku Kidoutai (TV)) Lily Frendly: Ayane Sakura (Gnosia) Thea Relativ: Yui Ishikawa (Kidou Senshi Gundam: GQuuuuuuX) Kenji Kamiyama (Koukaku Kidoutai: Stand Alone Complex) is direct...",
+      "pubDate": "2026-12-26T12:50:18.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798289286-9720fe9978d04ed8c1afc2dc520c076b.jpeg"
+    },
+    {
+      "id": "cr-dXN0cmF0aW9u",
+      "title": "The Vermilion Mask Anime Shares First Cour Finale Illustration",
+      "link": "https://crunchyroll.com/news/latest/2026/12/26/the-vermilion-mask-anime-first-cour-finale-illustration",
+      "description": "Second cour of adaptation based on seinen manga will broadcast in April 2027",
+      "pubDate": "2026-12-26T12:46:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/7a1eb1310d/vermillion-mask-ep12.jpeg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "MURCIÉLAGO Anime Introduces Hinako Tozakura in New Character Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/26/murcielago-anime-hinako-tozakura-character-trailer",
+      "description": "Adaptation based on Yoshimurakana's manga broadcasts beginning January 9",
+      "pubDate": "2026-12-26T12:41:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1280x720/fddcf56228/murcielago_header5.jpg"
+    },
     {
       "id": "cr-cmEtc3BpY2E",
       "title": "Spira Spica Shares My Dress-Up Darling Season 2 Anime Opening Song Collab Music Video",
@@ -51,16 +241,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Manga",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/cms/news.10/244636/big-rabbit-m1-coverfront-jpn.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUyMjg",
-      "title": "Merry Christmas 2026 From Around the Anime World, Part V",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-v/.245228",
-      "description": "Featuring Makoto Shinkai, Precure, Cosmic Princess Kaguya!, Starship Troopers, Goodbye, Lara, Mappa, Chibi Maruko-chan, I Made Friends with the Second Prettiest Girl in My Class, Chainsmoker Cat, Now That We Draw, Expelled from Paradise, & more!",
-      "pubDate": "2026-12-25T19:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/herald/204214/hat8oshbwaam9sc.jpeg"
     },
     {
       "id": "cr-bGUtdmlkZW8",
@@ -420,186 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T09:11:14.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOL/cms/news.10/245186/selena.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxMTM",
-      "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
-      "description": "Manga launches on December 27",
-      "pubDate": "2026-12-24T06:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245113/hazukashiibyouki.png.jpg"
-    },
-    {
-      "id": "ann-bi8uMjQ1MTk0",
-      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
-      "description": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
-      "pubDate": "2026-12-24T05:20:40.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7G/youtube/r1gQWb8MxTY.jpg"
-    },
-    {
-      "id": "ann-cy8uMjQ1MTU4",
-      "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
-      "description": "Manga about 2 girls finding shared love of cute things launched in June 2025",
-      "pubDate": "2026-12-24T05:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gSA/cms/news.10/245158/kawaiidoumei.jpg"
-    },
-    {
-      "id": "ann-dC8uMjQ1MTky",
-      "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-      "description": "New Christmas visual for anime also unveiled",
-      "pubDate": "2026-12-24T04:26:25.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245192/koiseyo-christmasvisual.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxOTM",
-      "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
-      "description": "Kurumiya's manga about god of death confronting her own impending end",
-      "pubDate": "2026-12-24T04:21:48.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNK/cms/news.10/245193/shinigami-visual.jpg"
-    },
-    {
-      "id": "ann-LjI0NTE0MQ",
-      "title": "I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/i-was-sacrificed-to-a-vampire-but-he-spoils-me-instead-manga-to-end/.245141",
-      "description": "First part of final chapter posted on Monday",
-      "pubDate": "2026-12-24T04:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY0/cms/news.9/241519/1065.png.jpg"
-    },
-    {
-      "id": "cr-LXByZW1pZXJl",
-      "title": "Fall in Love, You False Angels Anime Confirms April 2027 Premiere",
-      "link": "https://crunchyroll.com/news/latest/2026/12/24/fall-in-love-you-false-angels-anime-april-2027-premiere",
-      "description": "Yasutomo Okamoto serves as the director at MAPPA",
-      "pubDate": "2026-12-24T03:26:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/10ebc8bd7d/fall-in-love-you-false-angels-header.jpg"
-    },
-    {
-      "id": "ann-bC8uMjQ1MTQy",
-      "title": "Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142",
-      "description": "Roze to Uso ~Daikirai na Kishi-sama wo Techigai de Otoshiteshimaimashita~ manga launched on Monday",
-      "pubDate": "2026-12-24T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO0/cms/news.10/245142/roze.png.jpg"
-    },
-    {
-      "id": "cr-dXRlLWFvaQ",
-      "title": "Voice Actor Nobuhiko Okamoto Shares New Music Video \"Akakute, Aoi\"",
-      "link": "https://crunchyroll.com/news/latest/2026/12/24/voice-actor-nobuhiko-okamoto-new-music-video-akakute-aoi",
-      "description": "Okamoto's 8th mini-album debuted at No. 17 on the daily chart",
-      "pubDate": "2026-12-24T02:17:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/d8a355ea0d/nobuhiko-okamoto-akakute-aoi-mv.jpg"
-    },
-    {
-      "id": "ann-YS8uMjQ1MTQw",
-      "title": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
-      "description": "Rom-com manga about foodie on matchmaking app debuts on December 28",
-      "pubDate": "2026-12-24T02:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTEyNA",
-      "title": "2 Jujutsu Kaisen, Chainsaw Man Animators Discuss Making Anime in Generative AI Era",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-23/2-jujutsu-kaisen-chainsaw-man-animators-discuss-making-anime-in-generative-ai-era/.245124",
-      "description": "Yūji Tokuno, Hisaaki Okui comment on those animating manga scenes before official anime",
-      "pubDate": "2026-12-24T01:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "AI",
-      "image": null
-    },
-    {
-      "id": "cr-aS13YXRhbWU",
-      "title": "Tsunomaki Watame Releases Nia Liston: The Merciless Maiden Anime Collab Song Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/24/nia-liston-the-merciless-maiden-anime-collab-song-music-video-tsunomaki-watame",
-      "description": "The CD single \"RESPAWN!!\" debuted at No. 9 on the daily chart",
-      "pubDate": "2026-12-24T01:29:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/fad3eb98c4/tsunomaki-watame-nia-liston-collab-mv.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxNTY",
-      "title": "Platinum Games Suspends Project G.G. Development",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/platinum-games-suspends-project-g.g-development/.245156",
-      "description": "Game project announced in 2020",
-      "pubDate": "2026-12-24T01:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "cr-cmNoLTIwMjc",
-      "title": "Latair the Earth Short Anime Season 2 Slated for March 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/24/latair-the-earth-short-anime-season-2-march-2027",
-      "description": "Yukari Tamura and Reo Tanie will reprise their roles",
-      "pubDate": "2026-12-24T00:50:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/8693b0836a/latair-the-earth-header.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxODU",
-      "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
-      "description": "Final episode of 1st TV anime, Dandivine, aired on Thursday",
-      "pubDate": "2026-12-24T00:18:25.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTE0NQ",
-      "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
-      "description": "Surreal comedy manga launched in 2019, inspired 2024 TV anime",
-      "pubDate": "2026-12-24T00:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxNTc",
-      "title": "The Darwin Incident Manga Ends With 13th Volume",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
-      "description": "Manga launched in 2020, inspired January 2026 TV anime",
-      "pubDate": "2026-12-23T23:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTE4Mg",
-      "title": "Inazuma Eleven RE Game Delays Release",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/inazuma-eleven-re-game-delays-release/.245182",
-      "description": "Remake game originally slated for release in 2026 for Switch, Switch 2, PS5, PC",
-      "pubDate": "2026-12-23T22:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
       "image": null
     }
   ]
