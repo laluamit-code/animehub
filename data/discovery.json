@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T00:50:25.591Z",
+  "lastUpdated": "2026-12-26T06:47:51.624Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
@@ -82,36 +82,6 @@
       "hasDub": true
     },
     {
-      "mal_id": "63045",
-      "id": "203275",
-      "title": "Devils' Crest",
-      "titles": {
-        "en": "Devils' Crest",
-        "en_jp": "Demons' Crest",
-        "ja_jp": "デモンズ・クレスト"
-      },
-      "url": "https://anilist.co/anime/203275",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
-        }
-      },
-      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
-      "score": "52%",
-      "episodes": null,
-      "rank": 3,
-      "season": "Fall",
-      "startDate": "2026-11-06",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
       "mal_id": "61578",
       "id": "191656",
       "title": "Even the Student Council Has Its Holes!",
@@ -132,12 +102,112 @@
       "synopsis": "This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.\n\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.\n\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!\n\n(Source: Even the Student Council Has Its Holes! Official Site)",
       "score": "75%",
       "episodes": 12,
-      "rank": 4,
+      "rank": 3,
       "season": "Fall",
       "startDate": "2026-10-04",
       "year": "2026",
       "status": "current",
       "streamingLinks": [],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63045",
+      "id": "203275",
+      "title": "Devils' Crest",
+      "titles": {
+        "en": "Devils' Crest",
+        "en_jp": "Demons' Crest",
+        "ja_jp": "デモンズ・クレスト"
+      },
+      "url": "https://anilist.co/anime/203275",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+        }
+      },
+      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
+      "score": "52%",
+      "episodes": null,
+      "rank": 4,
+      "season": "Fall",
+      "startDate": "2026-11-06",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "60948",
+      "id": "186541",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "titles": {
+        "en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+        "en_jp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+        "ja_jp": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
+      },
+      "url": "https://anilist.co/anime/186541",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg"
+        }
+      },
+      "synopsis": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
+      "score": "68%",
+      "episodes": 13,
+      "rank": 5,
+      "season": "Fall",
+      "startDate": "2026-10-04",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63292",
+      "id": "205896",
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "titles": {
+        "en": "Full Clearing Another World under a Goddess with Zero Believers",
+        "en_jp": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+        "ja_jp": "信者ゼロの女神サマと始める異世界攻略"
+      },
+      "url": "https://anilist.co/anime/205896",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg"
+        }
+      },
+      "synopsis": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.\n\n(Source: J-Novel Club)",
+      "score": "65%",
+      "episodes": 12,
+      "rank": 6,
+      "season": "Fall",
+      "startDate": "2026-10-11",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers"
+        }
+      ],
       "hasSub": true,
       "hasDub": false
     },
@@ -162,7 +232,7 @@
       "synopsis": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)",
       "score": "83%",
       "episodes": 12,
-      "rank": 5,
+      "rank": 7,
       "season": "Fall",
       "startDate": "2026-10-04",
       "year": "2026",
@@ -197,7 +267,7 @@
       "synopsis": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!\n\n(Source: J-Novel Club)",
       "score": "73%",
       "episodes": 25,
-      "rank": 6,
+      "rank": 8,
       "season": "Fall",
       "startDate": "2026-10-06",
       "year": "2026",
@@ -206,76 +276,6 @@
         {
           "site": "HIDIVE",
           "url": "https://www.hidive.com/season/39540"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "63292",
-      "id": "205896",
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "titles": {
-        "en": "Full Clearing Another World under a Goddess with Zero Believers",
-        "en_jp": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-        "ja_jp": "信者ゼロの女神サマと始める異世界攻略"
-      },
-      "url": "https://anilist.co/anime/205896",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg"
-        }
-      },
-      "synopsis": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.\n\n(Source: J-Novel Club)",
-      "score": "65%",
-      "episodes": 12,
-      "rank": 7,
-      "season": "Fall",
-      "startDate": "2026-10-11",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "60948",
-      "id": "186541",
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "titles": {
-        "en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-        "en_jp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-        "ja_jp": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
-      },
-      "url": "https://anilist.co/anime/186541",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg"
-        }
-      },
-      "synopsis": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good luck and create the life he's always dreamed of!\n\n(Source: Seven Seas Entertainment)",
-      "score": "68%",
-      "episodes": 13,
-      "rank": 8,
-      "season": "Fall",
-      "startDate": "2026-10-04",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
         }
       ],
       "hasSub": true,
@@ -321,35 +321,35 @@
       "hasDub": true
     },
     {
-      "mal_id": "61999",
-      "id": "195571",
-      "title": "The Vermilion Mask",
+      "mal_id": "52480",
+      "id": "152677",
+      "title": "The Detective Is Already Dead Season 2",
       "titles": {
-        "en": "The Vermilion Mask",
-        "en_jp": "Shuiro no Kamen",
-        "ja_jp": "朱色の仮面"
+        "en": "The Detective Is Already Dead Season 2",
+        "en_jp": "Tantei wa Mou, Shindeiru. Season 2",
+        "ja_jp": "探偵はもう、死んでいる。Season2"
       },
-      "url": "https://anilist.co/anime/195571",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195571-UkdB06UpyL8k.jpg",
+      "url": "https://anilist.co/anime/152677",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+      "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
         }
       },
-      "synopsis": "\"The Mask” gives power to anyone who wears it.\n\nAt times, that means endless possibility, or unimaginable tragedy…\n\nPeru, pupil of the legendary mask maker Gaston Roux, becomes controlled by the “Mask of the Warrior God,” and unintentionally kills his friends, and even his own master.\n\nIn order to prevent this type of tragedy from reoccurring, Peru swears to destroy all of Gaston’s masks that are spread around the world. Confronting the sins that he has committed, he embarks on his voyage. Meeting new friends, then confronting powerful foes. The boy continues on. Until the day he can atone for his sins against his master.\n\n(Source: The Vermillion Mask English Site)",
-      "score": "67%",
-      "episodes": 12,
+      "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
+      "score": "69%",
+      "episodes": 13,
       "rank": 10,
       "season": "Fall",
-      "startDate": "2026-10-10",
+      "startDate": "2026-10-07",
       "year": "2026",
       "status": "current",
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384015"
+          "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
         }
       ],
       "hasSub": true,
