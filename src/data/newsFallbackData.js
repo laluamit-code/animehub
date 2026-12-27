@@ -1,7 +1,87 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-27T12:43:19.623Z",
+  "lastUpdated": "2026-12-27T18:36:50.835Z",
   "items": [
+    {
+      "id": "ann-bS8uMjQ1MjYy",
+      "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
+      "description": "Series ended with 12th episode on Saturday",
+      "pubDate": "2026-12-27T17:15:25.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.9/239985/class.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyNjc",
+      "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
+      "description": "Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast",
+      "pubDate": "2026-12-27T17:04:18.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/lVKP0JqRi9E.jpg"
+    },
+    {
+      "id": "ann-LjI0NDM3MA",
+      "title": "The Remarried Empress Live-Action Series Season 1 Review",
+      "link": "https://www.animenewsnetwork.com/review/the-remarried-empress/live-action-series-season-1/.244370",
+      "description": "Whether you see The Remarried Empress as the flip side of fairy tales or as the embodiment of Ava Max’s song \"Kings and Queens,\" this is a stellar adaptation.",
+      "pubDate": "2026-12-27T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Korean",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE3/cms/review.2/244370/remarried-empress-tv.jpg"
+    },
+    {
+      "id": "ann-by8uMjQ1MjYz",
+      "title": "Charisma TV Anime Streams Main Promotional Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
+      "description": "Series debuts on January 7",
+      "pubDate": "2026-12-27T16:53:59.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI0/youtube/RXbEqZ3CzIQ.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Light Novel 'Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken' Concludes with 8th Volume",
+      "link": "https://myanimelist.net/news/75102017?_location=rss",
+      "description": "The official X account for author Mayo Momoyo announced on Thursday that the Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken (Always a Catch!) light novel series will end with its eighth volume, scheduled to be released on January 7. Momoyo originally penned the fantasy romance series as a short story on the Shousetsuka ni Narou website in October 2020, before launching a sequel series in December 2020. Square Enix began publishing the light novel under their SQEX Novel impr...",
+      "pubDate": "2026-12-27T16:20:35.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798388376-800a389ecf22d23f346a2165ed218af1.jpeg"
+    },
+    {
+      "id": "cr-Zy12aWRlbw",
+      "title": "Spirit Circle Anime Shares New Cast Additions, Creditless Ending Video",
+      "link": "https://crunchyroll.com/news/latest/2026/12/27/spirit-circle-anime-new-cast-additions-creditless-ending-video",
+      "description": "The first seven episodes are now streaming on Crunchyroll",
+      "pubDate": "2026-12-27T14:47:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/d808dbe73e/spirit-circle-hero.png"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "Charisma Anime Shares Main Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/27/charisma-anime-main-trailer",
+      "description": "The media mix adaptation premieres on January 7",
+      "pubDate": "2026-12-27T14:16:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/00c408d4de/charisma-anime-main-trailer.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Hataraku Maou-sama!' Author Begins New Light Novel",
+      "link": "https://myanimelist.net/news/75101568?_location=rss",
+      "description": "Publishing company Kadokawa announced on November 5 that Satoshi Wagahara, author of the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel, will launch a new light novel titled Maigo-senpai to Isekai de Shitai Koto: Isekai Tansaku-bu Katsudou Kiroku, with illustration by Mashiro Kta. The first volume will publish under the Dengeki Bunko imprint on January 8, 2027. Wagahara originally began penning the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel as a novel submission u...",
+      "pubDate": "2026-12-27T13:56:29.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798379627-4b8df78a79171ea3e0ed91f321cf22ac.jpeg"
+    },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "Additional Cast for 'Spirit Circle' Announced",
@@ -521,86 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/960x540/9c374d32c9/mera-death-trailer-3.png"
-    },
-    {
-      "id": "cr-cmQtY2FzdA",
-      "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose as Hina Alucard",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/otaku-vampires-love-bite-anime-kana-ichinose-hina-alucard-cast",
-      "description": "The anime is based on Julietta Suzuki's supernatural romantic comedy manga",
-      "pubDate": "2026-12-25T00:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/305bd38a7b/otaku-vampire-love-bite-header.jpg"
-    },
-    {
-      "id": "ann-LjI0MzkyNg",
-      "title": "A Lullaby from Hell Manga Review",
-      "link": "https://www.animenewsnetwork.com/review/lullabies-from-hell/manga/.243926",
-      "description": "When people warn you that this book is gory and gross, they aren’t kidding.",
-      "pubDate": "2026-12-24T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHP/cms/review.2/243926/lullaby-from-hell-1.jpg"
-    },
-    {
-      "id": "ann-LjI0NTE2MA",
-      "title": "This Week in Anime - Ghosts of TWIA Past Stave Two",
-      "link": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-24/.245160",
-      "description": "The Grim Spectres now visit Jairus and Sylvia to dispense more anime. Charles Dickens, I am so sorry.",
-      "pubDate": "2026-12-24T15:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ5/cms/this-week-in-anime/245160/sylvia31.jpg"
-    },
-    {
-      "id": "ann-bC8uMjQ1MTk3",
-      "title": "The Gyaru has Yet to Discover The Guy She Was Interested in Wasn't a Guy at All",
-      "link": "https://www.animenewsnetwork.com/feature/2026-12-24/the-gyaru-has-yet-to-discover-the-guy-she-was-interested-in-wasnt-a-guy-at-all/.245197",
-      "description": "Is it possible to animate a title strongly associated with one color and voice an authentic romantic conversation among music nerds without getting sued?",
-      "pubDate": "2026-12-24T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/feature/245197/green-yuri.png.jpg"
-    },
-    {
-      "id": "ann-Mi8uMjQ1MTg4",
-      "title": "The World's Strongest Witch ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-12/.245188",
-      "description": "Aside from the lack of narrative resolution this season, The World's Strongest Witch's finale is cute, fun, and just a little bit more of all the reasons why I kept tuning into this show.",
-      "pubDate": "2026-12-24T13:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-dC1tZW1iZXJz",
-      "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! Anime Adds 2 New Cast Members",
-      "link": "https://crunchyroll.com/news/latest/2026/12/24/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-anime-new-cast-members",
-      "description": "Crunchyroll streams fantasy manga adaptation beginning on January 7",
-      "pubDate": "2026-12-24T13:13:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/d17b65acb7/otherworldly_munchkin_serena_sherwood_header.jpg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "ARCANADEA Anime Unveils Main Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/24/arcanadea-anime-unveils-main-trailer",
-      "description": "Crunchyroll streams series based on fantasy figure line beginning January 9",
-      "pubDate": "2026-12-24T12:27:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/a7507d6899/arcanadea_ermeda_header.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
-      "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "description": "The official website for the television anime adaptation of Yuu Shimizu and Makoto Aogiri's Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku (Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!) manga announced an additional pair of cast on Thursday. The anime will premiere on January 8, 2027 at 12:30 a.m. on Tokyo MX, followed by Me-Television, MBS, and Gunma TV. Voice actors Makoto Furukawa (Tefuda ga Oome no Victoria) and Ruriko Aoki (Reiwa no Dara-san)...",
-      "pubDate": "2026-12-24T10:43:58.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798108940-545839e0d9b8249cc18ecf22cb39e436.jpeg"
     }
   ]
 };
