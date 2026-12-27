@@ -8348,7 +8348,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx12189-zj5AWUYO53Fv.jpg"
         }
       },
-      "score": "79%",
+      "score": "78%",
       "episodes": 22,
       "rank": 18,
       "season": "TV",
@@ -13423,41 +13423,6 @@ export const INITIAL_CATEGORY_DATA = {
       "hasDub": true
     },
     {
-      "id": "108430",
-      "mal_id": "39533",
-      "title": "given",
-      "titles": {
-        "en": "given",
-        "en_jp": "Given",
-        "ja_jp": "ギヴン"
-      },
-      "synopsis": "Tightly clutching his Gibson guitar, Mafuyu Satou steps out of his dark apartment to begin another day of his high school life. While taking a nap in a quiet spot on the gymnasium staircase, he has a chance encounter with fellow student Ritsuka Uenoyama, who berates him for letting his guitar's strings rust and break. Noticing Uenoyama's knowledge of the instrument, Satou pleads for him to fix it and to teach him how to play. Uenoyama eventually agrees and invites him to sit in on a jam session with his two band mates: bassist Haruki Nakayama and drummer Akihiko Kaji.\n\nSatou's voice is strikingly beautiful, filling Uenoyama with the determination to make Satou the lead singer of the band. Though reticent at first, Satou takes the offer after an emotional meeting with an old friend. With the support of his new friends, Satou must not only learn how to play guitar, but also come to terms with the mysterious circumstances that led him to be its owner.\n\n(Source: MAL Rewrite)",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108430-UdruJPro4vDK.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108430-L8rZPUpXjDzv.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108430-UdruJPro4vDK.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx108430-UdruJPro4vDK.jpg"
-        }
-      },
-      "score": "82%",
-      "episodes": 11,
-      "rank": 4,
-      "season": "TV",
-      "year": "2019",
-      "startDate": "2019-07-12",
-      "status": "finished",
-      "url": "https://anilist.co/anime/108430",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/given"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
       "id": "877",
       "mal_id": "877",
       "title": "NANA",
@@ -13477,7 +13442,7 @@ export const INITIAL_CATEGORY_DATA = {
       },
       "score": "85%",
       "episodes": 47,
-      "rank": 5,
+      "rank": 4,
       "season": "TV",
       "year": "2006",
       "startDate": "2006-04-05",
@@ -13499,6 +13464,41 @@ export const INITIAL_CATEGORY_DATA = {
         {
           "site": "Crunchyroll",
           "url": "https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.crunchyroll.com/series/GVDHX8QGP/nana&ved=2ahUKEwifi8P_yuj9AhUgVqQEHZuMD9gQFnoECA0QAQ&usg=AOvVaw3qlL5BTTbccRkl1ygyWy9T"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "id": "108430",
+      "mal_id": "39533",
+      "title": "given",
+      "titles": {
+        "en": "given",
+        "en_jp": "Given",
+        "ja_jp": "ギヴン"
+      },
+      "synopsis": "Tightly clutching his Gibson guitar, Mafuyu Satou steps out of his dark apartment to begin another day of his high school life. While taking a nap in a quiet spot on the gymnasium staircase, he has a chance encounter with fellow student Ritsuka Uenoyama, who berates him for letting his guitar's strings rust and break. Noticing Uenoyama's knowledge of the instrument, Satou pleads for him to fix it and to teach him how to play. Uenoyama eventually agrees and invites him to sit in on a jam session with his two band mates: bassist Haruki Nakayama and drummer Akihiko Kaji.\n\nSatou's voice is strikingly beautiful, filling Uenoyama with the determination to make Satou the lead singer of the band. Though reticent at first, Satou takes the offer after an emotional meeting with an old friend. With the support of his new friends, Satou must not only learn how to play guitar, but also come to terms with the mysterious circumstances that led him to be its owner.\n\n(Source: MAL Rewrite)",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108430-UdruJPro4vDK.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108430-L8rZPUpXjDzv.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108430-UdruJPro4vDK.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx108430-UdruJPro4vDK.jpg"
+        }
+      },
+      "score": "82%",
+      "episodes": 11,
+      "rank": 5,
+      "season": "TV",
+      "year": "2019",
+      "startDate": "2019-07-12",
+      "status": "finished",
+      "url": "https://anilist.co/anime/108430",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/given"
         }
       ],
       "hasSub": true,
