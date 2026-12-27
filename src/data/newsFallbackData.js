@@ -1,7 +1,17 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-26T18:35:26.265Z",
+  "lastUpdated": "2026-12-27T00:47:38.618Z",
   "items": [
+    {
+      "id": "ann-Ly4yNDUyNDU",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part X",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245",
+      "description": "Featuring Witch Hat Atelier, DAN DA DAN, Pragmata, Kingdom, Dragon Quest, Tadatoshi Fujimaki, Jōji Nakata, The Beloved Incompetent Stepmom, Happy Kanako's Killer Life, Tama & Friends: Uchi no Tama Shirimasen ka?, & more!",
+      "pubDate": "2026-12-26T20:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI2/cms/interest.3/245245/pragmata-christmas-2026.jpg"
+    },
     {
       "id": "ann-Ly4yNDQ3OTk",
       "title": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review",
@@ -11,16 +21,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Novels",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD3/cms/review.2/244799/nia-liston-the-merciless-maiden-volume-11-cover-art.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUyNDA",
-      "title": "Merry Christmas 2026 From Around the Anime World, Part VIII",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
-      "description": "Featuring My Hero Academia, Fairy Tail, Beastars, Natsume's Book of Friends, Blue Exorcist, Votoms: Die Graue Hexe, Chibi Godzilla Raids Again, Bayonetta,Visual Arts/Key, NHK, & more!",
-      "pubDate": "2026-12-26T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/interest.3/245240/mashima-hiro-christmas-2026.jpg"
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -550,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T09:53:12.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDE/cms/news.10/245201/demons.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -580,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T09:15:38.000Z",
       "source": "Anime News Network",
       "category": "Events",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/cms/news.10/245200/ghibli1.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE5NQ",
@@ -590,7 +590,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T09:15:12.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAB/youtube/viFbNCcP2hM.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE4Ng",
