@@ -1,16 +1,56 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-28T00:52:11.154Z",
+  "lastUpdated": "2026-12-28T07:15:30.937Z",
   "items": [
     {
-      "id": "ann-Ly4yNDUyNjg",
-      "title": "Merry Christmas 2026 From Around the Anime World, Part XIII",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268",
-      "description": "Featuring JoJo's Bizarre Adventure, Cinnamoroll, Takopi's Original Sin, Square Enix, Kojima Productions, Dara-san of Reiwa, Warner Bros. Japan, Makeine: Too Many Losing Heroines!, Mitsuru Miura, Pac-Man, Spike Chunsoft, & more!",
-      "pubDate": "2026-12-28T00:00:00.000Z",
+      "id": "ann-di8uMjQ1Mjcy",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part XV",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
+      "description": "Featuring Death Note, Kuromi, Shoko Nakagawa, Minori Chihara, Rumi Okubo, Sayuri Hara, I Want to Love You Till Your Dying Day, Food for the Soul, My Stepmother and Stepsisters Aren't Wicked, Atashin'chi, Everyday Host, & more!",
+      "pubDate": "2026-12-28T02:00:00.000Z",
       "source": "Anime News Network",
       "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ7/herald/204248/hatlqabaoaampb3b.jpeg"
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEK/herald/204251/haydrz9biaewi0a.jpeg"
+    },
+    {
+      "id": "cr-dHJhdGlvbg",
+      "title": "Ace of the Diamond Manga Author Celebrates act II -Second Season- Cour 2 Anime Finale with Special Illustration",
+      "link": "https://crunchyroll.com/news/latest/2026/12/28/ace-of-the-diamond-anime-finale-manga-author-special-illustration",
+      "description": "The finale aired on December 27",
+      "pubDate": "2026-12-28T01:53:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/2ac0b3df45/ace-of-the-diamond.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyNzU",
+      "title": "Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
+      "description": "Manga returns on March 29",
+      "pubDate": "2026-12-28T01:29:57.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g30/cms/news.3/157904/under-ninja.jpg"
+    },
+    {
+      "id": "cr-c2ljLXZpZGVv",
+      "title": "New Voice Actor Unit UNiTiUM Releases Debut Song \"IOLITE\" Music Video",
+      "link": "https://crunchyroll.com/news/latest/2026/12/28/unitium-new-voice-actor-unit-debut-song-iolite-music-video",
+      "description": "The duo revealed their identities at the event on December 27",
+      "pubDate": "2026-12-28T00:55:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/5cb63d6b7c/unitium-header.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyNzY",
+      "title": "Spirit Circle Episodes 1-7 Anime Review",
+      "link": "https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
+      "description": "It’s heartening that director Tatsuo Sato’s final anime series should be such a high point for his career to end on.",
+      "pubDate": "2026-12-28T00:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/review.2/245276/spirit-circle-promo.png.jpg"
     },
     {
       "id": "cr-eS1hdC04MA",
@@ -430,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-25T16:22:03.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJG/herald/204210/railf.png.jpg"
+      "image": null
     },
     {
       "id": "ann-Zy8uMjQ1MjI5",
@@ -440,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-25T16:03:48.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/youtube/5xzdGQ6bbxU.jpg"
+      "image": null
     },
     {
       "id": "cr-LWZvci0yMDI3",
@@ -490,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-25T15:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/youtube/9VWwlGPIj2U.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDEyNg",
@@ -500,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-25T14:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG4/cms/seasonal/244126/hirayasumi.jpg"
+      "image": null
     },
     {
       "id": "cr-cy1yb3VuZHVw",
@@ -561,46 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/960x540/760c5575a6/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUyMTg",
-      "title": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
-      "description": "The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...",
-      "pubDate": "2026-12-25T06:50:11.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
-      "link": "https://myanimelist.net/news/75093239?_location=rss",
-      "description": "The February 2027 issue of monthly Comic Dengeki Daioh \"g\" magazine published the 60th and final chapter of Hundred Burger's Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin Under One Roof) manga on Friday, marking the end of its over six-year serialization. Hundred Burger began drawing the slice of life comedy manga in Comic Dengeki Daioh \"g\" magazine in February 2021. Kadokawa published the sixth volume in December 2025, with the seventh volume scheduled fo...",
-      "pubDate": "2026-12-25T05:34:23.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg"
-    },
-    {
-      "id": "cr-cy10aXRsZXM",
-      "title": "Seven Seas Entertainment Reveals New Manga, Light Novels and More in Licensing Event",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/seven-seas-entertainment-12-days-of-licenses-titles",
-      "description": "12 Days of Licenses has officially come to a close",
-      "pubDate": "2026-12-25T03:54:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/9a33f309d1/seven-seas-logo.jpg"
-    },
-    {
-      "id": "ann-by8uMjQ1MTk2",
-      "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
-      "description": "Haruna Mikawa, Taihi Kimura, Mai Kanno, Yukari Anzai star in studio Team TillDawn's anime",
-      "pubDate": "2026-12-25T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
     }
   ]
 };
