@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T18:36:51.239Z",
+  "lastUpdated": "2026-12-28T00:52:11.489Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
@@ -43,41 +43,6 @@
       "hasDub": true
     },
     {
-      "mal_id": "65323",
-      "id": "219548",
-      "title": "Spirit Circle",
-      "titles": {
-        "en": "Spirit Circle",
-        "en_jp": "Spirit Circle",
-        "ja_jp": "スピリットサークル"
-      },
-      "url": "https://anilist.co/anime/219548",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg"
-        }
-      },
-      "synopsis": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
-      "score": "N/A",
-      "episodes": 18,
-      "rank": 2,
-      "season": "Winter",
-      "startDate": "2026-12-27",
-      "year": "2027",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384011"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
       "mal_id": "21",
       "id": "21",
       "title": "ONE PIECE",
@@ -98,7 +63,7 @@
       "synopsis": "Gold Roger was known as the Pirate King, the strongest and most infamous being to have sailed the Grand Line. The capture and death of Roger by the World Government brought a change throughout the world. His last words before his death revealed the location of the greatest treasure in the world, One Piece. It was this revelation that brought about the Grand Age of Pirates, men who dreamed of finding One Piece (which promises an unlimited amount of riches and fame), and quite possibly the most coveted of titles for the person who found it, the title of the Pirate King.\n\nEnter Monkey D. Luffy, a 17-year-old boy that defies your standard definition of a pirate. Rather than the popular persona of a wicked, hardened, toothless pirate who ransacks villages for fun, Luffy’s reason for being a pirate is one of pure wonder; the thought of an exciting adventure and meeting new and intriguing people, along with finding One Piece, are his reasons of becoming a pirate. Following in the footsteps of his childhood hero, Luffy and his crew travel across the Grand Line, experiencing crazy adventures, unveiling dark mysteries and battling strong enemies, all in order to reach One Piece.\n\n*This includes the following special episodes:\n\n- Chopperman to the Rescue! Protect the TV Station by the Shore! (Episode 336)\n\n- The Strongest Tag-Team! Luffy and Toriko's Hard Struggle! (Episode 492)\n\n- Team Formation! Save Chopper (Episode 542)\n\n- History's Strongest Collaboration vs. Glutton of the Sea (Episode 590)\n\n- 20th Anniversary! Special Romance Dawn (Episode 907)",
       "score": "87%",
       "episodes": null,
-      "rank": 3,
+      "rank": 2,
       "season": "Fall",
       "startDate": "1999-10-20",
       "year": "1999",
@@ -121,35 +86,35 @@
       "hasDub": true
     },
     {
-      "mal_id": "62590",
-      "id": "199426",
-      "title": "HOTEL INHUMANS Season 2",
+      "mal_id": "65323",
+      "id": "219548",
+      "title": "Spirit Circle",
       "titles": {
-        "en": "HOTEL INHUMANS Season 2",
-        "en_jp": "Hotel Inhumans 2nd Season",
-        "ja_jp": "ホテル・インヒューマンズ 第2期"
+        "en": "Spirit Circle",
+        "en_jp": "Spirit Circle",
+        "ja_jp": "スピリットサークル"
       },
-      "url": "https://anilist.co/anime/199426",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
+      "url": "https://anilist.co/anime/219548",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199426-0nBgTV9BrcJn.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg"
         }
       },
-      "synopsis": "The second season of Hotel Inhumans.",
-      "score": "62%",
-      "episodes": 13,
-      "rank": 4,
-      "season": "Fall",
-      "startDate": "2026-10-04",
-      "year": "2026",
+      "synopsis": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
+      "score": "N/A",
+      "episodes": 18,
+      "rank": 3,
+      "season": "Winter",
+      "startDate": "2026-12-27",
+      "year": "2027",
       "status": "current",
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans"
+          "url": "https://www.crunchyroll.com/series/GT00384011"
         }
       ],
       "hasSub": true,
@@ -176,7 +141,7 @@
       "synopsis": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!\n\n(Source: J-Novel Club)",
       "score": "73%",
       "episodes": 25,
-      "rank": 5,
+      "rank": 4,
       "season": "Fall",
       "startDate": "2026-10-06",
       "year": "2026",
@@ -191,35 +156,108 @@
       "hasDub": false
     },
     {
-      "mal_id": "63042",
-      "id": "202957",
-      "title": "Star Detective Precure!",
+      "mal_id": "235",
+      "id": "235",
+      "title": "Detective Conan",
       "titles": {
-        "en": "Star Detective Precure!",
-        "en_jp": "Meitantei Precure!",
-        "ja_jp": "名探偵プリキュア！"
+        "en": "Detective Conan",
+        "en_jp": "Meitantei Conan",
+        "ja_jp": "名探偵コナン"
       },
-      "url": "https://anilist.co/anime/202957",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202957-fxZGgJTvwXzP.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202957-B9U0hNv2Dqap.jpg",
+      "url": "https://anilist.co/anime/235",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/235-MTmiz0uB0fMd.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202957-fxZGgJTvwXzP.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg"
         }
       },
-      "synopsis": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.\n\nMeanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?\n\n(Source: Official Website, translated)",
-      "score": "76%",
-      "episodes": 51,
-      "rank": 6,
+      "synopsis": "Kudo Shinichi is a seventeen year-old high school detective whom people call the \"Modern Sherlock Holmes.\" However, one night after a date with his childhood sweetheart, Ran, Shinichi witnessed an illegal trade and, caught off his guard, was knocked unconscious and fed a drug that was supposed to kill him... but he woke up and found himself shrunken to a seven year-old. In order to track down the men who did this to him, Shinichi hid his identity and lived with Ran, whose father happened to be a hopeless detective, and with that came a series of murders and mysteries that he must solve. \n\n(Source: Anime News Network)\n\nNote:\n\n- Includes Keisatsu Gakkou-hen - Wild Police Story in episodes 1029, 1038, 1042, 1061\n\n- Episodes 11, 52, 76, 118, 162, 184, 208, 342, 356, 449, 452, 487, 488, 489, 490, 515, 516, 521, 522, 651, 734, 804, 805, 927, 928, 1187 aired with a runtime of ~50 minutes as opposed to the standard 25 minute long episode.\n\n- Episodes 96, 129, 174, 219, 263, 304, 383, 479 aired with a runtime of ~90 minutes as opposed to the standard 25 minute long episode.\n\n- Episode 345, 425 aired with a runtime of ~115 minutes as opposed to the standard 25 minute long episode.",
+      "score": "81%",
+      "episodes": null,
+      "rank": 5,
       "season": "Winter",
-      "startDate": "2026-02-01",
+      "startDate": "1996-01-08",
+      "year": "1996",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/case-closed"
+        },
+        {
+          "site": "Netflix",
+          "url": "http://www.netflix.com/title/80090370"
+        },
+        {
+          "site": "Amazon Prime Video",
+          "url": "https://www.amazon.com/The-Bizarre-Manhunt-Murder/dp/B09Q2CH8RS/ref=sr_1_1?crid=3667GOL0MHJ0P"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "mal_id": "63045",
+      "id": "203275",
+      "title": "Devils' Crest",
+      "titles": {
+        "en": "Devils' Crest",
+        "en_jp": "Demons' Crest",
+        "ja_jp": "デモンズ・クレスト"
+      },
+      "url": "https://anilist.co/anime/203275",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+        }
+      },
+      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
+      "score": "52%",
+      "episodes": null,
+      "rank": 6,
+      "season": "Fall",
+      "startDate": "2026-11-06",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63098",
+      "id": "204011",
+      "title": "PSYREN",
+      "titles": {
+        "en": "PSYREN",
+        "en_jp": "PSYЯEN",
+        "ja_jp": "PSYREN -サイレン-"
+      },
+      "url": "https://anilist.co/anime/204011",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg"
+        }
+      },
+      "synopsis": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth.\nA few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”\n\nWhen he accesses the group, a deadly game begins—one that will change his fate forever.\n\n(Source: PSYЯEN Official Site)",
+      "score": "69%",
+      "episodes": 10,
+      "rank": 7,
+      "season": "Fall",
+      "startDate": "2026-10-05",
       "year": "2026",
       "status": "current",
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00369409"
+          "url": "https://www.crunchyroll.com/series/GT00371866/psyren"
         }
       ],
       "hasSub": true,
@@ -246,77 +284,12 @@
       "synopsis": "\"Umayuru\" is a short anime series featuring pint-sized Uma Musume! This time, it’s a \"Full-Gate\" three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!",
       "score": "71%",
       "episodes": 26,
-      "rank": 7,
+      "rank": 8,
       "season": "Fall",
       "startDate": "2026-09-27",
       "year": "2026",
       "status": "current",
       "streamingLinks": [],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "63045",
-      "id": "203275",
-      "title": "Devils' Crest",
-      "titles": {
-        "en": "Devils' Crest",
-        "en_jp": "Demons' Crest",
-        "ja_jp": "デモンズ・クレスト"
-      },
-      "url": "https://anilist.co/anime/203275",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
-        }
-      },
-      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
-      "score": "52%",
-      "episodes": null,
-      "rank": 8,
-      "season": "Fall",
-      "startDate": "2026-11-06",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "52480",
-      "id": "152677",
-      "title": "The Detective Is Already Dead Season 2",
-      "titles": {
-        "en": "The Detective Is Already Dead Season 2",
-        "en_jp": "Tantei wa Mou, Shindeiru. Season 2",
-        "ja_jp": "探偵はもう、死んでいる。Season2"
-      },
-      "url": "https://anilist.co/anime/152677",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
-        }
-      },
-      "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
-      "score": "69%",
-      "episodes": 13,
-      "rank": 9,
-      "season": "Fall",
-      "startDate": "2026-10-07",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
-        }
-      ],
       "hasSub": true,
       "hasDub": false
     },
@@ -341,7 +314,7 @@
       "synopsis": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength.\n\n(Source: WeTV)",
       "score": "83%",
       "episodes": 180,
-      "rank": 10,
+      "rank": 9,
       "season": "Fall",
       "startDate": "2023-09-25",
       "year": "2023",
@@ -350,6 +323,41 @@
         {
           "site": "Crunchyroll",
           "url": "https://www.crunchyroll.com/series/GKEH2G0MN/renegade-immortal"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63042",
+      "id": "202957",
+      "title": "Star Detective Precure!",
+      "titles": {
+        "en": "Star Detective Precure!",
+        "en_jp": "Meitantei Precure!",
+        "ja_jp": "名探偵プリキュア！"
+      },
+      "url": "https://anilist.co/anime/202957",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202957-fxZGgJTvwXzP.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202957-B9U0hNv2Dqap.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202957-fxZGgJTvwXzP.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg"
+        }
+      },
+      "synopsis": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.\n\nMeanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?\n\n(Source: Official Website, translated)",
+      "score": "76%",
+      "episodes": 51,
+      "rank": 10,
+      "season": "Winter",
+      "startDate": "2026-02-01",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00369409"
         }
       ],
       "hasSub": true,

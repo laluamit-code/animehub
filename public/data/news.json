@@ -1,6 +1,26 @@
 {
-  "lastUpdated": "2026-12-27T18:36:50.835Z",
+  "lastUpdated": "2026-12-28T00:52:11.154Z",
   "items": [
+    {
+      "id": "ann-Ly4yNDUyNjg",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part XIII",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268",
+      "description": "Featuring JoJo's Bizarre Adventure, Cinnamoroll, Takopi's Original Sin, Square Enix, Kojima Productions, Dara-san of Reiwa, Warner Bros. Japan, Makeine: Too Many Losing Heroines!, Mitsuru Miura, Pac-Man, Spike Chunsoft, & more!",
+      "pubDate": "2026-12-28T00:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ7/herald/204248/hatlqabaoaampb3b.jpeg"
+    },
+    {
+      "id": "cr-eS1hdC04MA",
+      "title": "Hideshi Hino, Legendary Horror Manga Author, Passes Away at 80",
+      "link": "https://crunchyroll.com/news/latest/2026/12/27/hideshi-hino-horror-manga-author-passes-away-at-80",
+      "description": "Hino’s career in manga started back in 1967",
+      "pubDate": "2026-12-27T23:55:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/9550d8bfef/hideshi-hino.jpg"
+    },
     {
       "id": "ann-bS8uMjQ1MjYy",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
@@ -150,16 +170,6 @@
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/960x540/b914e0e54f/blue-box-season-3.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUyNDU",
-      "title": "Merry Christmas 2026 From Around the Anime World, Part X",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245",
-      "description": "Featuring Witch Hat Atelier, DAN DA DAN, Pragmata, Kingdom, Dragon Quest, Tadatoshi Fujimaki, Jōji Nakata, The Beloved Incompetent Stepmom, Happy Kanako's Killer Life, Tama & Friends: Uchi no Tama Shirimasen ka?, & more!",
-      "pubDate": "2026-12-26T20:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI2/cms/interest.3/245245/pragmata-christmas-2026.jpg"
     },
     {
       "id": "ann-Ly4yNDQ3OTk",
@@ -559,7 +569,7 @@
       "pubDate": "2026-12-25T06:50:11.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/plPW5GA1HOQ.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -589,17 +599,7 @@
       "pubDate": "2026-12-25T03:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY6/cms/news.10/243469/spotkv.jpg"
-    },
-    {
-      "id": "cr-bWUtc29uZ3M",
-      "title": "Mera × Death: The Strange Love Between Me and the Reaper Anime Releases New Trailer Featuring Theme Songs",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/mera-death-the-strange-love-between-me-and-the-reaper-anime-trailer-3-theme-songs",
-      "description": "The new Monster Strike anime will premiere on January 5, 2027",
-      "pubDate": "2026-12-25T01:01:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/9c374d32c9/mera-death-trailer-3.png"
+      "image": null
     }
   ]
 }
