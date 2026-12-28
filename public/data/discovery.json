@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T12:52:18.093Z",
+  "lastUpdated": "2026-12-28T18:44:31.602Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
@@ -156,6 +156,36 @@
       "hasDub": false
     },
     {
+      "mal_id": "63045",
+      "id": "203275",
+      "title": "Devils' Crest",
+      "titles": {
+        "en": "Devils' Crest",
+        "en_jp": "Demons' Crest",
+        "ja_jp": "デモンズ・クレスト"
+      },
+      "url": "https://anilist.co/anime/203275",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+        }
+      },
+      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
+      "score": "52%",
+      "episodes": null,
+      "rank": 5,
+      "season": "Fall",
+      "startDate": "2026-11-06",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
       "mal_id": "235",
       "id": "235",
       "title": "Detective Conan",
@@ -176,7 +206,7 @@
       "synopsis": "Kudo Shinichi is a seventeen year-old high school detective whom people call the \"Modern Sherlock Holmes.\" However, one night after a date with his childhood sweetheart, Ran, Shinichi witnessed an illegal trade and, caught off his guard, was knocked unconscious and fed a drug that was supposed to kill him... but he woke up and found himself shrunken to a seven year-old. In order to track down the men who did this to him, Shinichi hid his identity and lived with Ran, whose father happened to be a hopeless detective, and with that came a series of murders and mysteries that he must solve. \n\n(Source: Anime News Network)\n\nNote:\n\n- Includes Keisatsu Gakkou-hen - Wild Police Story in episodes 1029, 1038, 1042, 1061\n\n- Episodes 11, 52, 76, 118, 162, 184, 208, 342, 356, 449, 452, 487, 488, 489, 490, 515, 516, 521, 522, 651, 734, 804, 805, 927, 928, 1187 aired with a runtime of ~50 minutes as opposed to the standard 25 minute long episode.\n\n- Episodes 96, 129, 174, 219, 263, 304, 383, 479 aired with a runtime of ~90 minutes as opposed to the standard 25 minute long episode.\n\n- Episode 345, 425 aired with a runtime of ~115 minutes as opposed to the standard 25 minute long episode.",
       "score": "81%",
       "episodes": null,
-      "rank": 5,
+      "rank": 6,
       "season": "Winter",
       "startDate": "1996-01-08",
       "year": "1996",
@@ -199,35 +229,105 @@
       "hasDub": true
     },
     {
-      "mal_id": "63098",
-      "id": "204011",
-      "title": "PSYREN",
+      "mal_id": "64326",
+      "id": "212799",
+      "title": "The Seven Knights of the Marronnier Kingdom",
       "titles": {
-        "en": "PSYREN",
-        "en_jp": "PSYЯEN",
-        "ja_jp": "PSYREN -サイレン-"
+        "en": "The Seven Knights of the Marronnier Kingdom",
+        "en_jp": "Marronnier Oukoku no Shichinin no Kishi",
+        "ja_jp": "マロニエ王国の七人の騎士"
       },
-      "url": "https://anilist.co/anime/204011",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
+      "url": "https://anilist.co/anime/212799",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+      "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png"
         }
       },
-      "synopsis": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth.\nA few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”\n\nWhen he accesses the group, a deadly game begins—one that will change his fate forever.\n\n(Source: PSYЯEN Official Site)",
-      "score": "69%",
-      "episodes": 10,
-      "rank": 6,
+      "synopsis": "At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?\n\n(Source: Amazon Prime Video)",
+      "score": "72%",
+      "episodes": 20,
+      "rank": 7,
       "season": "Fall",
-      "startDate": "2026-10-05",
+      "startDate": "2026-10-03",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Amazon Prime Video",
+          "url": "https://www.amazon.com/dp/B0HG6N5R36"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "52480",
+      "id": "152677",
+      "title": "The Detective Is Already Dead Season 2",
+      "titles": {
+        "en": "The Detective Is Already Dead Season 2",
+        "en_jp": "Tantei wa Mou, Shindeiru. Season 2",
+        "ja_jp": "探偵はもう、死んでいる。Season2"
+      },
+      "url": "https://anilist.co/anime/152677",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
+        }
+      },
+      "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
+      "score": "69%",
+      "episodes": 13,
+      "rank": 8,
+      "season": "Fall",
+      "startDate": "2026-10-07",
       "year": "2026",
       "status": "current",
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00371866/psyren"
+          "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "60348",
+      "id": "202282",
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "titles": {
+        "en": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+        "en_jp": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+        "ja_jp": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」"
+      },
+      "url": "https://anilist.co/anime/202282",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202282-LY333a7emvcx.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg"
+        }
+      },
+      "synopsis": "The second season of Disney Twisted-Wonderland: THE ANIMATION.\n\nWith Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.\n\n(Source: Disney+)",
+      "score": "68%",
+      "episodes": 8,
+      "rank": 9,
+      "season": "Winter",
+      "startDate": "2026-12-23",
+      "year": "2027",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Disney Plus",
+          "url": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
         }
       ],
       "hasSub": true,
@@ -254,7 +354,7 @@
       "synopsis": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.\n\nMeanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?\n\n(Source: Official Website, translated)",
       "score": "76%",
       "episodes": 51,
-      "rank": 7,
+      "rank": 10,
       "season": "Winter",
       "startDate": "2026-02-01",
       "year": "2026",
@@ -265,101 +365,6 @@
           "url": "https://www.crunchyroll.com/series/GT00369409"
         }
       ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "63045",
-      "id": "203275",
-      "title": "Devils' Crest",
-      "titles": {
-        "en": "Devils' Crest",
-        "en_jp": "Demons' Crest",
-        "ja_jp": "デモンズ・クレスト"
-      },
-      "url": "https://anilist.co/anime/203275",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
-        }
-      },
-      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
-      "score": "52%",
-      "episodes": null,
-      "rank": 8,
-      "season": "Fall",
-      "startDate": "2026-11-06",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "64326",
-      "id": "212799",
-      "title": "The Seven Knights of the Marronnier Kingdom",
-      "titles": {
-        "en": "The Seven Knights of the Marronnier Kingdom",
-        "en_jp": "Marronnier Oukoku no Shichinin no Kishi",
-        "ja_jp": "マロニエ王国の七人の騎士"
-      },
-      "url": "https://anilist.co/anime/212799",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png"
-        }
-      },
-      "synopsis": "At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?\n\n(Source: Amazon Prime Video)",
-      "score": "72%",
-      "episodes": 20,
-      "rank": 9,
-      "season": "Fall",
-      "startDate": "2026-10-03",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/dp/B0HG6N5R36"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "64867",
-      "id": "215835",
-      "title": "Umayuru: Full Gate!",
-      "titles": {
-        "en": null,
-        "en_jp": "Umayuru: Full Gate!",
-        "ja_jp": "うまゆるふるげ〜と!"
-      },
-      "url": "https://anilist.co/anime/215835",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png"
-        }
-      },
-      "synopsis": "\"Umayuru\" is a short anime series featuring pint-sized Uma Musume! This time, it’s a \"Full-Gate\" three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!",
-      "score": "71%",
-      "episodes": 26,
-      "rank": 10,
-      "season": "Fall",
-      "startDate": "2026-09-27",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
     }
@@ -475,41 +480,6 @@
       "hasDub": false
     },
     {
-      "mal_id": "63098",
-      "id": "204011",
-      "title": "PSYREN",
-      "titles": {
-        "en": "PSYREN",
-        "en_jp": "PSYЯEN",
-        "ja_jp": "PSYREN -サイレン-"
-      },
-      "url": "https://anilist.co/anime/204011",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg"
-        }
-      },
-      "synopsis": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth.\nA few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”\n\nWhen he accesses the group, a deadly game begins—one that will change his fate forever.\n\n(Source: PSYЯEN Official Site)",
-      "score": "69%",
-      "episodes": 10,
-      "rank": 4,
-      "season": "Fall",
-      "startDate": "2026-10-05",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00371866/psyren"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
       "mal_id": "63045",
       "id": "203275",
       "title": "Devils' Crest",
@@ -530,7 +500,7 @@
       "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
       "score": "52%",
       "episodes": null,
-      "rank": 5,
+      "rank": 4,
       "season": "Fall",
       "startDate": "2026-11-06",
       "year": "2026",
@@ -560,7 +530,7 @@
       "synopsis": "Hikaru Shidou, Umi Ryuuzaki, and Fuu Hououji aren't from Cephiro. While on a school field trip to the Tokyo Tower, the three girls' minds are on anything but different worlds filled with magic and wonder. That is, until Princess Emeraude, the Pillar of Cephiro, cries out for the Magic Knights to save her world--and that just happens to be those three!\n\n(Source: Crunchyroll)",
       "score": "69%",
       "episodes": null,
-      "rank": 6,
+      "rank": 5,
       "season": "Fall",
       "startDate": "2026-10-07",
       "year": "2026",
@@ -595,7 +565,7 @@
       "synopsis": "Lavinia, a mysterious vampire girl,\n\nand Yoh, the boy destined to serve her…\n\nLavinia has lived in seclusion, hidden from the human world,\n\nupon a throne left behind by her former master.\n\nNow, vampires are gathering in Tokyo.\n\nCan Lavinia survive in this world?\n\nOr──\n\n(Source: Official Website)",
       "score": "66%",
       "episodes": null,
-      "rank": 7,
+      "rank": 6,
       "season": "Fall",
       "startDate": "2026-12-11",
       "year": "2026",
@@ -625,7 +595,7 @@
       "synopsis": "At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?\n\n(Source: Amazon Prime Video)",
       "score": "72%",
       "episodes": 20,
-      "rank": 8,
+      "rank": 7,
       "season": "Fall",
       "startDate": "2026-10-03",
       "year": "2026",
@@ -660,7 +630,7 @@
       "synopsis": "Riliu and Jowy have always fought side by side, dreaming of a future beyond the battlefield. But when war engulfs the Highland Kingdom, the childhood friends are swept into a struggle far greater than themselves. As the 108 Stars of Destiny begin to gather, the boys must face a conflict that will challenge their beliefs and put their friendship to the test.\n\n(Source: Crunchyroll)\n\nNote: The first episode aired with a runtime of ~50 minutes as opposed to the standard 24 minute long episode.",
       "score": "56%",
       "episodes": 23,
-      "rank": 9,
+      "rank": 8,
       "season": "Fall",
       "startDate": "2026-10-03",
       "year": "2026",
@@ -695,7 +665,7 @@
       "synopsis": "On her way home from school one day, Noriko is unexpectedly plunged into a strange and extraordinary fantasy world. Her troubles compound exponentially when she is rescued and befriended by a handsome young man by the name of Izark. He may be brave and courageous, but inside Izark lurks the darkest evil imaginable. And according to an ancient prophecy, Noriko possesses the power to unleash that evil. Now, inexorably bound together, these two unlikely allies must navigate a world both wondrous and hostile.\n\n(Source: VIZ Media)",
       "score": "71%",
       "episodes": null,
-      "rank": 10,
+      "rank": 9,
       "season": "Fall",
       "startDate": "2026-10-05",
       "year": "2026",
@@ -706,6 +676,36 @@
           "url": "https://www.crunchyroll.com/series/GT00384000/from-far-away"
         }
       ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "64867",
+      "id": "215835",
+      "title": "Umayuru: Full Gate!",
+      "titles": {
+        "en": null,
+        "en_jp": "Umayuru: Full Gate!",
+        "ja_jp": "うまゆるふるげ〜と!"
+      },
+      "url": "https://anilist.co/anime/215835",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png"
+        }
+      },
+      "synopsis": "\"Umayuru\" is a short anime series featuring pint-sized Uma Musume! This time, it’s a \"Full-Gate\" three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!",
+      "score": "71%",
+      "episodes": 26,
+      "rank": 10,
+      "season": "Fall",
+      "startDate": "2026-09-27",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
     }

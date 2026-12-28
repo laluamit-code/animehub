@@ -1,7 +1,227 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-28T12:52:17.924Z",
+  "lastUpdated": "2026-12-28T18:44:31.430Z",
   "items": [
+    {
+      "id": "ann-LjI0NTI3Nw",
+      "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
+      "description": "Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ",
+      "pubDate": "2026-12-28T18:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHS/cms/news.10/242696/opm-3pt2-kv.png.jpg"
+    },
+    {
+      "id": "ann-MS8uMjQ1Mjg1",
+      "title": "A Certain Dark Item ‒ Episode 11",
+      "link": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285",
+      "description": "Neither superpowers nor intelligence are what make Mugino truly dangerous. Rather, it's simply not caring about the consequences of her actions.",
+      "pubDate": "2026-12-28T18:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/cms/episode-review.5/245285/dark-item-11.jpg"
+    },
+    {
+      "id": "ann-ZS8uMjQ1MTg3",
+      "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187",
+      "description": "Series debuts on January 1",
+      "pubDate": "2026-12-28T18:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/news.10/242682/zombie-kv.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Gals!' Creator Mihona Fujii Begins New Manga in January 2027",
+      "link": "https://myanimelist.net/news/75106068?_location=rss",
+      "description": "Manga creator Mihona Fujii announced on her X (formerly Twitter) account that she will begin serializing a new manga, titled Pappara Legal! in the March 2027 issue of Cocohana magazine on January 28, 2027. The new manga is described as a legal drama with elements of romantic comedy. Fujii expressed her enthusiasm for the upcoming series and encouraged readers to look forward to the new serialization. Fujii is best known for the comedy romance manga Gals!, which was serialized in Ribon Magazine f...",
+      "pubDate": "2026-12-28T17:54:21.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798480381-585d385f3142c7259097e719d5c9f89c.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTI5Ng",
+      "title": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296",
+      "description": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
+      "pubDate": "2026-12-28T17:31:44.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/WMi8t4szhok.jpg"
+    },
+    {
+      "id": "ann-My8uMjQ1Mjg0",
+      "title": "Black Clover Season 2 ‒ Episode 183",
+      "link": "https://www.animenewsnetwork.com/review/black-clover-season-2/episode-183/.245284",
+      "description": "Black Clover is an anime that will devote itself to a six-month training arc, yet chooses a way to skip over a potentially formative year of its deuteragonist's life.",
+      "pubDate": "2026-12-28T17:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/episode-review.5/245284/black-clover-s2-e13.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NTMwMg",
+      "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
+      "description": "Kagetora Rescue Arc to air 3 episodes on same day following delays; 4 new cast members revealed",
+      "pubDate": "2026-12-28T17:13:56.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g0F/cms/news.10/245302/psyren-new-cast.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQyODc",
+      "title": "Poupelle of Chimney Town Anime Film Review",
+      "link": "https://www.animenewsnetwork.com/review/poupelle-of-chimney-town/anime-film/.244287",
+      "description": "I can't see how some of the more insane action sequences could have been achieved in anything other than CG.",
+      "pubDate": "2026-12-28T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF9/cms/review.2/244287/poupelle-of-chimney-town-promo.jpg"
+    },
+    {
+      "id": "ann-LjI0NTI3OQ",
+      "title": "Devils' Crest ‒ Episode 9",
+      "link": "https://www.animenewsnetwork.com/review/devils-crest/episode-9/.245279",
+      "description": "It’s funny to think that the best possible thing Yuma and friends could have done is let themselves be turned to stone.",
+      "pubDate": "2026-12-28T16:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/245279/devilscrest-9a.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyOTk",
+      "title": "Gridman Universe Announces 'Next Gridman Project' Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/gridman-universe-announces-next-gridman-project-anime/.245299",
+      "description": "Okamoto directs new anime project at TRiF Studio",
+      "pubDate": "2026-12-28T16:05:58.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJK/youtube/_S5xozPB4t8.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
+      "link": "https://myanimelist.net/news/75105820?_location=rss",
+      "description": "The official X (formerly Twitter) account for the television anime adaptation of Toshiaki Iwashiro's Psyren manga revealed additional cast on Monday. It also announced that the three episodes of Kagetora Dakkan-hen (Kagetora Rescue Arc) are scheduled to premiere on March 28, 2027. Cast Grana: Katsuyuki Konishi (Grand Blue) Junas: Kouki Uchiyama (Sakamoto Days) Shaina: Kengo Kawanishi (Tsue to Tsurugi no Wistoria) Caplico: Yuu Sasahara (Dungeon Meshi) Katsumi Ono (Gaikotsu Kishi-sama, Tadai...",
+      "pubDate": "2026-12-28T16:03:42.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798473615-0f449dd2245dc1871af78a0636c2da91.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTIwNQ",
+      "title": "Trigun Creator & Anime Staff Applaud Avengers: Doomsday Stars for Being Trigun Fans",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-28/trigun-creator-and-anime-staff-applaud-avengers-doomsday-stars-for-being-trigun-fans/.245205",
+      "description": "Cyclops' James Marsden listed his favorite anime: Trigun Stampede, Jujutsu Kaisen, Attack on Titan",
+      "pubDate": "2026-12-28T16:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCF/herald/204254/untitled2asfds.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Pop Band fhána Announces Hiatus Following April 2027 Concert",
+      "link": "https://myanimelist.net/news/75105760?_location=rss",
+      "description": "Pop band fh&aacute;na has announced that they will suspend their activities following a final live concert on April 7, 2027, at EX Theater Roppongi in Tokyo. The announcement was made on Monday through their official website. In their statement, fh&aacute;na said that after carefully discussing their future, they had concluded it would be difficult to continue as a group. They apologized to fans for the sudden announcement and thanked everyone who had supported them throughout their career. Pre...",
+      "pubDate": "2026-12-28T15:46:31.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798472640-4c61abdcf0c7487a7e3bc2a606be3a79.jpeg"
+    },
+    {
+      "id": "ann-Mi8uMjQ1Mjc4",
+      "title": "Firefly Wedding ‒ Episodes 11-12",
+      "link": "https://www.animenewsnetwork.com/review/firefly-wedding/episodes-11-12/.245278",
+      "description": "A crack in the boundary, slight contact despite separation, just a touch of the taboo.",
+      "pubDate": "2026-12-28T15:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/episode-review.5/245278/firefly-wedding-11-12.png.jpg"
+    },
+    {
+      "id": "cr-LXZvbC04Nw",
+      "title": "Crunchyroll News Puzzles Vol. 87: Letter Writing and Input Text",
+      "link": "https://crunchyroll.com/news/quizzes/2026/12/28/anime-crosswords-puzzles-vol-87",
+      "description": "Test your anime knowledge with our latest puzzle collection!",
+      "pubDate": "2026-12-28T15:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Quizzes",
+      "image": "https://a.storyblok.com/f/178900/1600x900/90b789da29/crunchyroll-news-puzzles-header.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "New 'Gridman' Anime Project Announced",
+      "link": "https://myanimelist.net/news/75105563?_location=rss",
+      "description": "The Ultraman&times;Gridman Special Night: Yume no Hero Show special event at Tokyo Dome City announced a new Gridman anime project, titled Next Gridman Project on Sunday, revealing the main staff, a concept visual (pictured), and an announcement promo. Staff Director: Okamoto (Mecha-ude) Series Composition, Script: Toshizou Nemoto (Macross &Delta;) Special Effects Supervisor: Takanori Tsujimoto (Monster Strike The Animation) Music: Kow Otani (Kenja no Mago) Studio: TriF Studio Based on the Denk...",
+      "pubDate": "2026-12-28T14:31:11.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798468217-f71ffc5533970fba1b05d3a18c068337.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTI1MQ",
+      "title": "#I'm Looking For a Zombie ‒ Episode 12",
+      "link": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-12/.245251",
+      "description": "Maybe the real story starts after all of this, but who knows if I'll turn into a decrepit zombie before I get a chance to see what that looks like.",
+      "pubDate": "2026-12-28T14:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJH/cms/episode-review.5/245251/vlcsnap-2026-12-27-00h51m54s641.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NDEyNw",
+      "title": "The Best Anime of 2026",
+      "link": "https://www.animenewsnetwork.com/feature/2026-12-28/the-best-anime-of-2026/.244127",
+      "description": "Without a doubt, 2026 was the Year of the Witch.",
+      "pubDate": "2026-12-28T14:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g36/cms/feature/244127/bestof2026.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUwNTc",
+      "title": "This Week in Mobile Games - We Have Animal Crossing At Phone",
+      "link": "https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-12-28/.245057",
+      "description": "What better way to wrap up the year than with a look at the cozy gacha game Petit Planet?",
+      "pubDate": "2026-12-28T14:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/cms/this-week-in-mobile-games/245057/1796360868046.png.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyNDc",
+      "title": "Suikoden: The Anime ‒ Episode 12",
+      "link": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-12/.245247",
+      "description": "The fact that the team chose to animate scenes of the party from a top-down view with a treasure chest in the dungeon with the peculiarities of that semi-flat viewpoint classic RPGs are known for is a cute nod to that effect.",
+      "pubDate": "2026-12-28T13:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHO/cms/episode-review.5/245247/suikoden12.png.jpg"
+    },
+    {
+      "id": "cr-bm5vdW5jZWQ",
+      "title": "NEXT GRIDMAN PROJECT Anime Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/28/next-gridman-project-anime-announced",
+      "description": "Main staff, concept art and announcement video revealed",
+      "pubDate": "2026-12-28T13:14:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/623cdec284/next_gridman_project_anime_concept_art.jpg"
+    },
+    {
+      "id": "ann-Ny8uMjQ1MjQ0",
+      "title": "The Ramparts of Ice Season 2 ‒ Episode 27",
+      "link": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-27/.245244",
+      "description": "Now that I can look back on the show as a whole, this finale acts as a perfect representation of my problems with this season.",
+      "pubDate": "2026-12-28T12:33:40.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHM/cms/episode-review.5/245244/vlcsnap-2026-12-26-00h52m10s645.png.jpg"
+    },
     {
       "id": "cr-bi1zdGFmZg",
       "title": "RuriDragon Anime Gets 1st Teaser Trailer, Fall 2027 Premiere",
@@ -30,7 +250,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T07:23:53.000Z",
       "source": "Anime News Network",
       "category": "People",
-      "image": null
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH1/cms/interest.3/245291/aoki-ruruki-june-2025b.jpeg"
     },
     {
       "id": "ann-di8uMjQ1Mjcy",
@@ -60,7 +280,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T01:29:57.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": null
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g30/cms/news.3/157904/under-ninja.jpg"
     },
     {
       "id": "cr-c2ljLXZpZGVv",
@@ -250,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-26T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Novels",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD3/cms/review.2/244799/nia-liston-the-merciless-maiden-volume-11-cover-art.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -280,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-26T15:14:27.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBB/cms/news.10/245241/bclover-final-teaser.jpg"
+      "image": null
     },
     {
       "id": "cr-YW5ub3VuY2Vk",
@@ -320,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-26T14:13:19.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/245238/00000121.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTIzNw",
@@ -330,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-26T14:04:52.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPD/youtube/eWtO67-0leE.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -381,226 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/1920x1080/43043b9a8c/gundam-rg-hero.png"
-    },
-    {
-      "id": "ann-Ly4yNDUyMTM",
-      "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
-      "description": "Yūichi Nakamura, Ayane Sakura, Yui Ishikawa join cast; January's Gundam-Con to stream 3 events in English",
-      "pubDate": "2026-12-26T13:35:59.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/youtube/kG4Yq2kWhpY.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
-      "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "description": "The Gunchan Year-End Special 2026 livestream event revealed additional cast and second promotional video for the Kidou Senshi Gundam RG: XARX-ZERO (Mobile Suit Gundam RG: XARX-ZERO) television anime on Saturday. The anime is scheduled to premiere on Fuji TV network in April 2027. Cast Axel Chakil: Yuuichi Nakamura (Koukaku Kidoutai (TV)) Lily Frendly: Ayane Sakura (Gnosia) Thea Relativ: Yui Ishikawa (Kidou Senshi Gundam: GQuuuuuuX) Kenji Kamiyama (Koukaku Kidoutai: Stand Alone Complex) is direct...",
-      "pubDate": "2026-12-26T12:50:18.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798289286-9720fe9978d04ed8c1afc2dc520c076b.jpeg"
-    },
-    {
-      "id": "cr-dXN0cmF0aW9u",
-      "title": "The Vermilion Mask Anime Shares First Cour Finale Illustration",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/the-vermilion-mask-anime-first-cour-finale-illustration",
-      "description": "Second cour of adaptation based on seinen manga will broadcast in April 2027",
-      "pubDate": "2026-12-26T12:46:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/7a1eb1310d/vermillion-mask-ep12.jpeg"
-    },
-    {
-      "id": "cr-dHJhaWxlcg",
-      "title": "MURCIÉLAGO Anime Introduces Hinako Tozakura in New Character Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/murcielago-anime-hinako-tozakura-character-trailer",
-      "description": "Adaptation based on Yoshimurakana's manga broadcasts beginning January 9",
-      "pubDate": "2026-12-26T12:41:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1280x720/fddcf56228/murcielago_header5.jpg"
-    },
-    {
-      "id": "cr-cmEtc3BpY2E",
-      "title": "Spira Spica Shares My Dress-Up Darling Season 2 Anime Opening Song Collab Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/my-dress-up-darling-season-2-anime-opening-song-collab-music-video-spira-spica",
-      "description": "The rom-com series is available on Crunchyroll",
-      "pubDate": "2026-12-26T02:04:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/0fb7756df1/spira-spica-my-dress-up-darling-collab-mv.jpg"
-    },
-    {
-      "id": "cr-LWFyZW5hLWE1",
-      "title": "Voice Actor Hina Aoki Drops New Music Video \"Arena A5\"",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/voice-actor-hina-aoki-new-music-video-arena-a5",
-      "description": "Aoki's 3rd single \"STILL HUNGRY!!\" debuted at No. 4 on the daily chart",
-      "pubDate": "2026-12-26T01:16:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/1e9824f1a4/hina-aoki-arena-a5-mv.jpg"
-    },
-    {
-      "id": "cr-cmluY2Vzcw",
-      "title": "Are You a Jirai Girl, Chihara-san? Anime Music Project Releases 6th Music Video \"Sayonara Princess\"",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/are-you-a-jirai-girl-chihara-san-anime-music-project-6th-music-video-sayonara-princess",
-      "description": "Crunchyroll will simulcast the rom-com series",
-      "pubDate": "2026-12-26T00:34:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/822d83cbd8/mai-chihara-sayonara-princess-mv.jpg"
-    },
-    {
-      "id": "cr-LWZvci0yMDI3",
-      "title": "Ghost Meets Gal! Season 2 Anime Announced for 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/ghost-meets-gal-season-2-anime-announced-for-2027",
-      "description": "The series adapts a Cardfight!! Vanguard spin-off manga",
-      "pubDate": "2026-12-26T00:30:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/45dc9b216c/ghost-meets-gal-season-2.jpg"
-    },
-    {
-      "id": "ann-cy8uMjQ0NjM2",
-      "title": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
-      "description": "Volume 1 ships in November 2027",
-      "pubDate": "2026-12-25T21:55:34.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/cms/news.10/244636/big-rabbit-m1-coverfront-jpn.jpg"
-    },
-    {
-      "id": "cr-bGUtdmlkZW8",
-      "title": "A Certain Scientific Railgun Gun Season 4 Anime Reveals Official Title in Special Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/a-certain-scientific-railgun-gun-f-season-4-anime-special-title-video",
-      "description": "The manga series also reached 40 million copies in circulation",
-      "pubDate": "2026-12-25T17:32:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x539/1b97963ef1/a_certain_scientific_railgun_f_title_logo.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQyMTg",
-      "title": "Shiranui Anime Movie Review",
-      "link": "https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218",
-      "description": "Shiranui absolutely doesn’t shrink from the ugly, painful emotions around abusive families, and this makes it a particularly difficult watch at times.",
-      "pubDate": "2026-12-25T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNO/cms/review.2/244218/shiranui-promo.jpg"
-    },
-    {
-      "id": "ann-ZS8uMjQ1MjMw",
-      "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
-      "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "description": "The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...",
-      "pubDate": "2026-12-25T16:22:03.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Zy8uMjQ1MjI5",
-      "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "description": "Anime premieres on January 7",
-      "pubDate": "2026-12-25T16:03:48.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-LWZvci0yMDI3",
-      "title": "Firefly Wedding Season 2 Anime Announced for 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
-      "description": "First season based on Oreco Tachibana's manga concludes today with Episode 12",
-      "pubDate": "2026-12-25T15:53:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/ed1d04b784/firefly_wedding_episode12_header.jpg"
-    },
-    {
-      "id": "cr-Yy12aWRlbw",
-      "title": "The Vermilion Mask Anime Shares Collaboration Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video",
-      "description": "Second cour of seinen manga adaptation broadcasts in April 2027",
-      "pubDate": "2026-12-25T15:40:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/8fd0f3f16d/the-_vermillion_mask_firestarter_collab_music_video_header.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
-      "link": "https://myanimelist.net/news/75094328?_location=rss",
-      "description": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main cast, staff, a teaser visual (pictured), and an announcement promotional video. The second season is scheduled to premiere on Fuji TV network in 2027. Voice actors Lynn (Bukiyou na Senpai.) and Kouki Uchiyama (Horimiya) are starring as Satoko Kirigaya and Shinpei Gotou, respectively. Staff Director: T...",
-      "pubDate": "2026-12-25T15:30:34.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798212462-f2469a90028635e33f48aaaf7a542187.jpeg"
-    },
-    {
-      "id": "cr-ci12aXN1YWw",
-      "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
-      "description": "Adaptation based on manga by Niichi will broadcast in Japan in 2027",
-      "pubDate": "2026-12-25T15:06:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/7916eec534/sometimes_even_reality_is_a_lie_header2.jpg"
-    },
-    {
-      "id": "ann-Ny8uMjQ1MjA0",
-      "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "description": "Takahiro Kamei returns to direct 2nd season",
-      "pubDate": "2026-12-25T15:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDEyNg",
-      "title": "The Most Anticipated Anime of Winter 2027",
-      "link": "https://www.animenewsnetwork.com/seasonal/2027/winter/.244126",
-      "description": "Director Sōta Ueno (SHIBOYUGI) is tackling the classic shojo series Dengeki Daisy, and programming block Noitamina is adding the gorgeously animated Bless to its line-up. Read on below to find out which series to keep an eye out for come January.",
-      "pubDate": "2026-12-25T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-cy1yb3VuZHVw",
-      "title": "ROUNDUP: Anime Celebrate 2026 Holiday Season with Festive Visuals and Illustrations",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/2026-anime-holiday-christmas-visuals-illustrations-roundup",
-      "description": "All the way from Alya Sometimes Hides Her Feelings in Russian to Witch on the Holy Night!",
-      "pubDate": "2026-12-25T13:56:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1064x599/dddad9ceba/even-the-student-council-has-its-holes-holiday-art-2026.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
-      "link": "https://myanimelist.net/news/75093902?_location=rss",
-      "description": "Yuushi Ukai's Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...",
-      "pubDate": "2026-12-25T12:12:17.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg"
-    },
-    {
-      "id": "cr-LXZpc3VhbA",
-      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too 2nd Season Anime Releases New Key Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/25/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season-anime-key-visual",
-      "description": "The new season will stream on Crunchyroll as it airs",
-      "pubDate": "2026-12-25T11:25:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/018401e2d1/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season.jpg"
     }
   ]
 };
