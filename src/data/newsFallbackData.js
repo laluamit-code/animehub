@@ -1,7 +1,137 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-28T18:44:31.430Z",
+  "lastUpdated": "2026-12-29T01:36:28.008Z",
   "items": [
+    {
+      "id": "cr-eC1vZmZpY2U",
+      "title": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Stays at No. 3 in 3rd Weekend",
+      "link": "https://crunchyroll.com/news/latest/2026/12/29/the-apothecary-diaries-the-late-ladys-treasure-number-3-3rd-weekend-japan-box-office",
+      "description": "Rascal Does Not Dream of a Dear Friend reaches 600 million yen",
+      "pubDate": "2026-12-29T01:01:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/ca2f34ed47/the-apothecary-diaries-movie.png"
+    },
+    {
+      "id": "ann-LjI0NTI2MQ",
+      "title": "6 MechaComic Original Manga Gets Live-Action Shorts on TikTok",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261",
+      "description": "\"Kejime Tsukesasete Moraimasu. Moto Yan Bengoshi Tōya Itsuki\", \"Ore de Amaeru Renshū shite Miru?\" started streaming on Friday",
+      "pubDate": "2026-12-29T01:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245261/mecha1lq.webp"
+    },
+    {
+      "id": "ann-Ni8uMjQ1Mjkw",
+      "title": "Hollywood Actor Lance Henriksen Dies at 86",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
+      "description": "Aliens, The Terminator films actor, Immortal Grand Prix voice actor died on December 17",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMQ/cms/news.10/245290/lance.jpg"
+    },
+    {
+      "id": "ann-eS8uMjQ1MTk4",
+      "title": "Nintendo Files Patent Application for AI-powered Game Data Compression Technology",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198",
+      "description": "Patent uses bespoke neural networks to efficiently compress groups of files",
+      "pubDate": "2026-12-28T23:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gII/herald/204280/nintendo.jpg"
+    },
+    {
+      "id": "ann-LjI0NTIyMw",
+      "title": "Tokyopop Licenses 3 BL Manga, 4 Tokyopop Kids Titles, Kilala Princess Deluxe Omnibus",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223",
+      "description": "Strobe in the Dark: Spotlight, Set My Heart on Fire, Let's Fall in Love in Every Lifetime",
+      "pubDate": "2026-12-28T22:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLD/cms/news.10/245223/set-my-heart-on-fire.jpg"
+    },
+    {
+      "id": "ann-NC8uMjQ1MTI5",
+      "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
+      "description": "Godzilla Minus Zero drops to #6, The Witch on the Holy Night anime film to #9",
+      "pubDate": "2026-12-28T22:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg"
+    },
+    {
+      "id": "ann-dC8uMjQ1MzEx",
+      "title": "The Winter 2027 Anime Trailer Watch Party Premieres Tonight!",
+      "link": "https://www.animenewsnetwork.com/watch/2026-12-28/the-winter-2027-anime-trailer-party-premieres-tonight/.245311",
+      "description": "Watch all the upcoming season's anime trailers with us at 5pm Pacific/8pm Eastern.",
+      "pubDate": "2026-12-28T21:45:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFE/herald/204288/maxresdefault.jpg"
+    },
+    {
+      "id": "ann-LjI0NTE4Mw",
+      "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
+      "description": "Frieren: Beyond Journey's End—Prelude: The Manga debuted on December 2",
+      "pubDate": "2026-12-28T21:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJP/cms/news.10/245183/halc0okxwaaur0o.jpg"
+    },
+    {
+      "id": "ann-LS8uMjQ1MzA0",
+      "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
+      "description": "1st 2 episodes stream on Tuesday ahead of series' debut on January 5",
+      "pubDate": "2026-12-28T21:04:05.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg"
+    },
+    {
+      "id": "ann-LS8uMjQ1MjEx",
+      "title": "Live-Action This World is Worth Fighting For Series' Trailer Reveals Theme Song by Asian Kung-fu Generation, January 7 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211",
+      "description": "Asian Kung-fu Generation perform theme song \"Watashi o Mamoranaide/Don't Fix Me\"",
+      "pubDate": "2026-12-28T20:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/243996/this-world-is-worth-fighting-for.jpg"
+    },
+    {
+      "id": "cr-LTI4LTIwMjc",
+      "title": "PSYREN Anime Announces 3 Episode Broadcast on March 28, 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/28/psyren-anime-kagetora-rescue-arc-3-episode-airing-march-28-2027",
+      "description": "The series will air three episodes back-to-back with the “Kagetora Rescue Arc”",
+      "pubDate": "2026-12-28T19:19:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/4cb0eff37a/psyren_episode10_header.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzMDY",
+      "title": "HIDIVE to Stream Tsugumi Project Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
+      "description": "Anime debuts on January 7",
+      "pubDate": "2026-12-28T19:15:01.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/243744/tsugumiproject-kv2.jpg"
+    },
+    {
+      "id": "ann-LjI0NTI5NQ",
+      "title": "OceanVeil Streams Flip Flappers Anime From January 1",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
+      "description": "Series originally aired in Japan in 2016",
+      "pubDate": "2026-12-28T19:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g74/cms/news.10/245295/flip.jpg"
+    },
     {
       "id": "ann-LjI0NTI3Nw",
       "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
@@ -300,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T00:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/review.2/245276/spirit-circle-promo.png.jpg"
+      "image": null
     },
     {
       "id": "cr-eS1hdC04MA",
@@ -320,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-27T17:15:25.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.9/239985/class.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyNjc",
@@ -330,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-27T17:04:18.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/lVKP0JqRi9E.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDM3MA",
@@ -340,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-27T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE3/cms/review.2/244370/remarried-empress-tv.jpg"
+      "image": null
     },
     {
       "id": "ann-by8uMjQ1MjYz",
@@ -350,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-27T16:53:59.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI0/youtube/RXbEqZ3CzIQ.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -430,7 +560,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-27T09:01:37.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/news.10/245250/mill.jpeg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI2MA",
@@ -440,7 +570,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-27T08:50:02.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAC/youtube/Q3SMtJcp0RA.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -471,136 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Novels",
       "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Horror Manga Creator Hideshi Hino Dies at 80",
-      "link": "https://myanimelist.net/news/75097842?_location=rss",
-      "description": "Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21. He was 80. Hino's daughter, Naoko Hoshino, announced his death on a statement, writing, \"He has departed to be with his beloved wife.\" She explained that the family held a private funeral in accordance with his wishes, which delayed the announcement. She also declined condolence gifts and visits, while expressing her gratitude to everyone who had shown her father kindness and support du...",
-      "pubDate": "2026-12-26T16:52:00.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798304562-9475ae29e763695c8e43f84fb3862267.jpeg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Black Clover' Final Season in Production",
-      "link": "https://myanimelist.net/news/75097560?_location=rss",
-      "description": "The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production. The official website also revealed additional cast and a teaser visual (pictured). Cast Lucius Zogratis: Toshiyuki Morikawa (Black Torch) Lilith, Nahamah: Satsuki Kokubu (Chainsaw Man) Megicula: Nozomi (Mizu Zokusei no Mahoutsukai) Lucifero: Takehito Koyasu (Yomi no Tsugai) Adrammelech: Souichirou Hoshi (Fate/strange Fake) Allen Fiarain: Gakuto Kajiwara (Kill Ao) Pro...",
-      "pubDate": "2026-12-26T15:41:27.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798299623-01c2e1c350cf95e256b541faf032c124.jpeg"
-    },
-    {
-      "id": "ann-bi8uMjQ1MjQx",
-      "title": "Black Clover Anime Gets 'Final Season'",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
-      "description": "Announced after season 2's finale",
-      "pubDate": "2026-12-26T15:14:27.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-YW5ub3VuY2Vk",
-      "title": "Black Clover Final Season Anime Production Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/black-clover-final-season-production-announced",
-      "description": "The announcement followed the broadcast of Black Clover Season 2 Episode 13",
-      "pubDate": "2026-12-26T15:02:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1000x563/94a1846dab/black-clover-season-2.jpeg"
-    },
-    {
-      "id": "cr-LWZpbmFsZXM",
-      "title": "You and I Are Polar Opposites and The Ramparts of Ice Anime Collab Visual Celebrates Series Finales",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-release-collab-visual-celebrating-series-finales",
-      "description": "Crunchyroll streams You and I Are Polar Opposites",
-      "pubDate": "2026-12-26T14:54:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1280x905/2a76a6cc71/you-and-i-are-polar-opposites-collab.png"
-    },
-    {
-      "id": "cr-YW5kLW1vcmU",
-      "title": "Cosmic Princess Kaguya! Anime Film Announces Spinoff Anime Adaptation, Live Concert and More",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/cosmic-princess-kaguya-spinoff-anime-adaptation-live-concert-and-more",
-      "description": "Five major announcements landed at today's live online event",
-      "pubDate": "2026-12-26T14:46:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/c88f80074c/chou-kaguya-meshi-anime.png"
-    },
-    {
-      "id": "ann-bi8uMjQ1MjM4",
-      "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "description": "Event also announced for July 11",
-      "pubDate": "2026-12-26T14:13:19.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTIzNw",
-      "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "description": "Staff reunites for gourmet comedy set 10 years after film",
-      "pubDate": "2026-12-26T14:04:52.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-      "link": "https://myanimelist.net/news/75097229?_location=rss",
-      "description": "The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production. Produced by Felix Film, the first anime season began airing on October 3. Crunchyroll streamed the anime with subtitles in multiple languages. Touya began penning the adventure fantasy series on the Shousetsuka ni Narou website in January 2019. Earth Star Entertainment began publishing the novel in June...",
-      "pubDate": "2026-12-26T14:01:32.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798293665-10a0fd1ea1f92a9b596cd88a1edf0b68.jpeg"
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "A Tale of the Secret Saint Season 2 Anime Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/a-tale-of-the-secret-saint-season-2-anime-announced",
-      "description": "Crunchyroll streams first season of adaptation based on fantasy light novel series",
-      "pubDate": "2026-12-26T13:56:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/5100a76fb8/a_tale_of_the_secret_saint_header2.jpg"
-    },
-    {
-      "id": "cr-bi12aXN1YWw",
-      "title": "From Far Away and Red River Anime Collab for New Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/from-far-away-and-red-river-anime-collaboration-visual",
-      "description": "Crunchyroll streams both classic shoujo adaptations",
-      "pubDate": "2026-12-26T13:51:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/1415f14e63/from-far-away-ending-hero.png"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
-      "link": "https://myanimelist.net/news/75097208?_location=rss",
-      "description": "The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an anime adaptation of Teruya's Chou Kaguya Meshi! spin-off manga on Saturday, revealing a commemorative illustration (pictured right) by creator and promotional video. Introduction Set a decade after the events of the movie, the story revolves around Kaguya and her friends enjoying their everyday lives through delicious food. The staff behind Chou Kaguya-hime! (Cosmic Princess Kaguya!) movie will reunite for the...",
-      "pubDate": "2026-12-26T13:43:03.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798292548-bc0536d6e9b990b534c8d2ead33640ea.jpeg"
-    },
-    {
-      "id": "cr-dC1kZXRhaWxz",
-      "title": "Mobile Suit Gundam RG XARX-ZERO Anime Shares New Trailer, Cast and Mobile Suit Details",
-      "link": "https://crunchyroll.com/news/latest/2026/12/26/mobile-suit-gundam-rg-xarx-zero-anime-trailer-cast-mobile-suit-details",
-      "description": "The series directed by Kenji Kamiyama premieres in April 2027",
-      "pubDate": "2026-12-26T13:43:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/43043b9a8c/gundam-rg-hero.png"
     }
   ]
 };
