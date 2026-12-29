@@ -1,7 +1,77 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-29T12:50:39.716Z",
+  "lastUpdated": "2026-12-29T18:45:36.956Z",
   "items": [
+    {
+      "id": "ann-LjI0NTMxNA",
+      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+      "description": "Legal rom-com manga debuts on January 28",
+      "pubDate": "2026-12-29T18:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/245314/hamswlibmaa7tof.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027",
+      "link": "https://myanimelist.net/news/75109594?_location=rss",
+      "description": "Manga creator Yuu Muraoka announced on his official X account on Monday that he will launch a new manga titled Hoshikuzu Cross (Stardust Cross) on MangaONE platform on January 10, 2027. The series will follow a biweekly Sunday release schedule. Muraoka is best known for the sports manga Mou Ippon! (\"Ippon\" Again!), which began serialization in Weekly Shounen Champion magazine in October 2018. The manga transferred to the Manga Cross web service in April 2023 and concluded on the renewe...",
+      "pubDate": "2026-12-29T17:17:04.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798564587-68736e8849a51819fe19a8764a0dde41.jpeg"
+    },
+    {
+      "id": "cr-bmV3cy0yMDI2",
+      "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
+      "link": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
+      "description": "Our yearly favorite anime roundup is here!",
+      "pubDate": "2026-12-29T17:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Features",
+      "image": "https://a.storyblok.com/f/178900/960x540/64a79572d2/witch-hat-atelier-episode-8.jpg"
+    },
+    {
+      "id": "ann-LjI0NDM4Mg",
+      "title": "Witch and Mercenary Volumes 5-6 Light Novel Review",
+      "link": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
+      "description": "Our Witch and Mercenary are settling in just fine on the Unknown Continent, but they’re about to face their greatest battle yet: getting separated. And is the writing on the wall for their developing partnership?",
+      "pubDate": "2026-12-29T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Novels",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g40/cms/review.2/244382/witchandmercenaryvol5.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzMjA",
+      "title": "Gintama: Smartphone Battle Chronicle Game Ends Service on February 24",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gintama-smartphone-battle-chronicle-game-ends-service-on-february-24/.245320",
+      "description": "Game launched on February 4 earlier this year",
+      "pubDate": "2026-12-29T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gT3/cms/news.10/245320/gintamagame.png.jpg"
+    },
+    {
+      "id": "ann-OC8uMjQ1MzE4",
+      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
+      "description": "Trailer previews game's theme song by Machico",
+      "pubDate": "2026-12-29T16:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNM/youtube/gJJAgj2K2r8.jpg"
+    },
+    {
+      "id": "cr-bWUtc29uZ3M",
+      "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
+      "link": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
+      "description": "Second cour begins on January 5",
+      "pubDate": "2026-12-29T13:47:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/5363f6be19/nia-liston-the-merciless-maiden-cour-2-hero-2.png"
+    },
     {
       "id": "ann-YS8uMjQ1MzI4",
       "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
@@ -320,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T17:13:56.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g0F/cms/news.10/245302/psyren-new-cast.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQyODc",
@@ -330,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF9/cms/review.2/244287/poupelle-of-chimney-town-promo.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI3OQ",
@@ -340,7 +410,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T16:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/245279/devilscrest-9a.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyOTk",
@@ -350,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T16:05:58.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJK/youtube/_S5xozPB4t8.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -530,76 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T01:29:57.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-c2ljLXZpZGVv",
-      "title": "New Voice Actor Unit UNiTiUM Releases Debut Song \"IOLITE\" Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/unitium-new-voice-actor-unit-debut-song-iolite-music-video",
-      "description": "The duo revealed their identities at the event on December 27",
-      "pubDate": "2026-12-28T00:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/5cb63d6b7c/unitium-header.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUyNzY",
-      "title": "Spirit Circle Episodes 1-7 Anime Review",
-      "link": "https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
-      "description": "It’s heartening that director Tatsuo Sato’s final anime series should be such a high point for his career to end on.",
-      "pubDate": "2026-12-28T00:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-eS1hdC04MA",
-      "title": "Hideshi Hino, Legendary Horror Manga Author, Passes Away at 80",
-      "link": "https://crunchyroll.com/news/latest/2026/12/27/hideshi-hino-horror-manga-author-passes-away-at-80",
-      "description": "Hino’s career in manga started back in 1967",
-      "pubDate": "2026-12-27T23:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/9550d8bfef/hideshi-hino.jpg"
-    },
-    {
-      "id": "ann-bS8uMjQ1MjYy",
-      "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "description": "Series ended with 12th episode on Saturday",
-      "pubDate": "2026-12-27T17:15:25.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUyNjc",
-      "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
-      "description": "Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast",
-      "pubDate": "2026-12-27T17:04:18.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDM3MA",
-      "title": "The Remarried Empress Live-Action Series Season 1 Review",
-      "link": "https://www.animenewsnetwork.com/review/the-remarried-empress/live-action-series-season-1/.244370",
-      "description": "Whether you see The Remarried Empress as the flip side of fairy tales or as the embodiment of Ava Max’s song \"Kings and Queens,\" this is a stellar adaptation.",
-      "pubDate": "2026-12-27T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": null
-    },
-    {
-      "id": "ann-by8uMjQ1MjYz",
-      "title": "Charisma TV Anime Streams Main Promotional Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "description": "Series debuts on January 7",
-      "pubDate": "2026-12-27T16:53:59.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
       "image": null
     }
   ]
