@@ -101,7 +101,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg"
         }
       },
-      "score": "84%",
+      "score": "83%",
       "episodes": 24,
       "rank": 3,
       "season": "TV",
@@ -277,7 +277,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg"
         }
       },
-      "score": "87%",
+      "score": "86%",
       "episodes": null,
       "rank": 7,
       "season": "TV",
@@ -844,7 +844,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg"
         }
       },
-      "score": "90%",
+      "score": "89%",
       "episodes": 10,
       "rank": 20,
       "season": "TV",
@@ -1022,7 +1022,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg"
         }
       },
-      "score": "87%",
+      "score": "86%",
       "episodes": null,
       "rank": 4,
       "season": "TV",
@@ -1284,7 +1284,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1735-kGfVm0YqCPcu.png"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 500,
       "rank": 10,
       "season": "TV",
@@ -1550,7 +1550,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b19815-sEOQ9yQaPKlk.jpg"
         }
       },
-      "score": "77%",
+      "score": "76%",
       "episodes": 12,
       "rank": 16,
       "season": "TV",
@@ -1706,7 +1706,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20789-Ma5ouSYPkru9.jpg"
         }
       },
-      "score": "73%",
+      "score": "72%",
       "episodes": 24,
       "rank": 20,
       "season": "TV",
@@ -1829,7 +1829,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg"
         }
       },
-      "score": "87%",
+      "score": "86%",
       "episodes": null,
       "rank": 3,
       "season": "TV",
@@ -2040,7 +2040,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1735-kGfVm0YqCPcu.png"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 500,
       "rank": 8,
       "season": "TV",
@@ -2255,7 +2255,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140960-Kb6R5nYQfjmP.jpg"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 12,
       "rank": 13,
       "season": "TV",
@@ -2478,7 +2478,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b19815-sEOQ9yQaPKlk.jpg"
         }
       },
-      "score": "77%",
+      "score": "76%",
       "episodes": 12,
       "rank": 18,
       "season": "TV",
@@ -2679,7 +2679,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg"
         }
       },
-      "score": "84%",
+      "score": "83%",
       "episodes": 24,
       "rank": 3,
       "season": "TV",
@@ -2722,7 +2722,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg"
         }
       },
-      "score": "87%",
+      "score": "86%",
       "episodes": null,
       "rank": 4,
       "season": "TV",
@@ -2980,7 +2980,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21519-SUo3ZQuCbYhJ.png"
         }
       },
-      "score": "86%",
+      "score": "85%",
       "episodes": 1,
       "rank": 10,
       "season": "MOVIE",
@@ -3367,7 +3367,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg"
         }
       },
-      "score": "90%",
+      "score": "89%",
       "episodes": 10,
       "rank": 19,
       "season": "TV",
@@ -3410,7 +3410,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1735-kGfVm0YqCPcu.png"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 500,
       "rank": 20,
       "season": "TV",
@@ -3584,7 +3584,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg"
         }
       },
-      "score": "87%",
+      "score": "86%",
       "episodes": null,
       "rank": 4,
       "season": "TV",
@@ -3975,7 +3975,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg"
         }
       },
-      "score": "90%",
+      "score": "89%",
       "episodes": 10,
       "rank": 13,
       "season": "TV",
@@ -4018,7 +4018,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1735-kGfVm0YqCPcu.png"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 500,
       "rank": 14,
       "season": "TV",
@@ -4186,7 +4186,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b19815-sEOQ9yQaPKlk.jpg"
         }
       },
-      "score": "77%",
+      "score": "76%",
       "episodes": 12,
       "rank": 18,
       "season": "TV",
@@ -4221,7 +4221,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20789-Ma5ouSYPkru9.jpg"
         }
       },
-      "score": "73%",
+      "score": "72%",
       "episodes": 24,
       "rank": 19,
       "season": "TV",
@@ -4762,7 +4762,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx108725-ZKivuyr4Jtc9.jpg"
         }
       },
-      "score": "52%",
+      "score": "51%",
       "episodes": 11,
       "rank": 12,
       "season": "TV",
@@ -4805,7 +4805,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx100240-vJNaKd5HwPJ2.jpg"
         }
       },
-      "score": "62%",
+      "score": "61%",
       "episodes": 12,
       "rank": 13,
       "season": "TV",
@@ -4852,7 +4852,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx8074-YB63Ik96fjPj.png"
         }
       },
-      "score": "67%",
+      "score": "66%",
       "episodes": 12,
       "rank": 14,
       "season": "TV",
@@ -5452,7 +5452,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg"
         }
       },
-      "score": "90%",
+      "score": "89%",
       "episodes": 10,
       "rank": 8,
       "season": "TV",
@@ -5581,7 +5581,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx112151-1qlQwPB1RrJe.png"
         }
       },
-      "score": "84%",
+      "score": "83%",
       "episodes": 1,
       "rank": 11,
       "season": "MOVIE",
@@ -6059,7 +6059,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21519-SUo3ZQuCbYhJ.png"
         }
       },
-      "score": "86%",
+      "score": "85%",
       "episodes": 1,
       "rank": 3,
       "season": "MOVIE",
@@ -6399,7 +6399,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx120120-cWDmnmeEntSe.jpg"
         }
       },
-      "score": "77%",
+      "score": "76%",
       "episodes": 24,
       "rank": 11,
       "season": "TV",
@@ -6481,7 +6481,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20997-axVYrsIfjtYJ.jpg"
         }
       },
-      "score": "76%",
+      "score": "75%",
       "episodes": 13,
       "rank": 13,
       "season": "TV",
@@ -6563,7 +6563,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20920-MTREwZOG4BAD.jpg"
         }
       },
-      "score": "73%",
+      "score": "72%",
       "episodes": 13,
       "rank": 15,
       "season": "TV",
@@ -6610,7 +6610,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171018-60q1B6GK2Ghb.jpg"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 12,
       "rank": 16,
       "season": "TV",
@@ -6653,7 +6653,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx15809-ECv3HyOYJKrk.jpg"
         }
       },
-      "score": "75%",
+      "score": "74%",
       "episodes": 13,
       "rank": 17,
       "season": "TV",
@@ -7319,7 +7319,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20997-axVYrsIfjtYJ.jpg"
         }
       },
-      "score": "76%",
+      "score": "75%",
       "episodes": 13,
       "rank": 13,
       "season": "TV",
@@ -7483,7 +7483,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171018-60q1B6GK2Ghb.jpg"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 12,
       "rank": 17,
       "season": "TV",
@@ -7774,7 +7774,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140960-Kb6R5nYQfjmP.jpg"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 12,
       "rank": 4,
       "season": "TV",
@@ -8110,7 +8110,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx15809-ECv3HyOYJKrk.jpg"
         }
       },
-      "score": "75%",
+      "score": "74%",
       "episodes": 13,
       "rank": 12,
       "season": "TV",
@@ -9304,7 +9304,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg"
         }
       },
-      "score": "84%",
+      "score": "83%",
       "episodes": 24,
       "rank": 2,
       "season": "TV",
@@ -9527,7 +9527,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21519-SUo3ZQuCbYhJ.png"
         }
       },
-      "score": "86%",
+      "score": "85%",
       "episodes": 1,
       "rank": 7,
       "season": "MOVIE",
@@ -9699,7 +9699,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1735-kGfVm0YqCPcu.png"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 500,
       "rank": 11,
       "season": "TV",
@@ -9828,7 +9828,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140960-Kb6R5nYQfjmP.jpg"
         }
       },
-      "score": "83%",
+      "score": "82%",
       "episodes": 12,
       "rank": 14,
       "season": "TV",
@@ -9949,7 +9949,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20789-Ma5ouSYPkru9.jpg"
         }
       },
-      "score": "73%",
+      "score": "72%",
       "episodes": 24,
       "rank": 17,
       "season": "TV",
@@ -9984,7 +9984,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx112151-1qlQwPB1RrJe.png"
         }
       },
-      "score": "84%",
+      "score": "83%",
       "episodes": 1,
       "rank": 18,
       "season": "MOVIE",
@@ -10066,7 +10066,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx142329-kET1PIXJv2eW.jpg"
         }
       },
-      "score": "86%",
+      "score": "85%",
       "episodes": 11,
       "rank": 20,
       "season": "TV",
@@ -10197,7 +10197,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b19815-sEOQ9yQaPKlk.jpg"
         }
       },
-      "score": "77%",
+      "score": "76%",
       "episodes": 12,
       "rank": 3,
       "season": "TV",
@@ -10556,7 +10556,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx15809-ECv3HyOYJKrk.jpg"
         }
       },
-      "score": "75%",
+      "score": "74%",
       "episodes": 13,
       "rank": 12,
       "season": "TV",
@@ -10638,7 +10638,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b6702-KI4qgSMyI8Pm.png"
         }
       },
-      "score": "72%",
+      "score": "71%",
       "episodes": 175,
       "rank": 14,
       "season": "TV",
@@ -10677,7 +10677,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21699-Fkbnkl9ZC6fW.png"
         }
       },
-      "score": "81%",
+      "score": "80%",
       "episodes": 10,
       "rank": 15,
       "season": "TV",
@@ -12388,7 +12388,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx108725-ZKivuyr4Jtc9.jpg"
         }
       },
-      "score": "52%",
+      "score": "51%",
       "episodes": 11,
       "rank": 16,
       "season": "TV",
@@ -12470,7 +12470,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100388-hjkg1AnlJR5z.jpg"
         }
       },
-      "score": "84%",
+      "score": "83%",
       "episodes": 24,
       "rank": 18,
       "season": "TV",
@@ -12544,7 +12544,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx124845-JXORhqCTGt04.jpg"
         }
       },
-      "score": "74%",
+      "score": "73%",
       "episodes": 12,
       "rank": 20,
       "season": "TV",
@@ -12967,7 +12967,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2759-S0ATamQtDwlW.jpg"
         }
       },
-      "score": "78%",
+      "score": "77%",
       "episodes": 1,
       "rank": 11,
       "season": "MOVIE",
@@ -13282,7 +13282,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx99088-LTJskMD1wbbQ.png"
         }
       },
-      "score": "84%",
+      "score": "83%",
       "episodes": 8,
       "rank": 20,
       "season": "ONA",
@@ -13700,7 +13700,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b15051-lwm0wVRWjKub.jpg"
         }
       },
-      "score": "72%",
+      "score": "71%",
       "episodes": 13,
       "rank": 11,
       "season": "TV",
@@ -14158,7 +14158,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg"
         }
       },
-      "score": "84%",
+      "score": "83%",
       "episodes": 24,
       "rank": 3,
       "season": "TV",
@@ -14338,7 +14338,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg"
         }
       },
-      "score": "87%",
+      "score": "86%",
       "episodes": null,
       "rank": 7,
       "season": "TV",
@@ -14893,7 +14893,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg"
         }
       },
-      "score": "90%",
+      "score": "89%",
       "episodes": 10,
       "rank": 20,
       "season": "TV",

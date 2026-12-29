@@ -1,7 +1,57 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-29T07:11:41.352Z",
+  "lastUpdated": "2026-12-29T12:50:39.716Z",
   "items": [
+    {
+      "id": "ann-YS8uMjQ1MzI4",
+      "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
+      "description": "Hoshikuzu Cross launches on January 10",
+      "pubDate": "2026-12-29T10:12:23.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g59/cms/news.10/245328/mangaone.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ1MzI5",
+      "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
+      "description": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
+      "pubDate": "2026-12-29T10:10:53.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/ndF0QGmMMnc.jpg"
+    },
+    {
+      "id": "ann-LjI0NTMyNw",
+      "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
+      "description": "Manga about legendary hitman forced to topple corrupt government",
+      "pubDate": "2026-12-29T10:01:46.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNP/cms/news.10/245327/topman02.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
+      "link": "https://myanimelist.net/news/75108513?_location=rss",
+      "description": "The official website for the television anime adaptation of Umikaze Minamino's Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei naru Musouroku (Nia Liston: The Merciless Maiden) light novel unveiled supporting cast, the theme songs, and third promotional video for the second cour on Tuesday. The second half will begin with episode 13 on January 5 at 9:25 p.m. on Tokyo MX, followed by BS Nippon TV and MBS. Cast Gasing Garde: Daisuke Hirakawa (Noblesse)...",
+      "pubDate": "2026-12-29T09:44:34.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798537430-dc90daf92b1f4016312c92508e6b5b88.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDUzMjY",
+      "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
+      "description": "Manga originally slated for late 2026",
+      "pubDate": "2026-12-29T09:38:53.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.9/241785/hrw1gq3buaa976m.jpg"
+    },
     {
       "id": "ann-LjI0NTMwMw",
       "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
@@ -320,7 +370,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T16:00:00.000Z",
       "source": "Anime News Network",
       "category": "People",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCF/herald/204254/untitled2asfds.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -340,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T15:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/episode-review.5/245278/firefly-wedding-11-12.png.jpg"
+      "image": null
     },
     {
       "id": "cr-LXZvbC04Nw",
@@ -370,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T14:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJH/cms/episode-review.5/245251/vlcsnap-2026-12-27-00h51m54s641.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDEyNw",
@@ -380,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T14:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g36/cms/feature/244127/bestof2026.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUwNTc",
@@ -551,56 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Light Novel 'Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken' Concludes with 8th Volume",
-      "link": "https://myanimelist.net/news/75102017?_location=rss",
-      "description": "The official X account for author Mayo Momoyo announced on Thursday that the Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken (Always a Catch!) light novel series will end with its eighth volume, scheduled to be released on January 7. Momoyo originally penned the fantasy romance series as a short story on the Shousetsuka ni Narou website in October 2020, before launching a sequel series in December 2020. Square Enix began publishing the light novel under their SQEX Novel impr...",
-      "pubDate": "2026-12-27T16:20:35.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798388376-800a389ecf22d23f346a2165ed218af1.jpeg"
-    },
-    {
-      "id": "cr-Zy12aWRlbw",
-      "title": "Spirit Circle Anime Shares New Cast Additions, Creditless Ending Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/27/spirit-circle-anime-new-cast-additions-creditless-ending-video",
-      "description": "The first seven episodes are now streaming on Crunchyroll",
-      "pubDate": "2026-12-27T14:47:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/d808dbe73e/spirit-circle-hero.png"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "Charisma Anime Shares Main Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/27/charisma-anime-main-trailer",
-      "description": "The media mix adaptation premieres on January 7",
-      "pubDate": "2026-12-27T14:16:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/00c408d4de/charisma-anime-main-trailer.png"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Hataraku Maou-sama!' Author Begins New Light Novel",
-      "link": "https://myanimelist.net/news/75101568?_location=rss",
-      "description": "Publishing company Kadokawa announced on November 5 that Satoshi Wagahara, author of the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel, will launch a new light novel titled Maigo-senpai to Isekai de Shitai Koto: Isekai Tansaku-bu Katsudou Kiroku, with illustration by Mashiro Kta. The first volume will publish under the Dengeki Bunko imprint on January 8, 2027. Wagahara originally began penning the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel as a novel submission u...",
-      "pubDate": "2026-12-27T13:56:29.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798379627-4b8df78a79171ea3e0ed91f321cf22ac.jpeg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Additional Cast for 'Spirit Circle' Announced",
-      "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "description": "The official website for the television anime adaptation of Satoshi Mizukami's Spirit Circle manga announced additional cast on Sunday. The anime premiered with its first seven episodes airing consecutively as a three-hour special on Tokyo MX on Sunday at 6 p.m., followed by broadcasts on BS12, Sun TV, and other stations. The 18-episode series will continue airing and streaming weekly from episode 8 onward, beginning January 8 at 11.30 p.m. Cast Azuma-sensei: Susumu Chiba (Chiyu Mahou no Ma...",
-      "pubDate": "2026-12-27T12:21:31.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798374023-095a9971864bdd389ad50ad48d1c5327.jpeg"
     }
   ]
 };
