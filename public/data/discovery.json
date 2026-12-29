@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T01:36:28.242Z",
+  "lastUpdated": "2026-12-29T07:11:41.528Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
@@ -229,41 +229,6 @@
       "hasDub": false
     },
     {
-      "mal_id": "63042",
-      "id": "202957",
-      "title": "Star Detective Precure!",
-      "titles": {
-        "en": "Star Detective Precure!",
-        "en_jp": "Meitantei Precure!",
-        "ja_jp": "名探偵プリキュア！"
-      },
-      "url": "https://anilist.co/anime/202957",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202957-fxZGgJTvwXzP.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202957-B9U0hNv2Dqap.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202957-fxZGgJTvwXzP.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg"
-        }
-      },
-      "synopsis": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.\n\nMeanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?\n\n(Source: Official Website, translated)",
-      "score": "76%",
-      "episodes": 51,
-      "rank": 7,
-      "season": "Winter",
-      "startDate": "2026-02-01",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00369409"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
       "mal_id": "52480",
       "id": "152677",
       "title": "The Detective Is Already Dead Season 2",
@@ -284,7 +249,7 @@
       "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
       "score": "69%",
       "episodes": 13,
-      "rank": 8,
+      "rank": 7,
       "season": "Fall",
       "startDate": "2026-10-07",
       "year": "2026",
@@ -299,67 +264,111 @@
       "hasDub": false
     },
     {
-      "mal_id": "64326",
-      "id": "212799",
-      "title": "The Seven Knights of the Marronnier Kingdom",
+      "mal_id": "55809",
+      "id": "137653",
+      "title": "Renegade Immortal",
       "titles": {
-        "en": "The Seven Knights of the Marronnier Kingdom",
-        "en_jp": "Marronnier Oukoku no Shichinin no Kishi",
-        "ja_jp": "マロニエ王国の七人の騎士"
+        "en": "Renegade Immortal",
+        "en_jp": "Xian Ni",
+        "ja_jp": "仙逆"
       },
-      "url": "https://anilist.co/anime/212799",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+      "url": "https://anilist.co/anime/137653",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137653-1wHbCVvABGOr.png",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137653-1wHbCVvABGOr.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png"
         }
       },
-      "synopsis": "At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?\n\n(Source: Amazon Prime Video)",
-      "score": "72%",
-      "episodes": 20,
-      "rank": 9,
+      "synopsis": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength.\n\n(Source: WeTV)",
+      "score": "83%",
+      "episodes": 180,
+      "rank": 8,
       "season": "Fall",
-      "startDate": "2026-10-03",
-      "year": "2026",
+      "startDate": "2023-09-25",
+      "year": "2023",
       "status": "current",
       "streamingLinks": [
         {
-          "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/dp/B0HG6N5R36"
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GKEH2G0MN/renegade-immortal"
         }
       ],
       "hasSub": true,
       "hasDub": false
     },
     {
-      "mal_id": "64867",
-      "id": "215835",
-      "title": "Umayuru: Full Gate!",
+      "mal_id": "63042",
+      "id": "202957",
+      "title": "Star Detective Precure!",
       "titles": {
-        "en": null,
-        "en_jp": "Umayuru: Full Gate!",
-        "ja_jp": "うまゆるふるげ〜と!"
+        "en": "Star Detective Precure!",
+        "en_jp": "Meitantei Precure!",
+        "ja_jp": "名探偵プリキュア！"
       },
-      "url": "https://anilist.co/anime/215835",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
+      "url": "https://anilist.co/anime/202957",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202957-fxZGgJTvwXzP.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202957-B9U0hNv2Dqap.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202957-fxZGgJTvwXzP.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg"
+        }
+      },
+      "synopsis": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.\n\nMeanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?\n\n(Source: Official Website, translated)",
+      "score": "76%",
+      "episodes": 51,
+      "rank": 9,
+      "season": "Winter",
+      "startDate": "2026-02-01",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00369409"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "56566",
+      "id": "165159",
+      "title": "BEYBLADE X",
+      "titles": {
+        "en": "BEYBLADE X",
+        "en_jp": "BEYBLADE X",
+        "ja_jp": "BEYBLADE X"
+      },
+      "url": "https://anilist.co/anime/165159",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx165159-aCFC9Sng7t4M.png",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215835-B0seSw93V5qM.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx165159-aCFC9Sng7t4M.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png"
         }
       },
-      "synopsis": "\"Umayuru\" is a short anime series featuring pint-sized Uma Musume! This time, it’s a \"Full-Gate\" three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!",
-      "score": "71%",
-      "episodes": 26,
+      "synopsis": "Bird Kazami, aiming to become a pro Blader, meets former champion Ekusu Kurosu, also known as 'Kamen X', and forms a team so that they can aim for the \"top\" of the X Tower. But what awaits them is a spectacular battle that no one has ever seen before. The yet unseen 'X'. The super accelerated (Xtreme) Beyblade runs through a new era!\n\n(Source: Official website)",
+      "score": "65%",
+      "episodes": null,
       "rank": 10,
       "season": "Fall",
-      "startDate": "2026-09-27",
-      "year": "2026",
+      "startDate": "2023-10-06",
+      "year": "2023",
       "status": "current",
-      "streamingLinks": [],
+      "streamingLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81924739"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/0e46c665-5191-407f-8dc5-e22a0095578c"
+        }
+      ],
       "hasSub": true,
       "hasDub": false
     }

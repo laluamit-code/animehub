@@ -1,7 +1,77 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-29T01:36:28.008Z",
+  "lastUpdated": "2026-12-29T07:11:41.352Z",
   "items": [
+    {
+      "id": "ann-LjI0NTMwMw",
+      "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
+      "description": "Series returns on February 4",
+      "pubDate": "2026-12-29T05:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK2/cms/news.7/212945/moriarty.jpg.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NTMwOA",
+      "title": "The Happiest In The World! Manga Ends in Next Chapter",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
+      "description": "Series debuted on January 26",
+      "pubDate": "2026-12-29T04:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gU1/cms/news.10/245308/71f4jdg1e4l.sl1200.jpg"
+    },
+    {
+      "id": "ann-LjI0NTE4OQ",
+      "title": "Heavenly Delusion Manga Enters Final Arc",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
+      "description": "Manga skips 1 issue, returns in February 2027",
+      "pubDate": "2026-12-29T03:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ5/cms/news.10/245189/heavenlydelusion.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzMTU",
+      "title": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
+      "description": "News outlet: Video adapting manga's final arc taken down for copyright infringement",
+      "pubDate": "2026-12-29T02:29:50.000Z",
+      "source": "Anime News Network",
+      "category": "AI",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIH/cms/news.8/227747/kimetsu.jpg"
+    },
+    {
+      "id": "ann-LjI0NTMxNg",
+      "title": "fhána Band to Go on Hiatus After April 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
+      "description": "Group to hold final performance on April 7",
+      "pubDate": "2026-12-29T02:06:32.000Z",
+      "source": "Anime News Network",
+      "category": "Music",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/news.10/245316/977a869dc452b28944480c39dd1ed380.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ1MTg0",
+      "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
+      "description": "Series debuted on March 26",
+      "pubDate": "2026-12-29T02:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gUC/cms/news.10/245184/71yu5yr003l.sl1000.jpg"
+    },
+    {
+      "id": "cr-YXR1cy0yMDI3",
+      "title": "Japanese Band fhána to Go on Hiatus in 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/29/fhana-japanese-band-hiatus-2027",
+      "description": "The group's final concert will be held in Tokyo on April 7, 2027",
+      "pubDate": "2026-12-29T01:41:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/ed788400f9/fhana-header.jpg"
+    },
     {
       "id": "cr-eC1vZmZpY2U",
       "title": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Stays at No. 3 in 3rd Weekend",
@@ -320,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T14:00:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/cms/this-week-in-mobile-games/245057/1796360868046.png.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyNDc",
@@ -330,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T13:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHO/cms/episode-review.5/245247/suikoden12.png.jpg"
+      "image": null
     },
     {
       "id": "cr-bm5vdW5jZWQ",
@@ -350,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T12:33:40.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHM/cms/episode-review.5/245244/vlcsnap-2026-12-26-00h52m10s645.png.jpg"
+      "image": null
     },
     {
       "id": "cr-bi1zdGFmZg",
@@ -380,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T07:23:53.000Z",
       "source": "Anime News Network",
       "category": "People",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH1/cms/interest.3/245291/aoki-ruruki-june-2025b.jpeg"
+      "image": null
     },
     {
       "id": "ann-di8uMjQ1Mjcy",
@@ -390,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T02:00:00.000Z",
       "source": "Anime News Network",
       "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEK/herald/204251/haydrz9biaewi0a.jpeg"
+      "image": null
     },
     {
       "id": "cr-dHJhdGlvbg",
@@ -410,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T01:29:57.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g30/cms/news.3/157904/under-ninja.jpg"
+      "image": null
     },
     {
       "id": "cr-c2ljLXZpZGVv",
@@ -531,76 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "MyAnimeList",
       "category": "News",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798374023-095a9971864bdd389ad50ad48d1c5327.jpeg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
-      "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "description": "The official website for the television anime adaptation of Akira Kazugai's Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday. The anime will premiere on 28 TBS-affiliated stations and BS11 in April 2027. Staff Color Design: Akiko Shibata (Choujun! Choujou-senpai) Art Director: Norifumi Nakamura (Ame to Kimi to) Director of Photography: Shinya Kanetake (Mizu Zokusei no Mahoutsukai) Editing: Mutsumi Takemiya (Witch Watch) Sound Dire...",
-      "pubDate": "2026-12-27T09:27:32.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798363450-d02370340b8f1efa53ad226a4faf3743.jpeg"
-    },
-    {
-      "id": "cr-dC10cmFpbGVy",
-      "title": "Millennium Family Anime Reveals April 2027 Broadcast in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/27/millennium-family-anime-april-2027-broadcast-trailer",
-      "description": "Studio PartsCraft is producing the series' animation",
-      "pubDate": "2026-12-27T09:23:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/64145ae9a9/millennium-family.jpg"
-    },
-    {
-      "id": "ann-dC8uMjQ1MjUw",
-      "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "description": "Rikuya Yasuda, Katsuyuki Konishi, Lynn, more star in anime",
-      "pubDate": "2026-12-27T09:01:37.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTI2MA",
-      "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
-      "description": "Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday",
-      "pubDate": "2026-12-27T08:50:02.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Ao no Hako' Season 3 Announced",
-      "link": "https://myanimelist.net/news/75100974?_location=rss",
-      "description": "The 12th and final episode of Ao no Hako Season 2 (Blue Box Season 2) ended with an announcement of a third season on Sunday. The website also revealed additional cast pair and announcement visual (pictured), and promotional video. Voice actors Yuusuke Kobayashi (Tetsunabe no Jan!) and Konomi Kohara (Awajima Hyakkei) are joining the cast as Haruto Yusa and Akari Hyodo, respectively. Produced by Telecom Animation Film, the first season aired in 25 episodes in Fall 2024. The second season produced...",
-      "pubDate": "2026-12-27T08:36:22.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798360461-e49c9304d4dd3b4feaa7f78b961aa5ae.jpeg"
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "Blue Box Season 3 Anime Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced",
-      "description": "The sports romance series' second season concluded today",
-      "pubDate": "2026-12-27T08:20:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/b914e0e54f/blue-box-season-3.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ3OTk",
-      "title": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review",
-      "link": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
-      "description": "Nia Liston has achieved everything she can in the country of Altoire. She must leave her home to find greater challenges, so she decides to take on an entire country.",
-      "pubDate": "2026-12-26T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Novels",
-      "image": null
     }
   ]
 };
