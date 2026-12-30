@@ -1310,49 +1310,6 @@ export const INITIAL_CATEGORY_DATA = {
       "hasDub": true
     },
     {
-      "id": "100166",
-      "mal_id": "36456",
-      "title": "My Hero Academia Season 3",
-      "titles": {
-        "en": "My Hero Academia Season 3",
-        "en_jp": "Boku no Hero Academia 3",
-        "ja_jp": "僕のヒーローアカデミア３"
-      },
-      "synopsis": "Summer is here, and the heroes of Class 1-A and 1-B are in for the toughest training camp of their lives! A group of seasoned pros pushes everyone's Quirks to new heights as the students face one overwhelming challenge after another. Braving the elements in this secret location becomes the least of their worries when routine training turns into a critical struggle for survival.\n\n(Source: Crunchyroll)",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100166-jUCZYbzn2XLw.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100166-k7RXwN5vZg0r.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100166-jUCZYbzn2XLw.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100166-jUCZYbzn2XLw.jpg"
-        }
-      },
-      "score": "79%",
-      "episodes": 25,
-      "rank": 11,
-      "season": "TV",
-      "year": "2018",
-      "startDate": "2018-04-07",
-      "status": "finished",
-      "url": "https://anilist.co/anime/100166",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "http://www.crunchyroll.com/my-hero-academia"
-        },
-        {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/my-hero-academia"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/80135674"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
       "id": "97940",
       "mal_id": "34572",
       "title": "Black Clover",
@@ -1372,7 +1329,7 @@ export const INITIAL_CATEGORY_DATA = {
       },
       "score": "79%",
       "episodes": 170,
-      "rank": 12,
+      "rank": 11,
       "season": "TV",
       "year": "2017",
       "startDate": "2017-10-03",
@@ -1390,6 +1347,49 @@ export const INITIAL_CATEGORY_DATA = {
         {
           "site": "Netflix",
           "url": "https://www.netflix.com/title/80238012"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "id": "100166",
+      "mal_id": "36456",
+      "title": "My Hero Academia Season 3",
+      "titles": {
+        "en": "My Hero Academia Season 3",
+        "en_jp": "Boku no Hero Academia 3",
+        "ja_jp": "僕のヒーローアカデミア３"
+      },
+      "synopsis": "Summer is here, and the heroes of Class 1-A and 1-B are in for the toughest training camp of their lives! A group of seasoned pros pushes everyone's Quirks to new heights as the students face one overwhelming challenge after another. Braving the elements in this secret location becomes the least of their worries when routine training turns into a critical struggle for survival.\n\n(Source: Crunchyroll)",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100166-jUCZYbzn2XLw.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100166-k7RXwN5vZg0r.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100166-jUCZYbzn2XLw.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100166-jUCZYbzn2XLw.jpg"
+        }
+      },
+      "score": "79%",
+      "episodes": 25,
+      "rank": 12,
+      "season": "TV",
+      "year": "2018",
+      "startDate": "2018-04-07",
+      "status": "finished",
+      "url": "https://anilist.co/anime/100166",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/my-hero-academia"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/my-hero-academia"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/80135674"
         }
       ],
       "hasSub": true,
@@ -2066,49 +2066,6 @@ export const INITIAL_CATEGORY_DATA = {
       "hasDub": true
     },
     {
-      "id": "100166",
-      "mal_id": "36456",
-      "title": "My Hero Academia Season 3",
-      "titles": {
-        "en": "My Hero Academia Season 3",
-        "en_jp": "Boku no Hero Academia 3",
-        "ja_jp": "僕のヒーローアカデミア３"
-      },
-      "synopsis": "Summer is here, and the heroes of Class 1-A and 1-B are in for the toughest training camp of their lives! A group of seasoned pros pushes everyone's Quirks to new heights as the students face one overwhelming challenge after another. Braving the elements in this secret location becomes the least of their worries when routine training turns into a critical struggle for survival.\n\n(Source: Crunchyroll)",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100166-jUCZYbzn2XLw.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100166-k7RXwN5vZg0r.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100166-jUCZYbzn2XLw.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100166-jUCZYbzn2XLw.jpg"
-        }
-      },
-      "score": "79%",
-      "episodes": 25,
-      "rank": 9,
-      "season": "TV",
-      "year": "2018",
-      "startDate": "2018-04-07",
-      "status": "finished",
-      "url": "https://anilist.co/anime/100166",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "http://www.crunchyroll.com/my-hero-academia"
-        },
-        {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/my-hero-academia"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/80135674"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
       "id": "97940",
       "mal_id": "34572",
       "title": "Black Clover",
@@ -2128,7 +2085,7 @@ export const INITIAL_CATEGORY_DATA = {
       },
       "score": "79%",
       "episodes": 170,
-      "rank": 10,
+      "rank": 9,
       "season": "TV",
       "year": "2017",
       "startDate": "2017-10-03",
@@ -2146,6 +2103,49 @@ export const INITIAL_CATEGORY_DATA = {
         {
           "site": "Netflix",
           "url": "https://www.netflix.com/title/80238012"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "id": "100166",
+      "mal_id": "36456",
+      "title": "My Hero Academia Season 3",
+      "titles": {
+        "en": "My Hero Academia Season 3",
+        "en_jp": "Boku no Hero Academia 3",
+        "ja_jp": "僕のヒーローアカデミア３"
+      },
+      "synopsis": "Summer is here, and the heroes of Class 1-A and 1-B are in for the toughest training camp of their lives! A group of seasoned pros pushes everyone's Quirks to new heights as the students face one overwhelming challenge after another. Braving the elements in this secret location becomes the least of their worries when routine training turns into a critical struggle for survival.\n\n(Source: Crunchyroll)",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100166-jUCZYbzn2XLw.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100166-k7RXwN5vZg0r.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100166-jUCZYbzn2XLw.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100166-jUCZYbzn2XLw.jpg"
+        }
+      },
+      "score": "79%",
+      "episodes": 25,
+      "rank": 10,
+      "season": "TV",
+      "year": "2018",
+      "startDate": "2018-04-07",
+      "status": "finished",
+      "url": "https://anilist.co/anime/100166",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/my-hero-academia"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/my-hero-academia"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/80135674"
         }
       ],
       "hasSub": true,
@@ -6563,7 +6563,7 @@ export const INITIAL_CATEGORY_DATA = {
           "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20920-MTREwZOG4BAD.jpg"
         }
       },
-      "score": "72%",
+      "score": "73%",
       "episodes": 13,
       "rank": 15,
       "season": "TV",
