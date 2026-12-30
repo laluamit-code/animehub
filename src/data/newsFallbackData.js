@@ -1,7 +1,67 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-30T00:49:45.392Z",
+  "lastUpdated": "2026-12-30T06:58:05.683Z",
   "items": [
+    {
+      "id": "ann-Ly4yNDUyMzI",
+      "title": "Kou Fumimura's Manga Lover Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
+      "description": "Manga about editor, aspiring manga creator launched in April 2025",
+      "pubDate": "2026-12-30T05:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA5/cms/news.10/245232/9781647296582.jpg"
+    },
+    {
+      "id": "ann-LjI0NTIwMw",
+      "title": "Voice-Acting Couple Yūki Kaji, Ayana Taketatsu Appear in Wedding Ad",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203",
+      "description": "It's the 1st time they have co-starred in a live-action commercial",
+      "pubDate": "2026-12-30T04:59:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIA/youtube/L9kGm6rdBDY.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ1MjMz",
+      "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
+      "description": "3rd, final volume ships digitally on February 27",
+      "pubDate": "2026-12-30T04:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF4/cms/news.7/207477/322307001167.jpg"
+    },
+    {
+      "id": "ann-LjI0NTIzNA",
+      "title": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
+      "description": "My Neighbor Seki creator's fantasy manga launched in February 2025",
+      "pubDate": "2026-12-30T03:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/news.10/245234/ghdn2cdagaaatxl.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ1Mjcw",
+      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
+      "description": "Final volume ships on February 26",
+      "pubDate": "2026-12-30T02:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/news.10/245270/81v9ejr-lnl.sl1500.jpg"
+    },
+    {
+      "id": "ann-YS8uMjQ1Mjcz",
+      "title": "Before You Go Extinct Manga Duo Launch New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+      "description": "Tomodachi ga Zombie ni Natta debuted on December 24",
+      "pubDate": "2026-12-30T01:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.10/245273/harcexnaeaasdus.jpg"
+    },
     {
       "id": "ann-cy8uMjQ1MjY5",
       "title": "Let Me Listen to Your Heartbeat Manga Ends",
@@ -320,7 +380,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T22:30:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLD/cms/news.10/245223/set-my-heart-on-fire.jpg"
+      "image": null
     },
     {
       "id": "ann-NC8uMjQ1MTI5",
@@ -330,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T22:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg"
+      "image": null
     },
     {
       "id": "ann-dC8uMjQ1MzEx",
@@ -340,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T21:45:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFE/herald/204288/maxresdefault.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE4Mw",
@@ -350,7 +410,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T21:30:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJP/cms/news.10/245183/halc0okxwaaur0o.jpg"
+      "image": null
     },
     {
       "id": "ann-LS8uMjQ1MzA0",
@@ -360,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T21:04:05.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LS8uMjQ1MjEx",
@@ -370,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T20:00:00.000Z",
       "source": "Anime News Network",
       "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/243996/this-world-is-worth-fighting-for.jpg"
+      "image": null
     },
     {
       "id": "cr-LTI4LTIwMjc",
@@ -403,20 +463,20 @@ export const INITIAL_NEWS_DATA = {
       "image": null
     },
     {
-      "id": "ann-LjI0NTI3Nw",
-      "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-      "description": "Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ",
+      "id": "ann-MS8uMjQ1Mjg1",
+      "title": "A Certain Dark Item ‒ Episode 11",
+      "link": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285",
+      "description": "Neither superpowers nor intelligence are what make Mugino truly dangerous. Rather, it's simply not caring about the consequences of her actions.",
       "pubDate": "2026-12-28T18:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
     },
     {
-      "id": "ann-MS8uMjQ1Mjg1",
-      "title": "A Certain Dark Item ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285",
-      "description": "Neither superpowers nor intelligence are what make Mugino truly dangerous. Rather, it's simply not caring about the consequences of her actions.",
+      "id": "ann-LjI0NTI3Nw",
+      "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
+      "description": "Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ",
       "pubDate": "2026-12-28T18:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
@@ -538,66 +598,6 @@ export const INITIAL_NEWS_DATA = {
       "link": "https://www.animenewsnetwork.com/review/firefly-wedding/episodes-11-12/.245278",
       "description": "A crack in the boundary, slight contact despite separation, just a touch of the taboo.",
       "pubDate": "2026-12-28T15:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-LXZvbC04Nw",
-      "title": "Crunchyroll News Puzzles Vol. 87: Letter Writing and Input Text",
-      "link": "https://crunchyroll.com/news/quizzes/2026/12/28/anime-crosswords-puzzles-vol-87",
-      "description": "Test your anime knowledge with our latest puzzle collection!",
-      "pubDate": "2026-12-28T15:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Quizzes",
-      "image": "https://a.storyblok.com/f/178900/1600x900/90b789da29/crunchyroll-news-puzzles-header.png"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "New 'Gridman' Anime Project Announced",
-      "link": "https://myanimelist.net/news/75105563?_location=rss",
-      "description": "The Ultraman&times;Gridman Special Night: Yume no Hero Show special event at Tokyo Dome City announced a new Gridman anime project, titled Next Gridman Project on Sunday, revealing the main staff, a concept visual (pictured), and an announcement promo. Staff Director: Okamoto (Mecha-ude) Series Composition, Script: Toshizou Nemoto (Macross &Delta;) Special Effects Supervisor: Takanori Tsujimoto (Monster Strike The Animation) Music: Kow Otani (Kenja no Mago) Studio: TriF Studio Based on the Denk...",
-      "pubDate": "2026-12-28T14:31:11.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798468217-f71ffc5533970fba1b05d3a18c068337.jpeg"
-    },
-    {
-      "id": "ann-LjI0NTI1MQ",
-      "title": "#I'm Looking For a Zombie ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-12/.245251",
-      "description": "Maybe the real story starts after all of this, but who knows if I'll turn into a decrepit zombie before I get a chance to see what that looks like.",
-      "pubDate": "2026-12-28T14:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDEyNw",
-      "title": "The Best Anime of 2026",
-      "link": "https://www.animenewsnetwork.com/feature/2026-12-28/the-best-anime-of-2026/.244127",
-      "description": "Without a doubt, 2026 was the Year of the Witch.",
-      "pubDate": "2026-12-28T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUwNTc",
-      "title": "This Week in Mobile Games - We Have Animal Crossing At Phone",
-      "link": "https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-12-28/.245057",
-      "description": "What better way to wrap up the year than with a look at the cozy gacha game Petit Planet?",
-      "pubDate": "2026-12-28T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUyNDc",
-      "title": "Suikoden: The Anime ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-12/.245247",
-      "description": "The fact that the team chose to animate scenes of the party from a top-down view with a treasure chest in the dungeon with the peculiarities of that semi-flat viewpoint classic RPGs are known for is a cute nod to that effect.",
-      "pubDate": "2026-12-28T13:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
