@@ -1,7 +1,87 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-29T18:45:36.956Z",
+  "lastUpdated": "2026-12-30T00:49:45.392Z",
   "items": [
+    {
+      "id": "ann-cy8uMjQ1MjY5",
+      "title": "Let Me Listen to Your Heartbeat Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
+      "description": "Final volume ships on February 22",
+      "pubDate": "2026-12-30T00:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g98/cms/news.10/244035/where-the-waves-lead-v1-cnf.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyNzQ",
+      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
+      "description": "Kuroba Jin ni wa Koishinai? debuts on February 3",
+      "pubDate": "2026-12-29T23:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK5/cms/news.10/245274/fall-in-love-like-a-comic.jpg"
+    },
+    {
+      "id": "ann-LjI0NTI4Mw",
+      "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
+      "description": "Manga gets epilogue chapter in February",
+      "pubDate": "2026-12-29T22:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE5/cms/news.10/245283/preventer-7.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyOTM",
+      "title": "Toaru Anbu no Item Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
+      "description": "Manga launched in October 2023",
+      "pubDate": "2026-12-29T21:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/news.10/245293/item-mangavol01.jpg"
+    },
+    {
+      "id": "cr-c2VydmljZQ",
+      "title": "Mobile Suit Gundam Battle Operation 2 Announces End of Service",
+      "link": "https://crunchyroll.com/news/latest/2026/12/29/mobile-suit-gundam-battle-operation-2-announces-end-of-service",
+      "description": "Offline version to follow after service ends next year",
+      "pubDate": "2026-12-29T20:03:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/f11a4c07bd/battle-operation-2.png"
+    },
+    {
+      "id": "ann-YS8uMjQ1Mjk0",
+      "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
+      "description": "Manga about cute boy that wants to be cool, along with his beautiful older neighbor",
+      "pubDate": "2026-12-29T20:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA8/cms/news.10/245294/yuasan.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzMzU",
+      "title": "Psyren ‒ Episode 10",
+      "link": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
+      "description": "The Psyren anime's only real merit as an adaptation, is as a stark reminder that anime isn't an inherently superior medium to manga.",
+      "pubDate": "2026-12-29T19:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/245335/psyren-1-1.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NTMxMw",
+      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+      "description": "Otherworld fantasy BL story debuts on February 25",
+      "pubDate": "2026-12-29T19:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245313/hahntfbbuaaucs7.jpg"
+    },
     {
       "id": "ann-LjI0NTMxNA",
       "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
@@ -310,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T19:15:01.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/243744/tsugumiproject-kv2.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI5NQ",
@@ -320,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T19:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g74/cms/news.10/245295/flip.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI3Nw",
@@ -330,7 +410,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T18:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHS/cms/news.10/242696/opm-3pt2-kv.png.jpg"
+      "image": null
     },
     {
       "id": "ann-MS8uMjQ1Mjg1",
@@ -340,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T18:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/cms/episode-review.5/245285/dark-item-11.jpg"
+      "image": null
     },
     {
       "id": "ann-ZS8uMjQ1MTg3",
@@ -350,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T18:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/news.10/242682/zombie-kv.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -370,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T17:31:44.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/WMi8t4szhok.jpg"
+      "image": null
     },
     {
       "id": "ann-My8uMjQ1Mjg0",
@@ -380,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T17:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/episode-review.5/245284/black-clover-s2-e13.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTMwMg",
@@ -520,86 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T13:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "NEXT GRIDMAN PROJECT Anime Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/next-gridman-project-anime-announced",
-      "description": "Main staff, concept art and announcement video revealed",
-      "pubDate": "2026-12-28T13:14:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/623cdec284/next_gridman_project_anime_concept_art.jpg"
-    },
-    {
-      "id": "ann-Ny8uMjQ1MjQ0",
-      "title": "The Ramparts of Ice Season 2 ‒ Episode 27",
-      "link": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-27/.245244",
-      "description": "Now that I can look back on the show as a whole, this finale acts as a perfect representation of my problems with this season.",
-      "pubDate": "2026-12-28T12:33:40.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-bi1zdGFmZg",
-      "title": "RuriDragon Anime Gets 1st Teaser Trailer, Fall 2027 Premiere",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/ruridragon-anime-1st-teaser-trailer-fall-2027-premiere-ruri-casting-kyoto-animation-staff",
-      "description": "Takuya Yamamura (Tsurune) directs at Kyoto Animation",
-      "pubDate": "2026-12-28T10:52:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1076/b4ac84e4e0/ruridragon-anime-teaser-trailer.png"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere",
-      "link": "https://myanimelist.net/news/75105070?_location=rss",
-      "description": "Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional video. Produced by Kyoto Animation, the anime adapting Masaoki Shindou's supernatural comedy manga, will premiere in Fall 2027. Voice actress Chiaki Omigawa (Hanasaku Iroha, Soul Eater) is starring the anime as Ruri Aoki. Staff Director: Takuya Yamamura (Tsurune: Kazemai Koukou Kyuudou-bu) Series C...",
-      "pubDate": "2026-12-28T10:27:09.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798453573-ac9d1d6ac75460c564e3f18cbed18d60.jpeg"
-    },
-    {
-      "id": "ann-LjI0NTI5MQ",
-      "title": "Voice Actor Ruriko Aoki Announces Marriage",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-28/voice-actor-ruriko-aoki-announces-marriage/.245291",
-      "description": "Voice of Idolm@ster Cinderella Girls' Riina Tada & Uma Musume's Air Groove posts letter to her fans & colleagues",
-      "pubDate": "2026-12-28T07:23:53.000Z",
-      "source": "Anime News Network",
-      "category": "People",
-      "image": null
-    },
-    {
-      "id": "ann-di8uMjQ1Mjcy",
-      "title": "Merry Christmas 2026 From Around the Anime World, Part XV",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
-      "description": "Featuring Death Note, Kuromi, Shoko Nakagawa, Minori Chihara, Rumi Okubo, Sayuri Hara, I Want to Love You Till Your Dying Day, Food for the Soul, My Stepmother and Stepsisters Aren't Wicked, Atashin'chi, Everyday Host, & more!",
-      "pubDate": "2026-12-28T02:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Just for Fun",
-      "image": null
-    },
-    {
-      "id": "cr-dHJhdGlvbg",
-      "title": "Ace of the Diamond Manga Author Celebrates act II -Second Season- Cour 2 Anime Finale with Special Illustration",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/ace-of-the-diamond-anime-finale-manga-author-special-illustration",
-      "description": "The finale aired on December 27",
-      "pubDate": "2026-12-28T01:53:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/2ac0b3df45/ace-of-the-diamond.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUyNzU",
-      "title": "Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
-      "description": "Manga returns on March 29",
-      "pubDate": "2026-12-28T01:29:57.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
       "image": null
     }
   ]

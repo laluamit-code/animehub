@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T18:45:37.247Z",
+  "lastUpdated": "2026-12-30T00:49:45.594Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
@@ -229,26 +229,26 @@
       "hasDub": true
     },
     {
-      "mal_id": "52480",
-      "id": "152677",
-      "title": "The Detective Is Already Dead Season 2",
+      "mal_id": "59204",
+      "id": "178868",
+      "title": "Magic Knight Rayearth (2026)",
       "titles": {
-        "en": "The Detective Is Already Dead Season 2",
-        "en_jp": "Tantei wa Mou, Shindeiru. Season 2",
-        "ja_jp": "探偵はもう、死んでいる。Season2"
+        "en": "Magic Knight Rayearth (2026)",
+        "en_jp": "Magic Knight Rayearth (2026)",
+        "ja_jp": "魔法騎士レイアース (2026)"
       },
-      "url": "https://anilist.co/anime/152677",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-      "cover": null,
+      "url": "https://anilist.co/anime/178868",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178868-mfp0HIHNJNAm.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178868-l7VyM7j7LRtH.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178868-mfp0HIHNJNAm.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg"
         }
       },
-      "synopsis": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!\n\n(Source: Crunchyroll)",
-      "score": "69%",
-      "episodes": 13,
+      "synopsis": "Hikaru Shidou, Umi Ryuuzaki, and Fuu Hououji aren't from Cephiro. While on a school field trip to the Tokyo Tower, the three girls' minds are on anything but different worlds filled with magic and wonder. That is, until Princess Emeraude, the Pillar of Cephiro, cries out for the Magic Knights to save her world--and that just happens to be those three!\n\n(Source: Crunchyroll)",
+      "score": "68%",
+      "episodes": null,
       "rank": 7,
       "season": "Fall",
       "startDate": "2026-10-07",
@@ -257,7 +257,7 @@
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
+          "url": "https://www.crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026"
         }
       ],
       "hasSub": true,
@@ -334,32 +334,37 @@
       "hasDub": false
     },
     {
-      "mal_id": "65170",
-      "id": "218039",
-      "title": "DemVAMPS",
+      "mal_id": "55809",
+      "id": "137653",
+      "title": "Renegade Immortal",
       "titles": {
-        "en": null,
-        "en_jp": "DemVAMPS",
-        "ja_jp": "デヴァンプス"
+        "en": "Renegade Immortal",
+        "en_jp": "Xian Ni",
+        "ja_jp": "仙逆"
       },
-      "url": "https://anilist.co/anime/218039",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/218039-Kg968e6UdIrx.jpg",
+      "url": "https://anilist.co/anime/137653",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137653-1wHbCVvABGOr.png",
+      "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137653-1wHbCVvABGOr.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png"
         }
       },
-      "synopsis": "Lavinia, a mysterious vampire girl,\n\nand Yoh, the boy destined to serve her…\n\nLavinia has lived in seclusion, hidden from the human world,\n\nupon a throne left behind by her former master.\n\nNow, vampires are gathering in Tokyo.\n\nCan Lavinia survive in this world?\n\nOr──\n\n(Source: Official Website)",
-      "score": "66%",
-      "episodes": null,
+      "synopsis": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength.\n\n(Source: WeTV)",
+      "score": "83%",
+      "episodes": 180,
       "rank": 10,
       "season": "Fall",
-      "startDate": "2026-12-11",
-      "year": "2026",
+      "startDate": "2023-09-25",
+      "year": "2023",
       "status": "current",
-      "streamingLinks": [],
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GKEH2G0MN/renegade-immortal"
+        }
+      ],
       "hasSub": true,
       "hasDub": false
     }
@@ -1323,7 +1328,7 @@
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/"
+          "url": "https://www.crunchyroll.com/series/GT00392395"
         }
       ],
       "hasSub": true,
