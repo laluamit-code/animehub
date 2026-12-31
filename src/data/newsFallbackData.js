@@ -1,7 +1,17 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-31T00:47:30.939Z",
+  "lastUpdated": "2026-12-31T07:00:02.816Z",
   "items": [
+    {
+      "id": "ann-LjI0NTM1MA",
+      "title": "Yaiba: Samurai Legend Makes International Space Station Debut",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-30/yaiba-samurai-legend-makes-international-space-station-debut/.245350",
+      "description": "Series creator Gosho Aoyama sends congratulatory message… from space",
+      "pubDate": "2026-12-31T02:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/interest.3/245350/yaiba-iss-2026-01.jpg"
+    },
     {
       "id": "ann-Mi8uMjQ1MzEw",
       "title": "North American Anime, Manga Releases, December 27-January 2",
@@ -340,7 +350,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-29T16:00:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNM/youtube/gJJAgj2K2r8.jpg"
+      "image": null
     },
     {
       "id": "cr-bWUtc29uZ3M",
@@ -588,16 +598,6 @@ export const INITIAL_NEWS_DATA = {
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
       "description": "Anime debuts on January 7",
       "pubDate": "2026-12-28T19:15:01.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTI5NQ",
-      "title": "OceanVeil Streams Flip Flappers Anime From January 1",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
-      "description": "Series originally aired in Japan in 2016",
-      "pubDate": "2026-12-28T19:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
