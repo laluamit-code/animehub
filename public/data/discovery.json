@@ -1,28 +1,28 @@
 {
-  "lastUpdated": "2026-12-31T12:48:20.349Z",
+  "lastUpdated": "2026-12-31T18:41:35.130Z",
   "source": "AniList",
   "currentSeason": "Fall 2026",
   "topWeekly": [
     {
-      "mal_id": "62978",
-      "id": "202503",
-      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "mal_id": "64467",
+      "id": "213497",
+      "title": "The Fledgling Demon Lord's Starter Shop",
       "titles": {
-        "en": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
-        "en_jp": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-        "ja_jp": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる"
+        "en": "The Fledgling Demon Lord's Starter Shop",
+        "en_jp": "Sudachi no Maoujou",
+        "ja_jp": "すだちの魔王城"
       },
-      "url": "https://anilist.co/anime/202503",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
+      "url": "https://anilist.co/anime/213497",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
       "cover": null,
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg"
         }
       },
-      "synopsis": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)\n\nNote: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.",
-      "score": "71%",
+      "synopsis": "Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!\n\n(Source: Crunchyroll)\n\nNote: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.",
+      "score": "N/A",
       "episodes": null,
       "rank": 1,
       "season": "Winter",
@@ -32,7 +32,7 @@
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00392352"
+          "url": "https://www.crunchyroll.com/series/GT00392351"
         }
       ],
       "hasSub": true,
@@ -82,6 +82,41 @@
       "hasDub": true
     },
     {
+      "mal_id": "62978",
+      "id": "202503",
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "titles": {
+        "en": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "en_jp": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+        "ja_jp": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる"
+      },
+      "url": "https://anilist.co/anime/202503",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png"
+        }
+      },
+      "synopsis": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)\n\nNote: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.",
+      "score": "71%",
+      "episodes": null,
+      "rank": 3,
+      "season": "Winter",
+      "startDate": "2026-12-31",
+      "year": "2027",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392352"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
       "mal_id": "65323",
       "id": "219548",
       "title": "Spirit Circle",
@@ -102,7 +137,7 @@
       "synopsis": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
       "score": "76%",
       "episodes": 18,
-      "rank": 3,
+      "rank": 4,
       "season": "Winter",
       "startDate": "2026-12-27",
       "year": "2027",
@@ -111,41 +146,6 @@
         {
           "site": "Crunchyroll",
           "url": "https://www.crunchyroll.com/series/GT00384011"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "63382",
-      "id": "206949",
-      "title": "Nia Liston: The Merciless Maiden",
-      "titles": {
-        "en": "Nia Liston: The Merciless Maiden",
-        "en_jp": "Kyouran Reijou Nia Liston",
-        "ja_jp": "凶乱令嬢ニア・リストン"
-      },
-      "url": "https://anilist.co/anime/206949",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206949-c5hfhixdgvy5.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png"
-        }
-      },
-      "synopsis": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!\n\n(Source: J-Novel Club)",
-      "score": "73%",
-      "episodes": 25,
-      "rank": 4,
-      "season": "Fall",
-      "startDate": "2026-10-06",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "HIDIVE",
-          "url": "https://www.hidive.com/season/39540"
         }
       ],
       "hasSub": true,
@@ -191,32 +191,37 @@
       "hasDub": true
     },
     {
-      "mal_id": "63045",
-      "id": "203275",
-      "title": "Devils' Crest",
+      "mal_id": "63382",
+      "id": "206949",
+      "title": "Nia Liston: The Merciless Maiden",
       "titles": {
-        "en": "Devils' Crest",
-        "en_jp": "Demons' Crest",
-        "ja_jp": "デモンズ・クレスト"
+        "en": "Nia Liston: The Merciless Maiden",
+        "en_jp": "Kyouran Reijou Nia Liston",
+        "ja_jp": "凶乱令嬢ニア・リストン"
       },
-      "url": "https://anilist.co/anime/203275",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+      "url": "https://anilist.co/anime/206949",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206949-c5hfhixdgvy5.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png"
         }
       },
-      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
-      "score": "51%",
-      "episodes": null,
+      "synopsis": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!\n\n(Source: J-Novel Club)",
+      "score": "73%",
+      "episodes": 25,
       "rank": 6,
       "season": "Fall",
-      "startDate": "2026-11-06",
+      "startDate": "2026-10-06",
       "year": "2026",
       "status": "current",
-      "streamingLinks": [],
+      "streamingLinks": [
+        {
+          "site": "HIDIVE",
+          "url": "https://www.hidive.com/season/39540"
+        }
+      ],
       "hasSub": true,
       "hasDub": false
     },
@@ -264,41 +269,6 @@
       "hasDub": true
     },
     {
-      "mal_id": "55809",
-      "id": "137653",
-      "title": "Renegade Immortal",
-      "titles": {
-        "en": "Renegade Immortal",
-        "en_jp": "Xian Ni",
-        "ja_jp": "仙逆"
-      },
-      "url": "https://anilist.co/anime/137653",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137653-1wHbCVvABGOr.png",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137653-1wHbCVvABGOr.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png"
-        }
-      },
-      "synopsis": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength.\n\n(Source: WeTV)",
-      "score": "83%",
-      "episodes": 180,
-      "rank": 8,
-      "season": "Fall",
-      "startDate": "2023-09-25",
-      "year": "2023",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GKEH2G0MN/renegade-immortal"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
       "mal_id": "60348",
       "id": "202282",
       "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
@@ -319,7 +289,7 @@
       "synopsis": "The second season of Disney Twisted-Wonderland: THE ANIMATION.\n\nWith Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.\n\n(Source: Disney+)",
       "score": "70%",
       "episodes": 8,
-      "rank": 9,
+      "rank": 8,
       "season": "Winter",
       "startDate": "2026-12-23",
       "year": "2027",
@@ -354,7 +324,7 @@
       "synopsis": "Investigating his friend's death, Li Hao learns he's the next target and teams up with a master to fight back.\n\n(Source: Crunchyroll News)",
       "score": "N/A",
       "episodes": 15,
-      "rank": 10,
+      "rank": 9,
       "season": "Winter",
       "startDate": "2026-12-31",
       "year": "2027",
@@ -365,6 +335,36 @@
           "url": "https://www.crunchyroll.com/series/GT00384012"
         }
       ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63045",
+      "id": "203275",
+      "title": "Devils' Crest",
+      "titles": {
+        "en": "Devils' Crest",
+        "en_jp": "Demons' Crest",
+        "ja_jp": "デモンズ・クレスト"
+      },
+      "url": "https://anilist.co/anime/203275",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+        }
+      },
+      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
+      "score": "51%",
+      "episodes": null,
+      "rank": 10,
+      "season": "Fall",
+      "startDate": "2026-11-06",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
     }
@@ -1056,7 +1056,7 @@
       "streamingLinks": [
         {
           "site": "Crunchyroll",
-          "url": "http://www.crunchyroll.com/owarimonogatari"
+          "url": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series"
         }
       ],
       "hasSub": true,
