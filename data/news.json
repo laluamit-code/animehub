@@ -1,6 +1,66 @@
 {
-  "lastUpdated": "2027-01-01T00:52:14.233Z",
+  "lastUpdated": "2027-01-01T07:02:02.648Z",
   "items": [
+    {
+      "id": "ann-cy8uMjQ1MzY3",
+      "title": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
+      "description": "Event ran for 3 days from Tuesday to Thursday",
+      "pubDate": "2027-01-01T06:35:39.000Z",
+      "source": "Anime News Network",
+      "category": "Events",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLP/cms/news.6/198677/comiket.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Voice Actress Lynn Announces Marriage",
+      "link": "https://myanimelist.net/news/75120016?_location=rss",
+      "description": "Voice actress Lynn announced her marriage on her official social media account on Friday. In a handwritten message that doubled as a New Year's greeting, Lynn reported that she had recently been blessed with a good match. She also pledged to keep working hard as she balances her career and home life. \"From now on, I will do my best while balancing work and family. I sincerely appreciate your continued support,\" she wrote. Lynn was born in Yokosuka, Kanagawa Prefecture, and raised...",
+      "pubDate": "2027-01-01T05:19:12.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798780693-b01d358600414a0c1ddc31e0f7d1179b.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDUxNTE",
+      "title": "In Memoriam",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
+      "description": "To those who left us in 2026",
+      "pubDate": "2027-01-01T04:50:00.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245151/depositphotos-644419636-l.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Voice Actress Maki Kawase Announces Marriage",
+      "link": "https://myanimelist.net/news/75119938?_location=rss",
+      "description": "Voice actress Maki Kawase announced her marriage on her social media account on Friday. In her announcement, Kawase shared the news through a written message, stating, \"On a personal note, I would like to share that I have recently gotten married.\" She continued by expressing her gratitude to everyone who has supported her and reaffirmed her commitment to her profession. \"I will continue to approach my cherished work as a voice actress with sincerity, always striving to grow even...",
+      "pubDate": "2027-01-01T04:47:05.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798778789-7d6ba54994d0f99b4b2731ce7b782901.jpeg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Voice Actor Junya Enoki Announces Marriage",
+      "link": "https://myanimelist.net/news/75119815?_location=rss",
+      "description": "Voice actor Junya Enoki announced his marriage to TV Tokyo announcer Yuka Takezaki on his official social media account on Friday. In a written message, Enoki announced, \"This is a personal matter, but I am pleased to announce that I have married Yuka Takezaki from TV Tokyo.\" He continued by expressing his gratitude to everyone who has supported him and stated that he would continue to devote himself to his work as an actor. \"I want to express my gratitude to everyone who has sup...",
+      "pubDate": "2027-01-01T03:27:10.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798773993-85119711088b1fa82f3aa2019a3fa660.jpeg"
+    },
+    {
+      "id": "ann-ZC8uMjQ1MzY2",
+      "title": "LONA Original Anime's 1st 4 Minutes Streamed",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
+      "description": "Anime by Wit Studio debuts in April with stream by HIDIVE",
+      "pubDate": "2027-01-01T03:01:40.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLH/youtube/Ne7K61aXGmU.jpg"
+    },
     {
       "id": "ann-Ly4yNDUzNTg",
       "title": "Former NMB48 Idol Sayaka Yamamoto Announces Marriage",
@@ -359,7 +419,7 @@
       "pubDate": "2026-12-30T00:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g98/cms/news.10/244035/where-the-waves-lead-v1-cnf.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyNzQ",
@@ -369,7 +429,7 @@
       "pubDate": "2026-12-29T23:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK5/cms/news.10/245274/fall-in-love-like-a-comic.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI4Mw",
@@ -379,7 +439,7 @@
       "pubDate": "2026-12-29T22:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE5/cms/news.10/245283/preventer-7.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyOTM",
@@ -540,66 +600,6 @@
       "source": "MyAnimeList",
       "category": "News",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798537430-dc90daf92b1f4016312c92508e6b5b88.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDUzMjY",
-      "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-      "description": "Manga originally slated for late 2026",
-      "pubDate": "2026-12-29T09:38:53.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMwMw",
-      "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "description": "Series returns on February 4",
-      "pubDate": "2026-12-29T05:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMwOA",
-      "title": "The Happiest In The World! Manga Ends in Next Chapter",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "description": "Series debuted on January 26",
-      "pubDate": "2026-12-29T04:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTE4OQ",
-      "title": "Heavenly Delusion Manga Enters Final Arc",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-      "description": "Manga skips 1 issue, returns in February 2027",
-      "pubDate": "2026-12-29T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUzMTU",
-      "title": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
-      "description": "News outlet: Video adapting manga's final arc taken down for copyright infringement",
-      "pubDate": "2026-12-29T02:29:50.000Z",
-      "source": "Anime News Network",
-      "category": "AI",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMxNg",
-      "title": "fhána Band to Go on Hiatus After April 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
-      "description": "Group to hold final performance on April 7",
-      "pubDate": "2026-12-29T02:06:32.000Z",
-      "source": "Anime News Network",
-      "category": "Music",
-      "image": null
     }
   ]
 }
