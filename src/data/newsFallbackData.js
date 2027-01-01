@@ -1,7 +1,157 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2027-01-01T12:47:05.912Z",
+  "lastUpdated": "2027-01-01T18:41:42.147Z",
   "items": [
+    {
+      "id": "ann-LjI0NDg1MA",
+      "title": "Shonen Racket Volumes 1-3 Manga Review",
+      "link": "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
+      "description": "A stellar sports story that treats amnesia with the weight it deserves, and not as a trope.",
+      "pubDate": "2027-01-01T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH7/cms/review.2/244850/shonenracketcover.jpg"
+    },
+    {
+      "id": "ann-aS8uMjQ1Mzg0",
+      "title": "Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki",
+      "link": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
+      "description": "Voice of Jujutsu Kaisen's Yūji Itadori announced his marriage on New Year's Day",
+      "pubDate": "2027-01-01T16:50:43.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIK/cms/interest.3/245384/enoki-junya-dec-2026.jpg"
+    },
+    {
+      "id": "cr-ZXJlLWphcGFu",
+      "title": "Laid-Back Camp Season 4 Anime Premieres on April 1, 2027",
+      "link": "https://crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan",
+      "description": "Shin Tosaka will continue to direct the anime at FuRyu Pictures",
+      "pubDate": "2027-01-01T16:38:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/147062e229/laid-back-camp-season-3.png"
+    },
+    {
+      "id": "ann-ZS8uMjQ1Mzgz",
+      "title": "Voice Actor Lynn Announces Marriage",
+      "link": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+      "description": "Voice of Gundam: The Witch From Mercury's Miorine announced her marriage… but not to Suletta's voice Kana Ichinose",
+      "pubDate": "2027-01-01T16:18:40.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI9/cms/interest.3/245383/lynn-sept-2026.jpg"
+    },
+    {
+      "id": "ann-LjI0NTM4Mg",
+      "title": "Voice Actor Maki Kawase Announces Marriage",
+      "link": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+      "description": "Voice of Zombie Land Saga's Junko Konno announced her marriage in handwritten letter",
+      "pubDate": "2027-01-01T16:05:36.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/interest.3/245382/kawase-maki-oct-2025.jpg"
+    },
+    {
+      "id": "cr-ZW1lLXNvbmc",
+      "title": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
+      "link": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+      "description": "The rom-com adaptation premieres in April 2027",
+      "pubDate": "2027-01-01T15:45:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/b4747103ad/everyones-darling-has-a-secret-hero.png"
+    },
+    {
+      "id": "ann-cy8uMjQ1MzU2",
+      "title": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+      "description": "Portraits of Delusion, Born Guilty, A Man's Man will stream on Disney+, Hulu in U.S.",
+      "pubDate": "2027-01-01T15:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Korean",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLB/youtube/oNHV0jcMLvI.jpg"
+    },
+    {
+      "id": "ann-LjI0NTMyNA",
+      "title": "This Week in Games - An Ultra-Hiatus, and Interview with the Digimon Alysion Team",
+      "link": "https://www.animenewsnetwork.com/this-week-in-games/2027-01-01/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324",
+      "description": "The wait is almost over - White Album 2's remaster is coming!",
+      "pubDate": "2027-01-01T15:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ1/youtube/8pTWK9c0n3I.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzNTU",
+      "title": "Currency Reform Webtoon Gets Live-Action Series",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355",
+      "description": "Story follows man whose life falls apart over small sum of money",
+      "pubDate": "2027-01-01T14:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Korean",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCG/cms/news.10/245355/instagram-12-30-2026-08-52-pm.png.jpg"
+    },
+    {
+      "id": "cr-LXJvdW5kdXA",
+      "title": "ROUNDUP: Ram into 2027 with Over 100 Anime New Year's Visuals and Illustrations",
+      "link": "https://crunchyroll.com/news/latest/2027/1/1/2027-anime-new-year-illustrations-roundup",
+      "description": "All the way from A Reincarnated Witch Spells Doom to Witch on the Holy Night!",
+      "pubDate": "2027-01-01T14:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1064x752/295bcd0ace/the-guy-she-was-interested-in-wasn-t-a-guy-at-all-new-years-artwork-2027.jpg"
+    },
+    {
+      "id": "ann-ci8uMjQ0ODI3",
+      "title": "The Winter 2027 Anime Preview Guide",
+      "link": "https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827",
+      "description": "It's the Winter 2027 Anime Preview Guide! We're starting off with a bang with the much-anticipated adaptation of Spirit Circle, plus the returns of Shangri-La Frontier, Disney Twisted Wonderland, and Mashle!",
+      "pubDate": "2027-01-01T14:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "ann-Ly4yNDUzNzg",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part V",
+      "link": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378",
+      "description": "Featuring CLAMP, That Time I Got Reincarnated as a Slime, Shangri-La Frontier, Slayers, Takopi's Original Sin, Sgt. Frog, Dara-san of Reiwa, Kamen Rider, Akari Kito, Visual Arts/Key, Kouji Seo, & more!",
+      "pubDate": "2027-01-01T14:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHL/cms/interest.3/245378/reincarnated-as-a-slime-new-years-2027.jpg"
+    },
+    {
+      "id": "cr-MjctdmlzdWFs",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Cour 2 Anime Premieres in July 2027",
+      "link": "https://crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual",
+      "description": "New visual debuts ahead of this summer's premiere",
+      "pubDate": "2027-01-01T13:35:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/9f323843b1/mushoku-tensei-s3-c2-date.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzNzk",
+      "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
+      "link": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+      "description": "The official website for the television anime of Afro's Laid-Back Camp manga updated the main visual for the anime's fourth season on Friday. The visual...",
+      "pubDate": "2027-01-01T13:29:56.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY9/cms/daily-briefs/245379/visual2-1-pc.webp"
+    },
+    {
+      "id": "ann-Ly4yNDUyMjE",
+      "title": "Kakao Ent. to Spin Off Webtoon & Web Novel Business, Sell It to Kakao piccoma",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221",
+      "description": "New company is tentatively named KakaoPage",
+      "pubDate": "2027-01-01T13:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Korean",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.8/224338/kakaoentlogo.svg.png.jpg"
+    },
     {
       "id": "ann-dC8uMjQ1Mzcz",
       "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
@@ -11,26 +161,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Manga",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gM4/cms/news.10/245373/the-quintessential-quintupletsevent-main-visual.jpg"
-    },
-    {
-      "id": "ann-LjI0NTM3NQ",
-      "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
-      "link": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
-      "description": "Teaser visual revealed",
-      "pubDate": "2027-01-01T11:48:49.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYB/cms/news.10/245375/mushoku-s3-p2-visual.webp"
-    },
-    {
-      "id": "ann-LjI0NTM3NA",
-      "title": "Happy New Year From Around the Anime World: Counting Sheep Part III",
-      "link": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iii/.245374",
-      "description": "Featuring Ranma 1/2, Cosmic Princess Kaguya!, The Summer Hikaru Died, Uma Musume, Free!, Classroom of the Elite, Death Note, Monster Hunter, Shoji Kawamori, Hajime Kamoshida, & more!",
-      "pubDate": "2027-01-01T11:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/cms/interest.3/245374/free-new-years-2027.jpg"
     },
     {
       "id": "ann-LjI0NTM0Mw",
@@ -270,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T22:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/herald/204326/couple-drifitng-in-the-wind.jpg"
+      "image": null
     },
     {
       "id": "ann-bi8uMjQ1MzU0",
@@ -280,7 +410,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T21:30:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/news.10/245354/hamkde6baaagzo5.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUxOTE",
@@ -290,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T19:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245191/omori.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUxOTk",
@@ -300,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T18:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245199/aowamegutte.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ0MzA2",
@@ -310,7 +440,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH6/cms/review.2/244306/665c9a10ecd6434fd209ce1a6990145230cd43f36482b07a8af4caeababe13f1.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTM0OQ",
@@ -320,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g70/cms/news.10/245349/duel-masters-gt-part-4.jpg"
+      "image": null
     },
     {
       "id": "cr-bGwtbmV3cw",
@@ -340,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T16:00:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH5/cms/news.6/198492/gundam-battle-operation-2.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTMzOQ",
@@ -350,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T15:00:42.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDO/cms/news.6/196121/k-manga_icon.jpg"
+      "image": null
     },
     {
       "id": "ann-ZS8uMjQ1Mjg2",
@@ -360,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T14:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJG/cms/interview/245286/grotesqqque-2.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI4MA",
@@ -370,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T09:38:22.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245280/ansatsuyuusha.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI5Mg",
@@ -380,7 +510,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T09:32:38.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245292/jiraiglico-mangavol01.jpg"
+      "image": null
     },
     {
       "id": "ann-Yy8uMjQ1MzQx",
@@ -390,7 +520,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T09:26:25.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/news.10/245341/doushishoujoyo.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUzNDA",
@@ -470,136 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T00:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUyNzQ",
-      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-      "description": "Kuroba Jin ni wa Koishinai? debuts on February 3",
-      "pubDate": "2026-12-29T23:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTI4Mw",
-      "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
-      "description": "Manga gets epilogue chapter in February",
-      "pubDate": "2026-12-29T22:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUyOTM",
-      "title": "Toaru Anbu no Item Manga Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
-      "description": "Manga launched in October 2023",
-      "pubDate": "2026-12-29T21:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-c2VydmljZQ",
-      "title": "Mobile Suit Gundam Battle Operation 2 Announces End of Service",
-      "link": "https://crunchyroll.com/news/latest/2026/12/29/mobile-suit-gundam-battle-operation-2-announces-end-of-service",
-      "description": "Offline version to follow after service ends next year",
-      "pubDate": "2026-12-29T20:03:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/f11a4c07bd/battle-operation-2.png"
-    },
-    {
-      "id": "ann-YS8uMjQ1Mjk0",
-      "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
-      "description": "Manga about cute boy that wants to be cool, along with his beautiful older neighbor",
-      "pubDate": "2026-12-29T20:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUzMzU",
-      "title": "Psyren ‒ Episode 10",
-      "link": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
-      "description": "The Psyren anime's only real merit as an adaptation, is as a stark reminder that anime isn't an inherently superior medium to manga.",
-      "pubDate": "2026-12-29T19:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMxMw",
-      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-      "description": "Otherworld fantasy BL story debuts on February 25",
-      "pubDate": "2026-12-29T19:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMxNA",
-      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-      "description": "Legal rom-com manga debuts on January 28",
-      "pubDate": "2026-12-29T18:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027",
-      "link": "https://myanimelist.net/news/75109594?_location=rss",
-      "description": "Manga creator Yuu Muraoka announced on his official X account on Monday that he will launch a new manga titled Hoshikuzu Cross (Stardust Cross) on MangaONE platform on January 10, 2027. The series will follow a biweekly Sunday release schedule. Muraoka is best known for the sports manga Mou Ippon! (\"Ippon\" Again!), which began serialization in Weekly Shounen Champion magazine in October 2018. The manga transferred to the Manga Cross web service in April 2023 and concluded on the renewe...",
-      "pubDate": "2026-12-29T17:17:04.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798564587-68736e8849a51819fe19a8764a0dde41.jpeg"
-    },
-    {
-      "id": "cr-bmV3cy0yMDI2",
-      "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
-      "link": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
-      "description": "Our yearly favorite anime roundup is here!",
-      "pubDate": "2026-12-29T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Features",
-      "image": "https://a.storyblok.com/f/178900/960x540/64a79572d2/witch-hat-atelier-episode-8.jpg"
-    },
-    {
-      "id": "ann-LjI0NDM4Mg",
-      "title": "Witch and Mercenary Volumes 5-6 Light Novel Review",
-      "link": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
-      "description": "Our Witch and Mercenary are settling in just fine on the Unknown Continent, but they’re about to face their greatest battle yet: getting separated. And is the writing on the wall for their developing partnership?",
-      "pubDate": "2026-12-29T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Novels",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUzMjA",
-      "title": "Gintama: Smartphone Battle Chronicle Game Ends Service on February 24",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gintama-smartphone-battle-chronicle-game-ends-service-on-february-24/.245320",
-      "description": "Game launched on February 4 earlier this year",
-      "pubDate": "2026-12-29T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-OC8uMjQ1MzE4",
-      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "description": "Trailer previews game's theme song by Machico",
-      "pubDate": "2026-12-29T16:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
       "image": null
     }
   ]
