@@ -1,7 +1,27 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-31T18:41:34.980Z",
+  "lastUpdated": "2027-01-01T00:52:14.233Z",
   "items": [
+    {
+      "id": "ann-Ly4yNDUzNTg",
+      "title": "Former NMB48 Idol Sayaka Yamamoto Announces Marriage",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-31/former-nmb48-idol-sayaka-yamamoto-announces-marriage/.245358",
+      "description": "Singer announced her marriage hours before New Year's rolled in",
+      "pubDate": "2026-12-31T23:40:01.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/interest.3/245358/yamamoto-sayaka-dec-2026.jpg"
+    },
+    {
+      "id": "ann-MC8uMjQ1MzY1",
+      "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
+      "description": "3 main leads return with Keiichirō Shiraki directing sequel",
+      "pubDate": "2026-12-31T23:08:29.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI8/cms/news.10/245365/20270101-img01-819x1024.jpg"
+    },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "Rock Band Unison Square Garden Returns from Hiatus",
@@ -370,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-29T21:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/news.10/245293/item-mangavol01.jpg"
+      "image": null
     },
     {
       "id": "cr-c2VydmljZQ",
@@ -390,7 +410,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-29T20:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA8/cms/news.10/245294/yuasan.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUzMzU",
@@ -581,26 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Music",
       "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ1MTg0",
-      "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-      "description": "Series debuted on March 26",
-      "pubDate": "2026-12-29T02:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-YXR1cy0yMDI3",
-      "title": "Japanese Band fhána to Go on Hiatus in 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/29/fhana-japanese-band-hiatus-2027",
-      "description": "The group's final concert will be held in Tokyo on April 7, 2027",
-      "pubDate": "2026-12-29T01:41:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/ed788400f9/fhana-header.jpg"
     }
   ]
 };
