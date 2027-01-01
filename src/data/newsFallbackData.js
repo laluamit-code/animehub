@@ -1,7 +1,57 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2027-01-01T07:02:02.648Z",
+  "lastUpdated": "2027-01-01T12:47:05.912Z",
   "items": [
+    {
+      "id": "ann-dC8uMjQ1Mzcz",
+      "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+      "description": "Game titled Gotōbun no Hanayome: Quintet Memorial is in development",
+      "pubDate": "2027-01-01T12:19:36.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gM4/cms/news.10/245373/the-quintessential-quintupletsevent-main-visual.jpg"
+    },
+    {
+      "id": "ann-LjI0NTM3NQ",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
+      "description": "Teaser visual revealed",
+      "pubDate": "2027-01-01T11:48:49.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYB/cms/news.10/245375/mushoku-s3-p2-visual.webp"
+    },
+    {
+      "id": "ann-LjI0NTM3NA",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part III",
+      "link": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iii/.245374",
+      "description": "Featuring Ranma 1/2, Cosmic Princess Kaguya!, The Summer Hikaru Died, Uma Musume, Free!, Classroom of the Elite, Death Note, Monster Hunter, Shoji Kawamori, Hajime Kamoshida, & more!",
+      "pubDate": "2027-01-01T11:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/cms/interest.3/245374/free-new-years-2027.jpg"
+    },
+    {
+      "id": "ann-LjI0NTM0Mw",
+      "title": "Japan's Video Game Rankings, December 14-20",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/japan-video-game-rankings-december-14-20/.245343",
+      "description": "Rhythm Heaven Groove returns to #1",
+      "pubDate": "2027-01-01T08:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ4/cms/news.10/245343/rhythmheavengroove.jpg"
+    },
+    {
+      "id": "ann-Ny8uMjQ1MzIz",
+      "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "description": "Chiikawa the Movie drops to #10",
+      "pubDate": "2027-01-01T07:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg"
+    },
     {
       "id": "ann-cy8uMjQ1MzY3",
       "title": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
@@ -350,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T09:19:41.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/cms/news.8/221143/the-fed-up-office-lady.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyMzI",
@@ -360,7 +410,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T05:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA5/cms/news.10/245232/9781647296582.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTIwMw",
@@ -370,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIA/youtube/L9kGm6rdBDY.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ1MjMz",
@@ -380,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T04:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF4/cms/news.7/207477/322307001167.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTIzNA",
@@ -390,7 +440,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T03:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/news.10/245234/ghdn2cdagaaatxl.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ1Mjcw",
@@ -400,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T02:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/news.10/245270/81v9ejr-lnl.sl1500.jpg"
+      "image": null
     },
     {
       "id": "ann-YS8uMjQ1Mjcz",
@@ -410,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T01:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.10/245273/harcexnaeaasdus.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ1MjY5",
@@ -551,56 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Games",
       "image": null
-    },
-    {
-      "id": "cr-bWUtc29uZ3M",
-      "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
-      "link": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
-      "description": "Second cour begins on January 5",
-      "pubDate": "2026-12-29T13:47:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/5363f6be19/nia-liston-the-merciless-maiden-cour-2-hero-2.png"
-    },
-    {
-      "id": "ann-YS8uMjQ1MzI4",
-      "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-      "description": "Hoshikuzu Cross launches on January 10",
-      "pubDate": "2026-12-29T10:12:23.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ1MzI5",
-      "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-      "description": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
-      "pubDate": "2026-12-29T10:10:53.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMyNw",
-      "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-      "description": "Manga about legendary hitman forced to topple corrupt government",
-      "pubDate": "2026-12-29T10:01:46.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
-      "link": "https://myanimelist.net/news/75108513?_location=rss",
-      "description": "The official website for the television anime adaptation of Umikaze Minamino's Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei naru Musouroku (Nia Liston: The Merciless Maiden) light novel unveiled supporting cast, the theme songs, and third promotional video for the second cour on Tuesday. The second half will begin with episode 13 on January 5 at 9:25 p.m. on Tokyo MX, followed by BS Nippon TV and MBS. Cast Gasing Garde: Daisuke Hirakawa (Noblesse)...",
-      "pubDate": "2026-12-29T09:44:34.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798537430-dc90daf92b1f4016312c92508e6b5b88.jpeg"
     }
   ]
 };

@@ -9012,45 +9012,6 @@ export const INITIAL_CATEGORY_DATA = {
       "hasDub": true
     },
     {
-      "id": "263",
-      "mal_id": "263",
-      "title": "Hajime no Ippo: The Fighting!",
-      "titles": {
-        "en": "Hajime no Ippo: The Fighting!",
-        "en_jp": "Hajime no Ippo: THE FIGHTING!",
-        "ja_jp": "はじめの一歩 THE FIGHTING!"
-      },
-      "synopsis": "Makunouchi Ippo has been bullied his entire life. Constantly running errands and being beaten up by his classmates, Ippo has always dreamed of changing himself, but never has the passion to act upon it. One day, in the midst of yet another bullying, Ippo is saved by Takamura Mamoru, who happens to be a boxer. Ippo faints from his injuries and is brought to the Kamogawa boxing gym to recover. As he regains consciousness, he is awed and amazed at his new surroundings in the gym, though lacks confidence to attempt anything. Takamura places a photo of Ippo's classmate on a punching bag and forces him to punch it. It is only then that Ippo feels something stir inside him and eventually asks Takamura to train him in boxing. Thinking that Ippo does not have what it takes, Takamura gives him a task deemed impossible and gives him a one week time limit. With a sudden desire to get stronger, for himself and his hard working mother, Ippo trains relentlessly to accomplish the task within the time limit. Thus Ippo's journey to the top of the boxing world begins.",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx263-ivVyn9xAgwSZ.png",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/263-8Zejtdb3r2bI.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx263-ivVyn9xAgwSZ.png",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx263-ivVyn9xAgwSZ.png"
-        }
-      },
-      "score": "87%",
-      "episodes": 75,
-      "rank": 15,
-      "season": "TV",
-      "year": "2000",
-      "startDate": "2000-10-04",
-      "status": "finished",
-      "url": "https://anilist.co/anime/263",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/hajime-no-ippo-the-fighting"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/80995578"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": true
-    },
-    {
       "id": "163146",
       "mal_id": "54865",
       "title": "BLUE LOCK Season 2",
@@ -9070,7 +9031,7 @@ export const INITIAL_CATEGORY_DATA = {
       },
       "score": "75%",
       "episodes": 14,
-      "rank": 16,
+      "rank": 15,
       "season": "TV",
       "year": "2024",
       "startDate": "2024-10-05",
@@ -9080,6 +9041,45 @@ export const INITIAL_CATEGORY_DATA = {
         {
           "site": "Crunchyroll",
           "url": "https://www.crunchyroll.com/series/G4PH0WEKE/blue-lock"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": true
+    },
+    {
+      "id": "263",
+      "mal_id": "263",
+      "title": "Hajime no Ippo: The Fighting!",
+      "titles": {
+        "en": "Hajime no Ippo: The Fighting!",
+        "en_jp": "Hajime no Ippo: THE FIGHTING!",
+        "ja_jp": "はじめの一歩 THE FIGHTING!"
+      },
+      "synopsis": "Makunouchi Ippo has been bullied his entire life. Constantly running errands and being beaten up by his classmates, Ippo has always dreamed of changing himself, but never has the passion to act upon it. One day, in the midst of yet another bullying, Ippo is saved by Takamura Mamoru, who happens to be a boxer. Ippo faints from his injuries and is brought to the Kamogawa boxing gym to recover. As he regains consciousness, he is awed and amazed at his new surroundings in the gym, though lacks confidence to attempt anything. Takamura places a photo of Ippo's classmate on a punching bag and forces him to punch it. It is only then that Ippo feels something stir inside him and eventually asks Takamura to train him in boxing. Thinking that Ippo does not have what it takes, Takamura gives him a task deemed impossible and gives him a one week time limit. With a sudden desire to get stronger, for himself and his hard working mother, Ippo trains relentlessly to accomplish the task within the time limit. Thus Ippo's journey to the top of the boxing world begins.",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx263-ivVyn9xAgwSZ.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/263-8Zejtdb3r2bI.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx263-ivVyn9xAgwSZ.png",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx263-ivVyn9xAgwSZ.png"
+        }
+      },
+      "score": "87%",
+      "episodes": 75,
+      "rank": 16,
+      "season": "TV",
+      "year": "2000",
+      "startDate": "2000-10-04",
+      "status": "finished",
+      "url": "https://anilist.co/anime/263",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/hajime-no-ippo-the-fighting"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/80995578"
         }
       ],
       "hasSub": true,
