@@ -1,43 +1,8 @@
 {
-  "lastUpdated": "2027-01-02T00:48:22.906Z",
+  "lastUpdated": "2027-01-02T06:47:48.690Z",
   "source": "AniList",
   "currentSeason": "Winter 2027",
   "topWeekly": [
-    {
-      "mal_id": "63476",
-      "id": "207782",
-      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-      "titles": {
-        "en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-        "en_jp": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
-        "ja_jp": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています"
-      },
-      "url": "https://anilist.co/anime/207782",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg"
-        }
-      },
-      "synopsis": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!\n\nWill Celine be able to find \"peaceful happiness\"?\n\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.\n\n(Source: Pocket Comics)",
-      "score": "N/A",
-      "episodes": null,
-      "rank": 1,
-      "season": "Winter",
-      "startDate": "2027-01-01",
-      "year": "2027",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00392350"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
     {
       "mal_id": "21",
       "id": "21",
@@ -59,7 +24,7 @@
       "synopsis": "Gold Roger was known as the Pirate King, the strongest and most infamous being to have sailed the Grand Line. The capture and death of Roger by the World Government brought a change throughout the world. His last words before his death revealed the location of the greatest treasure in the world, One Piece. It was this revelation that brought about the Grand Age of Pirates, men who dreamed of finding One Piece (which promises an unlimited amount of riches and fame), and quite possibly the most coveted of titles for the person who found it, the title of the Pirate King.\n\nEnter Monkey D. Luffy, a 17-year-old boy that defies your standard definition of a pirate. Rather than the popular persona of a wicked, hardened, toothless pirate who ransacks villages for fun, Luffy’s reason for being a pirate is one of pure wonder; the thought of an exciting adventure and meeting new and intriguing people, along with finding One Piece, are his reasons of becoming a pirate. Following in the footsteps of his childhood hero, Luffy and his crew travel across the Grand Line, experiencing crazy adventures, unveiling dark mysteries and battling strong enemies, all in order to reach One Piece.\n\n*This includes the following special episodes:\n\n- Chopperman to the Rescue! Protect the TV Station by the Shore! (Episode 336)\n\n- The Strongest Tag-Team! Luffy and Toriko's Hard Struggle! (Episode 492)\n\n- Team Formation! Save Chopper (Episode 542)\n\n- History's Strongest Collaboration vs. Glutton of the Sea (Episode 590)\n\n- 20th Anniversary! Special Romance Dawn (Episode 907)",
       "score": "86%",
       "episodes": null,
-      "rank": 2,
+      "rank": 1,
       "season": "Fall",
       "startDate": "1999-10-20",
       "year": "1999",
@@ -80,6 +45,41 @@
       ],
       "hasSub": true,
       "hasDub": true
+    },
+    {
+      "mal_id": "63476",
+      "id": "207782",
+      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "titles": {
+        "en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+        "en_jp": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+        "ja_jp": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています"
+      },
+      "url": "https://anilist.co/anime/207782",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg"
+        }
+      },
+      "synopsis": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!\n\nWill Celine be able to find \"peaceful happiness\"?\n\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.\n\n(Source: Pocket Comics)",
+      "score": "N/A",
+      "episodes": null,
+      "rank": 2,
+      "season": "Winter",
+      "startDate": "2027-01-01",
+      "year": "2027",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392350"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
     },
     {
       "mal_id": "57990",
