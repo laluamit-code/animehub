@@ -1,7 +1,47 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2027-01-01T18:41:42.147Z",
+  "lastUpdated": "2027-01-02T00:48:22.699Z",
   "items": [
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Winter 2027 Simulcast List",
+      "link": "https://myanimelist.net/news/75123022?_location=rss",
+      "description": "In this thread, you'll find a comprehensive list of television anime acquired for simulcast release during the Winter 2027 season. Anime series licensed for home video release can be found here. This post will be continuously updated as more simulcasts are announced. Feel free to post in this thread if you find a series that we are missing. Akiba Pass TV (German-speaking Europe) Shin Samurai-den Yaiba: Kaguya-hen (Yaiba: Samurai Legend Season 2) Toratsugumi: Tsugumi Project (Tsugumi Project...",
+      "pubDate": "2027-01-02T00:11:05.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798848616-eb673d8f6022190b4a46c5a1175b448f.jpeg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Q1 2027 Anime & Manga Licenses",
+      "link": "https://myanimelist.net/news/75123018?_location=rss",
+      "description": "In this thread, you'll find a comprehensive list of anime and manga licensed in the fourth quarter (Jan-Mar) of 2027. Winter 2027 anime which were licensed before the quarter began will also be carried over for convenience. Please note that the anime licenses are for home video release; simulcast acquisitions for Winter 2027 can be found here. Digital releases are noted with an asterisk (*). This post will be continuously updated as more licenses are announced. If you have a license that we...",
+      "pubDate": "2027-01-02T00:09:19.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798848510-9a32b78a44f43ed34e94974b1e0aab45.jpeg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "North American Anime & Manga Releases for January",
+      "link": "https://myanimelist.net/news/75122095?_location=rss",
+      "description": "Here are the North American anime, manga, and light novel releases for January. Week 1: January 5 - 11 Anime Releases Mato Seihei no Slave 2 (Chained Soldier Season 2) Blu-ray Manga Releases Ai no Irezumi (Love Tattoo) Akatsuki no Yona (Yona of the Dawn) Vol.47 Belle Poup&eacute;e no Super Darling Konyaku: \"Konomi ja Nai\" to Iwareta Ningyou Hime, Gaman wo Yametara Ouji ga Deredere ni Natta. Jitsu ni Ui! (The Princess Groom) Vol.2 Choujun! Choujou-senpai (Super Psychic Policeman Chojo)...",
+      "pubDate": "2027-01-01T19:03:08.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798823696-1340c4a5b6bac5868ec89afafe397fa9.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTM2Mw",
+      "title": "Blue Box Season 2 ‒ Episode 12",
+      "link": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+      "description": "We can just let these kids enjoy their happy Valentine's day together and assume that everything is going to work out just fine in the end.",
+      "pubDate": "2027-01-01T18:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN5/cms/episode-review.5/245364/blue-box-s2-ep-12.png.jpg"
+    },
     {
       "id": "ann-LjI0NDg1MA",
       "title": "Shonen Racket Volumes 1-3 Manga Review",
@@ -390,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-31T02:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/interest.3/245350/yaiba-iss-2026-01.jpg"
+      "image": null
     },
     {
       "id": "ann-Mi8uMjQ1MzEw",
@@ -558,46 +598,6 @@ export const INITIAL_NEWS_DATA = {
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
       "description": "3rd, final volume ships digitally on February 27",
       "pubDate": "2026-12-30T04:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTIzNA",
-      "title": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
-      "description": "My Neighbor Seki creator's fantasy manga launched in February 2025",
-      "pubDate": "2026-12-30T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ1Mjcw",
-      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
-      "description": "Final volume ships on February 26",
-      "pubDate": "2026-12-30T02:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-YS8uMjQ1Mjcz",
-      "title": "Before You Go Extinct Manga Duo Launch New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "description": "Tomodachi ga Zombie ni Natta debuted on December 24",
-      "pubDate": "2026-12-30T01:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ1MjY5",
-      "title": "Let Me Listen to Your Heartbeat Manga Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
-      "description": "Final volume ships on February 22",
-      "pubDate": "2026-12-30T00:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
       "image": null
