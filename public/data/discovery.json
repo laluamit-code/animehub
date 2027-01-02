@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T12:39:39.035Z",
+  "lastUpdated": "2027-01-02T18:37:35.681Z",
   "source": "AniList",
   "currentSeason": "Winter 2027",
   "topWeekly": [
@@ -77,41 +77,6 @@
       "hasDub": false
     },
     {
-      "mal_id": "63476",
-      "id": "207782",
-      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-      "titles": {
-        "en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-        "en_jp": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
-        "ja_jp": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています"
-      },
-      "url": "https://anilist.co/anime/207782",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg"
-        }
-      },
-      "synopsis": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!\n\nWill Celine be able to find \"peaceful happiness\"?\n\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.\n\n(Source: Pocket Comics)",
-      "score": "66%",
-      "episodes": null,
-      "rank": 3,
-      "season": "Winter",
-      "startDate": "2027-01-01",
-      "year": "2027",
-      "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00392350"
-        }
-      ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
       "mal_id": "64467",
       "id": "213497",
       "title": "The Fledgling Demon Lord's Starter Shop",
@@ -132,7 +97,7 @@
       "synopsis": "Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!\n\n(Source: Crunchyroll)\n\nNote: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.",
       "score": "69%",
       "episodes": null,
-      "rank": 4,
+      "rank": 3,
       "season": "Winter",
       "startDate": "2026-12-31",
       "year": "2027",
@@ -141,6 +106,76 @@
         {
           "site": "Crunchyroll",
           "url": "https://www.crunchyroll.com/series/GT00392351"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "65025",
+      "id": "217011",
+      "title": "The Cat and the Dragon Season 2",
+      "titles": {
+        "en": "The Cat and the Dragon Season 2",
+        "en_jp": "Neko to Ryuu 2nd Season",
+        "ja_jp": "猫と竜 第2期"
+      },
+      "url": "https://anilist.co/anime/217011",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg"
+        }
+      },
+      "synopsis": "The second season of Neko to Ryuu.\n\nNote: Streamed a week in advance of the TV broadcast on ABEMA, d anime store and Crunchyroll beginning January 2nd, 2027. Regular broadcasting began on January 9th, 2027.",
+      "score": "N/A",
+      "episodes": null,
+      "rank": 4,
+      "season": "Winter",
+      "startDate": "2027-01-02",
+      "year": "2027",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00378117/the-cat-and-the-dragon"
+        }
+      ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63476",
+      "id": "207782",
+      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "titles": {
+        "en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+        "en_jp": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+        "ja_jp": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています"
+      },
+      "url": "https://anilist.co/anime/207782",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg"
+        }
+      },
+      "synopsis": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!\n\nWill Celine be able to find \"peaceful happiness\"?\n\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.\n\n(Source: Pocket Comics)",
+      "score": "66%",
+      "episodes": null,
+      "rank": 5,
+      "season": "Winter",
+      "startDate": "2027-01-01",
+      "year": "2027",
+      "status": "current",
+      "streamingLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392350"
         }
       ],
       "hasSub": true,
@@ -167,7 +202,7 @@
       "synopsis": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)\n\nNote: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.",
       "score": "70%",
       "episodes": null,
-      "rank": 5,
+      "rank": 6,
       "season": "Winter",
       "startDate": "2026-12-31",
       "year": "2027",
@@ -202,7 +237,7 @@
       "synopsis": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
       "score": "76%",
       "episodes": 18,
-      "rank": 6,
+      "rank": 7,
       "season": "Winter",
       "startDate": "2026-12-27",
       "year": "2027",
@@ -213,36 +248,6 @@
           "url": "https://www.crunchyroll.com/series/GT00384011"
         }
       ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "63045",
-      "id": "203275",
-      "title": "Devils' Crest",
-      "titles": {
-        "en": "Devils' Crest",
-        "en_jp": "Demons' Crest",
-        "ja_jp": "デモンズ・クレスト"
-      },
-      "url": "https://anilist.co/anime/203275",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
-        }
-      },
-      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
-      "score": "51%",
-      "episodes": null,
-      "rank": 7,
-      "season": "Fall",
-      "startDate": "2026-11-06",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
     },
@@ -282,47 +287,34 @@
       "hasDub": false
     },
     {
-      "mal_id": "235",
-      "id": "235",
-      "title": "Detective Conan",
+      "mal_id": "63045",
+      "id": "203275",
+      "title": "Devils' Crest",
       "titles": {
-        "en": "Detective Conan",
-        "en_jp": "Meitantei Conan",
-        "ja_jp": "名探偵コナン"
+        "en": "Devils' Crest",
+        "en_jp": "Demons' Crest",
+        "ja_jp": "デモンズ・クレスト"
       },
-      "url": "https://anilist.co/anime/235",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/235-MTmiz0uB0fMd.jpg",
+      "url": "https://anilist.co/anime/203275",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
       "images": {
         "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg"
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
         }
       },
-      "synopsis": "Kudo Shinichi is a seventeen year-old high school detective whom people call the \"Modern Sherlock Holmes.\" However, one night after a date with his childhood sweetheart, Ran, Shinichi witnessed an illegal trade and, caught off his guard, was knocked unconscious and fed a drug that was supposed to kill him... but he woke up and found himself shrunken to a seven year-old. In order to track down the men who did this to him, Shinichi hid his identity and lived with Ran, whose father happened to be a hopeless detective, and with that came a series of murders and mysteries that he must solve. \n\n(Source: Anime News Network)\n\nNote:\n\n- Includes Keisatsu Gakkou-hen - Wild Police Story in episodes 1029, 1038, 1042, 1061\n\n- Episodes 11, 52, 76, 118, 162, 184, 208, 342, 356, 449, 452, 487, 488, 489, 490, 515, 516, 521, 522, 651, 734, 804, 805, 927, 928, 1187 aired with a runtime of ~50 minutes as opposed to the standard 25 minute long episode.\n\n- Episodes 96, 129, 174, 219, 263, 304, 383, 479 aired with a runtime of ~90 minutes as opposed to the standard 25 minute long episode.\n\n- Episode 345, 425 aired with a runtime of ~115 minutes as opposed to the standard 25 minute long episode.",
-      "score": "81%",
+      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
+      "score": "51%",
       "episodes": null,
       "rank": 9,
-      "season": "Winter",
-      "startDate": "1996-01-08",
-      "year": "1996",
+      "season": "Fall",
+      "startDate": "2026-11-06",
+      "year": "2026",
       "status": "current",
-      "streamingLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "http://www.crunchyroll.com/case-closed"
-        },
-        {
-          "site": "Netflix",
-          "url": "http://www.netflix.com/title/80090370"
-        },
-        {
-          "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/The-Bizarre-Manhunt-Murder/dp/B09Q2CH8RS/ref=sr_1_1?crid=3667GOL0MHJ0P"
-        }
-      ],
+      "streamingLinks": [],
       "hasSub": true,
-      "hasDub": true
+      "hasDub": false
     },
     {
       "mal_id": "63367",
@@ -676,7 +668,7 @@
       "hasDub": false
     },
     {
-      "mal_id": "168102",
+      "mal_id": "62748",
       "id": "168102",
       "title": "Star Gate",
       "titles": {
