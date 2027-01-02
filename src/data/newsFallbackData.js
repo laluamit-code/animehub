@@ -1,7 +1,17 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2027-01-02T00:48:22.699Z",
+  "lastUpdated": "2027-01-02T06:47:48.432Z",
   "items": [
+    {
+      "id": "cr-bmNoeXJvbGw",
+      "title": "The Fledgling Demon Lord's Starter Shop English Dub Now Streaming on Crunchyroll",
+      "link": "https://crunchyroll.com/news/announcements/2027/1/2/the-fledgling-demon-lords-starter-shop-anime-english-dub-now-streaming-on-crunchyroll",
+      "description": "Brandon Allan Majella leads the cast as Villager",
+      "pubDate": "2027-01-02T04:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Announcements",
+      "image": "https://a.storyblok.com/f/178900/1460x821/4aa58a6378/the-fledgling-demon-lords-starter-shop.jpg"
+    },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "Winter 2027 Simulcast List",
@@ -590,16 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Just for Fun",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ1MjMz",
-      "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
-      "description": "3rd, final volume ships digitally on February 27",
-      "pubDate": "2026-12-30T04:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
       "image": null
     }
   ]
