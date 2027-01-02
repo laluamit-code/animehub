@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T18:41:42.516Z",
+  "lastUpdated": "2027-01-02T00:48:22.906Z",
   "source": "AniList",
   "currentSeason": "Winter 2027",
   "topWeekly": [
@@ -82,6 +82,36 @@
       "hasDub": true
     },
     {
+      "mal_id": "57990",
+      "id": "174427",
+      "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "titles": {
+        "en": null,
+        "en_jp": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+        "ja_jp": "ゾンビのあふれた世界で俺だけが襲われない"
+      },
+      "url": "https://anilist.co/anime/174427",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+      "cover": null,
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg"
+        }
+      },
+      "synopsis": "In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies.\n\n\"Helping people? Why would I do that? I'm going to live in this world as I please.\" In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......?\n\n(Source: Frontier Works, translated)",
+      "score": "N/A",
+      "episodes": null,
+      "rank": 3,
+      "season": "Winter",
+      "startDate": "2027-01-02",
+      "year": "2027",
+      "status": "current",
+      "streamingLinks": [],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
       "mal_id": "64467",
       "id": "213497",
       "title": "The Fledgling Demon Lord's Starter Shop",
@@ -102,7 +132,7 @@
       "synopsis": "Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!\n\n(Source: Crunchyroll)\n\nNote: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.",
       "score": "70%",
       "episodes": null,
-      "rank": 3,
+      "rank": 4,
       "season": "Winter",
       "startDate": "2026-12-31",
       "year": "2027",
@@ -137,7 +167,7 @@
       "synopsis": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)\n\nNote: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.",
       "score": "71%",
       "episodes": null,
-      "rank": 4,
+      "rank": 5,
       "season": "Winter",
       "startDate": "2026-12-31",
       "year": "2027",
@@ -148,66 +178,6 @@
           "url": "https://www.crunchyroll.com/series/GT00392352"
         }
       ],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "57990",
-      "id": "174427",
-      "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-      "titles": {
-        "en": null,
-        "en_jp": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-        "ja_jp": "ゾンビのあふれた世界で俺だけが襲われない"
-      },
-      "url": "https://anilist.co/anime/174427",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
-      "cover": null,
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg"
-        }
-      },
-      "synopsis": "In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies.\n\n\"Helping people? Why would I do that? I'm going to live in this world as I please.\" In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......?\n\n(Source: Frontier Works, translated)",
-      "score": "N/A",
-      "episodes": null,
-      "rank": 5,
-      "season": "Winter",
-      "startDate": "2027-01-02",
-      "year": "2027",
-      "status": "current",
-      "streamingLinks": [],
-      "hasSub": true,
-      "hasDub": false
-    },
-    {
-      "mal_id": "63045",
-      "id": "203275",
-      "title": "Devils' Crest",
-      "titles": {
-        "en": "Devils' Crest",
-        "en_jp": "Demons' Crest",
-        "ja_jp": "デモンズ・クレスト"
-      },
-      "url": "https://anilist.co/anime/203275",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
-      "images": {
-        "webp": {
-          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
-        }
-      },
-      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
-      "score": "51%",
-      "episodes": null,
-      "rank": 6,
-      "season": "Fall",
-      "startDate": "2026-11-06",
-      "year": "2026",
-      "status": "current",
-      "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
     },
@@ -232,7 +202,7 @@
       "synopsis": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
       "score": "76%",
       "episodes": 18,
-      "rank": 7,
+      "rank": 6,
       "season": "Winter",
       "startDate": "2026-12-27",
       "year": "2027",
@@ -243,6 +213,36 @@
           "url": "https://www.crunchyroll.com/series/GT00384011"
         }
       ],
+      "hasSub": true,
+      "hasDub": false
+    },
+    {
+      "mal_id": "63045",
+      "id": "203275",
+      "title": "Devils' Crest",
+      "titles": {
+        "en": "Devils' Crest",
+        "en_jp": "Demons' Crest",
+        "ja_jp": "デモンズ・クレスト"
+      },
+      "url": "https://anilist.co/anime/203275",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+      "images": {
+        "webp": {
+          "large_image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+          "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
+        }
+      },
+      "synopsis": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n\n(Source: Yen Press)",
+      "score": "51%",
+      "episodes": null,
+      "rank": 7,
+      "season": "Fall",
+      "startDate": "2026-11-06",
+      "year": "2026",
+      "status": "current",
+      "streamingLinks": [],
       "hasSub": true,
       "hasDub": false
     },
